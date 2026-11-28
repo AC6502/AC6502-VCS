@@ -168,6 +168,8 @@ Cart files: [digikey.csv](BOM/Flash%20Cart/Rev%201.0/digikey.csv), [mouser.csv](
 
 **Do not fit** C2, U2: see the build notes.
 
+- **U8:** For assembly by JLCPCB, turn U8 to 90° in the placement review: this revision's positions.csv gives 0°, which is 90° short for a SOT-23-5.
+
 
 ## Flash Helper
 
