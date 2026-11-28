@@ -6961,12 +6961,6 @@
 		(uuid "03845e13-daae-45a5-a341-12c5836a1a12")
 	)
 	(junction
-		(at 162.56 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e4e9722f-a1d0-4b79-807d-66a7a932244d")
-	)
-	(junction
 		(at 87.63 29.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -9044,43 +9038,13 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 157.48) (xy 162.56 157.48)
+			(xy 161.29 157.48) (xy 167.64 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c90937c6-c06f-41f2-af3e-e92cbd583dac")
-	)
-	(wire
-		(pts
-			(xy 162.56 157.48) (xy 167.64 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec09ce96-ca3a-4751-bd61-a7b86b53ae57")
-	)
-	(wire
-		(pts
-			(xy 162.56 157.48) (xy 162.56 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e5eee9db-06b2-4e90-bc52-217354dfb5a5")
-	)
-	(wire
-		(pts
-			(xy 162.56 162.56) (xy 190.5 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a1485a79-2ec7-4e25-9d41-3e53b9b6f0ec")
+		(uuid "7a1ff5c8-fa14-4327-86c1-34ae4ab76b97")
 	)
 	(wire
 		(pts
@@ -11788,28 +11752,6 @@
 		(uuid "258c4f83-c030-4a5a-abb3-56a7cbbab8f8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 190.5 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-	)
-	(global_label "RAEB"
-		(shape output)
-		(at 190.5 162.56 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "24ecb6fc-bb21-4eee-b77f-e29caf81b427")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 190.5 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15130,7 +15072,7 @@
 			)
 		)
 	)
-	(global_label "RAEB"
+	(global_label "RB"
 		(shape input)
 		(at 328.93 25.4 90)
 		(effects
@@ -19382,7 +19324,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "74HCT00"
+		(property "Value" "74HC00"
 			(at 213.36 199.39 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19426,7 +19368,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6764"
+		(property "LCSC" "C5586"
 			(at 210.82 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -19448,7 +19390,7 @@
 				)
 			)
 		)
-		(property "Digikey" "296-14860-1-ND"
+		(property "Digikey" "1727-2773-1-ND"
 			(at 210.82 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -19459,7 +19401,7 @@
 				)
 			)
 		)
-		(property "Mouser" "595-SN74HCT00DR"
+		(property "Mouser" "771-74HC00D-T"
 			(at 210.82 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -19802,7 +19744,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT00"
+		(property "Value" "74HC00"
 			(at 168.91 108.3564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19845,7 +19787,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6764"
+		(property "LCSC" "C5586"
 			(at 168.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -19867,7 +19809,7 @@
 				)
 			)
 		)
-		(property "Digikey" "296-14860-1-ND"
+		(property "Digikey" "1727-2773-1-ND"
 			(at 168.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -19878,7 +19820,7 @@
 				)
 			)
 		)
-		(property "Mouser" "595-SN74HCT00DR"
+		(property "Mouser" "771-74HC00D-T"
 			(at 168.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -22153,7 +22095,7 @@
 				)
 			)
 		)
-		(property "Value" "AS6C62256"
+		(property "Value" "HM62256LP-70"
 			(at 309.88 46.228 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22207,7 +22149,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1450-1033-ND"
+		(property "Digikey" ""
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -22218,7 +22160,7 @@
 				)
 			)
 		)
-		(property "Mouser" "913-AS6C62256-55PCN"
+		(property "Mouser" ""
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -22229,7 +22171,7 @@
 				)
 			)
 		)
-		(property "Jameco" ""
+		(property "Jameco" "82472"
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23075,7 +23017,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT00"
+		(property "Value" "74HC00"
 			(at 153.67 151.5364 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23118,7 +23060,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6764"
+		(property "LCSC" "C5586"
 			(at 153.67 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23140,7 +23082,7 @@
 				)
 			)
 		)
-		(property "Digikey" "296-14860-1-ND"
+		(property "Digikey" "1727-2773-1-ND"
 			(at 153.67 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23151,7 +23093,7 @@
 				)
 			)
 		)
-		(property "Mouser" "595-SN74HCT00DR"
+		(property "Mouser" "771-74HC00D-T"
 			(at 153.67 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -23245,7 +23187,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT00"
+		(property "Value" "74HC00"
 			(at 175.26 148.9964 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23288,7 +23230,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6764"
+		(property "LCSC" "C5586"
 			(at 175.26 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23310,7 +23252,7 @@
 				)
 			)
 		)
-		(property "Digikey" "296-14860-1-ND"
+		(property "Digikey" "1727-2773-1-ND"
 			(at 175.26 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23321,7 +23263,7 @@
 				)
 			)
 		)
-		(property "Mouser" "595-SN74HCT00DR"
+		(property "Mouser" "771-74HC00D-T"
 			(at 175.26 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23415,7 +23357,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT00"
+		(property "Value" "74HC00"
 			(at 175.26 133.7564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23458,7 +23400,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C6764"
+		(property "LCSC" "C5586"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -23480,7 +23422,7 @@
 				)
 			)
 		)
-		(property "Digikey" "296-14860-1-ND"
+		(property "Digikey" "1727-2773-1-ND"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -23491,7 +23433,7 @@
 				)
 			)
 		)
-		(property "Mouser" "595-SN74HCT00DR"
+		(property "Mouser" "771-74HC00D-T"
 			(at 175.26 139.7 0)
 			(hide yes)
 			(show_name no)

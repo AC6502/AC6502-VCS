@@ -23576,7 +23576,7 @@
 				)
 			)
 		)
-		(property "Digikey" "1450-1033-ND"
+		(property "Digikey" ""
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23587,7 +23587,7 @@
 				)
 			)
 		)
-		(property "Mouser" "913-AS6C62256-55PCN"
+		(property "Mouser" ""
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -23598,7 +23598,7 @@
 				)
 			)
 		)
-		(property "Jameco" ""
+		(property "Jameco" "82472"
 			(at 298.45 50.8 0)
 			(hide yes)
 			(show_name no)
