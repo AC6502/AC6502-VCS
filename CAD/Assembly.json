@@ -1,0 +1,40 @@
+{
+ "_about": "How the VCS is put together: which boards, at which revision, where each sits on the plate and which way round, which tops sit on them, and where the printed parts go. Tools/cad/ reads it, with the family's standards in Tools/cad/standards.json. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down.",
+ "machine": "VCS",
+ "drawing": {
+  "title": "VCS base plate: mounting drawing",
+  "subtitle": "Looking down on the plate, as the computer is used. All dimensions in mm.",
+  "notes": [
+   "All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main Board's reset button and card slot are toward the front.",
+   "Main Board Rev 1.0 has the same holes as Rev 1.1.",
+   "The Output Board's two extra M3 holes, 25 mm apart at V1 and V2, are for the mount of the pico9918's video adapter. They don't line up with the plate, and that hardware isn't counted."
+  ]
+ },
+ "builds": [
+  {
+   "name": "VCS",
+   "phrase": "the VCS",
+   "short": "Used by",
+   "boards": [
+    {"board": "Output Board", "rev": "1.1", "at": [10, 10], "rot": 180, "hide_refs": true,
+     "top": {"generated": true, "draft": true, "also": ["1.0"],
+      "openings": [{"refs": ["U1"], "kind": "tall", "why": "the pico9918's socket: a chip a builder swaps"},
+                   {"refs": ["U2"], "kind": "tall", "why": "the SID's socket: a chip a builder swaps"}]}},
+    {"board": "Main Board", "rev": "1.1", "at": [120, 10], "rot": 180, "hide_refs": true, "label": [170, 32],
+     "top": {"generated": true, "draft": true, "also": ["1.0"]}},
+    {"board": "Input Board", "rev": "1.1", "at": [230, 10], "rot": 180, "hide_refs": true,
+     "top": {"generated": true, "draft": true, "also": ["1.0"]}}
+   ]
+  }
+ ],
+ "positions": {
+  "V1": {"at": [66.55, 22], "builds": {"VCS": "holds_part"}, "part": "video adapter mount", "count": false},
+  "V2": {"at": [91.55, 22], "builds": {"VCS": "holds_part"}, "part": "video adapter mount", "count": false}
+ },
+ "printed_parts": [
+  {"name": "Corner", "holes": "corners", "builds": ["VCS"], "note": "Corners go on all four corners of the plate."},
+  {"name": "Center Support", "holes": [[162.5, 52.5], [177.5, 52.5], [162.5, 67.5], [177.5, 67.5]], "builds": ["VCS"],
+   "outline": {"at": [157.5, 47.5], "size": [25, 25]},
+   "note": "The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The board stands clear of the retainer on its standoffs."}
+ ]
+}

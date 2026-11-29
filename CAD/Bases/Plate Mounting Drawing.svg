@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 328" width="638mm" height="328mm" font-family="Helvetica, Arial, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker></defs><rect width="638" height="328" fill="#fff"/><text x="42" y="44" font-size="5" text-anchor="start" fill="#16202c" font-weight="bold">VCS</text>
-<g transform="translate(42 62)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 338.1" width="638mm" height="338.1mm" font-family="Helvetica, Arial, sans-serif"><defs><marker id="a" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,1 L9,5 L0,9z" fill="#1f5fbf"/></marker></defs><rect width="638" height="338.1" fill="#fff"/><text x="42" y="44" font-size="5" text-anchor="start" fill="#16202c" font-weight="bold">VCS</text>
+<g transform="translate(42.0 62)">
 <rect x="0" y="0" width="340" height="120" rx="5" fill="#f4f5f7" stroke="#16202c" stroke-width="0.5"/>
-<rect x="10" y="10" width="100" height="100" rx="0" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
-<rect x="120" y="10" width="100" height="100" rx="0" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
-<rect x="230" y="10" width="100" height="100" rx="0" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
-<text x="60" y="58" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Output Board</text>
-<text x="60" y="62.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
-<text x="170" y="34" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Main Board</text>
-<text x="170" y="38.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
-<text x="280" y="58" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Input Board</text>
-<text x="280" y="62.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
+<polygon points="14.782,109.998 14.347,109.960 13.917,109.884 13.496,109.771 13.086,109.622 12.690,109.437 12.312,109.219 11.955,108.969 11.620,108.688 11.312,108.380 11.031,108.045 10.781,107.688 10.563,107.310 10.378,106.914 10.229,106.504 10.116,106.083 10.040,105.653 10.002,105.218 10.000,105.000 10.000,15.000 10.002,14.782 10.040,14.347 10.116,13.917 10.229,13.496 10.378,13.086 10.563,12.690 10.781,12.312 11.031,11.955 11.312,11.620 11.620,11.312 11.955,11.031 12.312,10.781 12.690,10.563 13.086,10.378 13.496,10.229 13.917,10.116 14.347,10.040 14.782,10.002 15.000,10.000 61.799,10.000 61.799,10.004 61.897,10.006 62.090,10.044 62.272,10.120 62.435,10.229 62.574,10.368 62.683,10.531 62.758,10.713 62.797,10.905 62.799,11.004 62.799,18.504 62.802,18.602 62.840,18.795 62.915,18.976 63.024,19.139 63.163,19.278 63.327,19.388 63.508,19.463 63.701,19.501 63.799,19.504 94.299,19.504 94.397,19.501 94.590,19.463 94.772,19.388 94.935,19.278 95.074,19.139 95.183,18.976 95.258,18.795 95.297,18.602 95.299,18.504 95.299,11.004 95.302,10.905 95.340,10.713 95.415,10.531 95.524,10.368 95.663,10.229 95.827,10.120 96.008,10.044 96.201,10.006 96.299,10.004 104.998,10.000 105.216,10.002 105.651,10.040 106.081,10.116 106.503,10.229 106.913,10.378 107.309,10.562 107.687,10.780 108.044,11.031 108.379,11.311 108.688,11.620 108.968,11.954 109.219,12.312 109.437,12.690 109.622,13.085 109.771,13.495 109.884,13.917 109.960,14.347 109.998,14.782 110.000,15.000 110.000,105.000 109.998,105.218 109.960,105.653 109.884,106.083 109.771,106.504 109.622,106.914 109.437,107.310 109.219,107.688 108.969,108.045 108.688,108.380 108.380,108.688 108.045,108.969 107.688,109.219 107.310,109.437 106.914,109.622 106.504,109.771 106.083,109.884 105.653,109.960 105.218,109.998 105.000,110.000 15.000,110.000" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
+<polygon points="124.782,109.998 124.347,109.960 123.917,109.884 123.496,109.771 123.086,109.622 122.690,109.437 122.312,109.219 121.955,108.969 121.620,108.688 121.312,108.380 121.031,108.045 120.781,107.688 120.563,107.310 120.378,106.914 120.229,106.504 120.116,106.083 120.040,105.653 120.002,105.218 120.000,105.000 120.000,15.000 120.002,14.782 120.040,14.347 120.116,13.917 120.229,13.496 120.378,13.086 120.563,12.690 120.781,12.312 121.031,11.955 121.312,11.620 121.620,11.312 121.955,11.031 122.312,10.781 122.690,10.563 123.086,10.378 123.496,10.229 123.917,10.116 124.347,10.040 124.782,10.002 125.000,10.000 215.000,10.000 215.218,10.002 215.653,10.040 216.083,10.116 216.504,10.229 216.914,10.378 217.310,10.563 217.688,10.781 218.045,11.031 218.380,11.312 218.688,11.620 218.969,11.955 219.219,12.312 219.437,12.690 219.622,13.086 219.771,13.496 219.884,13.917 219.960,14.347 219.998,14.782 220.000,15.000 220.000,105.000 219.998,105.218 219.960,105.653 219.884,106.083 219.771,106.504 219.622,106.914 219.437,107.310 219.219,107.688 218.969,108.045 218.688,108.380 218.380,108.688 218.045,108.969 217.688,109.219 217.310,109.437 216.914,109.622 216.504,109.771 216.083,109.884 215.653,109.960 215.218,109.998 215.000,110.000 125.000,110.000" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
+<polygon points="234.782,109.998 234.347,109.960 233.917,109.884 233.496,109.771 233.086,109.622 232.690,109.437 232.312,109.219 231.955,108.969 231.620,108.688 231.312,108.380 231.031,108.045 230.781,107.688 230.563,107.310 230.378,106.914 230.229,106.504 230.116,106.083 230.040,105.653 230.002,105.218 230.000,105.000 230.000,15.000 230.002,14.782 230.040,14.347 230.116,13.917 230.229,13.496 230.378,13.086 230.563,12.690 230.781,12.312 231.031,11.955 231.312,11.620 231.620,11.312 231.955,11.031 232.312,10.781 232.690,10.563 233.086,10.378 233.496,10.229 233.917,10.116 234.347,10.040 234.782,10.002 235.000,10.000 325.000,10.000 325.218,10.002 325.653,10.040 326.083,10.116 326.504,10.229 326.914,10.378 327.310,10.563 327.688,10.781 328.045,11.031 328.380,11.312 328.688,11.620 328.969,11.955 329.219,12.312 329.437,12.690 329.622,13.086 329.771,13.496 329.884,13.917 329.960,14.347 329.998,14.782 330.000,15.000 330.000,105.000 329.998,105.218 329.960,105.653 329.884,106.083 329.771,106.504 329.622,106.914 329.437,107.310 329.219,107.688 328.969,108.045 328.688,108.380 328.380,108.688 328.045,108.969 327.688,109.219 327.310,109.437 326.914,109.622 326.504,109.771 326.083,109.884 325.653,109.960 325.218,109.998 325.000,110.000 235.000,110.000" fill="#e4f1e6" stroke="#2c6e49" stroke-width="0.45"/>
+<text x="60" y="60" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Output Board</text>
+<text x="60" y="64.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
+<text x="170" y="32" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Main Board</text>
+<text x="170" y="36.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
+<text x="280" y="60" font-size="3.8" text-anchor="middle" fill="#1d5236" font-weight="bold">Input Board</text>
+<text x="280" y="64.3" font-size="2.9" text-anchor="middle" fill="#2c6e49" font-weight="normal">100 × 100, turned 180°</text>
 <rect x="157.5" y="47.5" width="25" height="25" rx="0.6" fill="none" stroke="#7b3fbf" stroke-width="0.3" stroke-dasharray="1.6 1"/>
 <text x="170" y="76.5" font-size="2.9" text-anchor="middle" fill="#7b3fbf" font-weight="normal">Center Support</text>
 <circle cx="5" cy="5" r="1.6" fill="#fff" stroke="#7b3fbf" stroke-width="0.5"/>
@@ -64,6 +64,12 @@
 <text x="7.7" y="113.5" font-size="2.8" text-anchor="start" fill="#7b3fbf" font-weight="bold">19</text>
 <circle cx="335" cy="115" r="1.6" fill="#fff" stroke="#7b3fbf" stroke-width="0.5"/>
 <text x="332.3" y="113.5" font-size="2.8" text-anchor="end" fill="#7b3fbf" font-weight="bold">20</text>
+<circle cx="66.55" cy="22" r="1.85" fill="#fff" stroke="#7b3fbf" stroke-width="0.55"/>
+<circle cx="66.55" cy="22" r="0.45" fill="#7b3fbf" stroke="#7b3fbf" stroke-width="0"/>
+<text x="69.25" y="20.5" font-size="2.8" text-anchor="start" fill="#7b3fbf" font-weight="bold">V1</text>
+<circle cx="91.55" cy="22" r="1.85" fill="#fff" stroke="#7b3fbf" stroke-width="0.55"/>
+<circle cx="91.55" cy="22" r="0.45" fill="#7b3fbf" stroke="#7b3fbf" stroke-width="0"/>
+<text x="94.25" y="20.5" font-size="2.8" text-anchor="start" fill="#7b3fbf" font-weight="bold">V2</text>
 <line x1="0" y1="-0.5" x2="0" y2="-8.5" stroke="#1f5fbf" stroke-width="0.15"/>
 <line x1="340" y1="-0.5" x2="340" y2="-8.5" stroke="#1f5fbf" stroke-width="0.15"/>
 <line x1="0" y1="-7" x2="340" y2="-7" stroke="#1f5fbf" stroke-width="0.22" marker-start="url(#a)" marker-end="url(#a)"/>
@@ -74,7 +80,7 @@
 <text x="-8.3" y="60" font-size="3.2" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 -8.3 60)">120</text>
 </g>
 <text x="42" y="198" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Plate holes</text>
-<text x="84" y="198" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">x and y in mm from the plate's top-left corner, as the computer is used</text>
+<text x="84" y="198" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">x and y in mm from the plate's back-left corner, as the computer is used</text>
 <text x="42" y="205" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Hole</text>
 <text x="55" y="205" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">x</text>
 <text x="69" y="205" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">y</text>
@@ -181,13 +187,23 @@
 <text x="69" y="306.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">115</text>
 <text x="83" y="306.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">3.2</text>
 <text x="94" y="306.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corner</text>
+<text x="42" y="312" font-size="3" text-anchor="start" fill="#17803d" font-weight="bold">V1</text>
+<text x="55" y="312" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">66.55</text>
+<text x="69" y="312" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">22</text>
+<text x="83" y="312" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">none</text>
+<text x="94" y="312" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Output Board, holds the video adapter mount</text>
+<text x="42" y="317.05" font-size="3" text-anchor="start" fill="#17803d" font-weight="bold">V2</text>
+<text x="55" y="317.05" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">91.55</text>
+<text x="69" y="317.05" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">22</text>
+<text x="83" y="317.05" font-size="3" text-anchor="start" fill="#17803d" font-weight="normal">none</text>
+<text x="94" y="317.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Output Board, holds the video adapter mount</text>
 <text x="408" y="44" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Boards</text>
 <text x="408" y="51" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Board</text>
 <text x="470" y="51" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Size</text>
-<text x="492" y="51" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Top-left on plate</text>
+<text x="492" y="51" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Back-left on plate</text>
 <text x="524" y="51" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">As mounted</text>
 <line x1="408" y1="52.4" x2="550" y2="52.4" stroke="#16202c" stroke-width="0.25"/>
-<text x="408" y="57" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Output Board Rev 1.0</text>
+<text x="408" y="57" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Output Board Rev 1.1</text>
 <text x="470" y="57" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">100 × 100</text>
 <text x="492" y="57" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">(10, 10)</text>
 <text x="524" y="57" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">turned 180°</text>
@@ -195,7 +211,7 @@
 <text x="470" y="62.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">100 × 100</text>
 <text x="492" y="62.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">(120, 10)</text>
 <text x="524" y="62.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">turned 180°</text>
-<text x="408" y="67.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Input Board Rev 1.0</text>
+<text x="408" y="67.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Input Board Rev 1.1</text>
 <text x="470" y="67.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">100 × 100</text>
 <text x="492" y="67.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">(230, 10)</text>
 <text x="524" y="67.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">turned 180°</text>
@@ -207,45 +223,47 @@
 <text x="417" y="90.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Plate hole for a printed part.</text>
 <circle cx="411" cy="95.85" r="1.6" fill="#fff" stroke="#7b8794" stroke-width="0.3"/>
 <text x="417" y="96.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Plate hole this build doesn't use.</text>
-<text x="408" y="105.95" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Notes</text>
-<text x="408" y="112.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners go on all four corners of the plate.</text>
-<text x="408" y="118.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The</text>
-<text x="408" y="122.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board stands clear of the retainer on its standoffs.</text>
-<text x="408" y="127.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main</text>
-<text x="408" y="131.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Board's reset button and card slot are toward the front.</text>
-<text x="408" y="137.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Main Board Rev 1.0 has the same holes as Rev 1.1.</text>
-<text x="408" y="143.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Output Board's two extra M3 holes, 25 mm apart at (66.25, 22) and (91.25, 22), are for the VGA board's</text>
-<text x="408" y="146.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">mount. They don't line up with the plate, and that hardware isn't counted.</text>
-<text x="408" y="152.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm acrylic layers, each cut from Plate.svg.</text>
-<text x="408" y="158.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
-<text x="408" y="168.05" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
-<text x="408" y="175.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
-<text x="500" y="175.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Count</text>
-<line x1="408" y1="176.45" x2="604" y2="176.45" stroke="#16202c" stroke-width="0.25"/>
-<text x="408" y="181.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-male</text>
-<text x="500" y="181.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="186.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-female</text>
-<text x="500" y="186.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="191.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 pan head</text>
-<text x="500" y="191.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="196.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 pan head</text>
-<text x="500" y="196.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="201.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 countersunk</text>
-<text x="500" y="201.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
-<text x="408" y="206.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nut</text>
-<text x="500" y="206.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
-<text x="408" y="211.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber foot, Ø10</text>
-<text x="500" y="211.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
-<text x="408" y="222.4" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
-<text x="408" y="228.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 pan head through the back of the plate, a female-male</text>
-<text x="408" y="232.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">standoff, the board, a female-female standoff, the top, and an M3 × 6 pan head.</text>
-<text x="408" y="238.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners: an M3 × 16 countersunk screw from the top, through the plate, into a nut in the Corner's lower</text>
-<text x="408" y="242.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">jaw.</text>
-<text x="408" y="248.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Center Support: an M3 × 16 countersunk screw from the top, through the retainer and the plate, into a</text>
-<text x="408" y="252" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">nut in the Center Support. Four of these.</text>
-<text x="408" y="257.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and under the Center Support.</text>
+<circle cx="411" cy="101.95" r="1.85" fill="#fff" stroke="#7b3fbf" stroke-width="0.55"/>
+<circle cx="411" cy="101.95" r="0.45" fill="#7b3fbf" stroke="#7b3fbf" stroke-width="0"/>
+<text x="417" y="102.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Holds the video adapter mount: the board has a hole here and the plate doesn't. The video adapter</text>
+<text x="417" y="106.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">mount bolts to the board, with nothing to the plate or the top.</text>
+<text x="408" y="115.95" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Notes</text>
+<text x="408" y="122.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners go on all four corners of the plate.</text>
+<text x="408" y="128.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The</text>
+<text x="408" y="132.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board stands clear of the retainer on its standoffs.</text>
+<text x="408" y="137.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main</text>
+<text x="408" y="141.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Board's reset button and card slot are toward the front.</text>
+<text x="408" y="147.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Main Board Rev 1.0 has the same holes as Rev 1.1.</text>
+<text x="408" y="153.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Output Board's two extra M3 holes, 25 mm apart at V1 and V2, are for the mount of the pico9918's video</text>
+<text x="408" y="156.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">adapter. They don't line up with the plate, and that hardware isn't counted.</text>
+<text x="408" y="162.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from Plate.svg.</text>
+<text x="408" y="168.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
+<text x="408" y="178.05" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
+<text x="408" y="185.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
+<text x="500" y="185.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Used by</text>
+<line x1="408" y1="186.45" x2="604" y2="186.45" stroke="#16202c" stroke-width="0.25"/>
+<text x="408" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-male</text>
+<text x="500" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-female</text>
+<text x="500" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 pan head</text>
+<text x="500" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="206.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 pan head</text>
+<text x="500" y="206.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="211.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 countersunk</text>
+<text x="500" y="211.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
+<text x="408" y="216.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nut</text>
+<text x="500" y="216.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
+<text x="408" y="221.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber foot, Ø10</text>
+<text x="500" y="221.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
+<text x="408" y="232.4" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
+<text x="408" y="238.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 pan head through the back of the plate, a female-male</text>
+<text x="408" y="242.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">standoff, the board, a female-female standoff, the top, and an M3 × 6 pan head.</text>
+<text x="408" y="248.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 countersunk screw from the top, through the plate, into a nut</text>
+<text x="408" y="252.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">in the part below.</text>
+<text x="408" y="258.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
 <text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS base plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
-<line x1="34" y1="317" x2="604" y2="317" stroke="#16202c" stroke-width="0.25"/>
-<text x="34" y="322" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Bases/Plate.svg, Plate.stl · three 3 mm acrylic layers</text>
-<text x="604" y="322" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>
+<line x1="34" y1="327.1" x2="604" y2="327.1" stroke="#16202c" stroke-width="0.25"/>
+<text x="34" y="332.1" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Bases/Plate.svg, generated from CAD/Assembly.json · three layers of 3 mm clear acrylic</text>
+<text x="604" y="332.1" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>
