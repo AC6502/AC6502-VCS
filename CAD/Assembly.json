@@ -18,12 +18,13 @@
    "boards": [
     {"board": "Output Board", "rev": "1.1", "at": [10, 10], "rot": 180, "hide_refs": true,
      "top": {"generated": true, "draft": true, "also": ["1.0"],
-      "openings": [{"refs": ["U1"], "kind": "tall", "why": "the pico9918's socket: a chip a builder swaps"},
-                   {"refs": ["U2"], "kind": "tall", "why": "the SID's socket: a chip a builder swaps"}]}},
+      "openings": [{"refs": ["U1"], "kind": "module", "why": "the pico9918's socket: a module a builder swaps, with room round it (owner)"},
+                   {"refs": ["U2"], "kind": "module", "why": "the SID's socket: a module a builder swaps, with room round it (owner)"}]}},
     {"board": "Main Board", "rev": "1.1", "at": [120, 10], "rot": 180, "hide_refs": true, "label": [170, 32],
-     "top": {"generated": true, "draft": true, "also": ["1.0"]}},
+     "top": {"generated": true, "draft": true, "also": ["1.0"],
+      "openings": [{"refs": ["J10"], "revs": ["1.0"], "kind": "tall", "outline": [9.2, 58.4], "why": "the bus connector: Rev 1.0 has a 2×20 pin header's footprint where a box header for the ribbon cable goes, so its opening is the box header's, as Rev 1.1 has it (owner)"}]}},
     {"board": "Input Board", "rev": "1.1", "at": [230, 10], "rot": 180, "hide_refs": true,
-     "top": {"generated": true, "draft": true, "also": ["1.0"]}}
+     "top": {"generated": true, "also": ["1.0"]}}
    ]
   }
  ],
