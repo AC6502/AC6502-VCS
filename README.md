@@ -36,6 +36,7 @@ An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 - [Extra pins: `EXP0`–`EXP3` and `HRDB`](#extra-pins-exp0exp3-and-hrdb)
 - [Jumpers](#jumpers)
 - [Off-board headers](#off-board-headers)
+- [Bench](#bench)
 - [Libraries](#libraries)
 - [Bill of Materials](#bill-of-materials)
 - [License](#license)
@@ -349,6 +350,10 @@ The table lists every off-board header on each board's newest revision, read fro
 | Main Board | 1.1 | J4 | `RESET SW` | JST XH, 2 pins | A reset button on the case. The header is wired across SW1, the board's own reset button. | SW1, if the case covers it. Both buttons reset the machine if it stays. |
 
 <!-- End of off-board headers -->
+
+## Bench
+
+**[Bench](Bench/README.md)**: the log of every bench session on the VCS, with the sessions' raw logs, and a pointer to each session on another machine that used a board from this repository.
 
 ## Libraries
 `Libraries/`

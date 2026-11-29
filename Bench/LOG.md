@@ -1,7 +1,67 @@
 # Bench log
 
-Bench sessions that used a board from this repository, newest first. A session on another machine is logged in that
-machine's repository; here it has a one-line pointer.
+Every bench session on the VCS, and on this repository's boards tested on their own, newest first, one entry per
+session. Each entry gives the machine or rig and its boards, the parts that matter with their date codes or lots, the
+clock, the ROM, the program, the result, the session's log folder, and a one-line conclusion. A session on another
+machine that used a board from this repository has a one-line pointer under *Sessions on other machines*. How the
+folders are laid out is in [README.md](README.md), and what the Flash Cart's sessions found together is in
+[FLASH-CART-READS.md](FLASH-CART-READS.md).
+
+---
+
+## 2026-11-23 · The EEPROM to BIOS 1.8, and the Input Board's firmware
+
+- **Machine:** no machine: the VCS's AT28C256 and the Input Board's ATmega1284 (the IB Controller), each out of its
+  socket, in the TL866II+.
+- **Program:** `minipro`: each written and verified; the EEPROM read back to its image twice, the ATmega three times.
+- **Result:** the EEPROM BIOS 1.6 → 1.8, SHA-256 `0343d53e…`. The ATmega (chip ID `1E9706`, fuses `ff/ff/ff`) from an
+  older build (read as `813ba0b4…`) to the keyboard controller's firmware with the joystick-port fixes (hex
+  `383f6179…`, flash image `e17ecace…`). Every read-back matched.
+- **Log:** none; the reads are binary and stay on the bench machine.
+- **Conclusion:** the VCS runs BIOS 1.8. The new firmware hasn't been tried on a VCS yet: typing, a key with a stick
+  held, and the PS/2 keyboard.
+
+## 2026-11-10 · The 1 MB Flash Cart on the Flash Helper, after a reflow
+
+- **Machine:** the Flash Helper Rev 1.0, an Arduino Mega running FH Programmer 1.0.1, the 1 MB cart in its slot.
+- **Boards:** the Flash Helper Rev 1.0 and the Flash Cart Rev 1.0, 1 MB build.
+- **Parts:** the cart after the owner's second reflow of U5–U7 and the flash chips, and another clean.
+- **Program:** `6502-flash verify` against `CartReads-1M.crt`, six times: two hands off, four with the cart tapped.
+- **Result:** every verify that finished matched byte for byte. Two stopped with `READ_PAGE: no reply`, about 43 and
+  50 s into a 50 s read, one hands off and one tapped; the cause isn't known.
+- **Log:** [`logs/2026-11-10-helper/`](logs/2026-11-10-helper/)
+- **Conclusion:** the cart holds its image while tapped. In the ACE straight after, it still misread (6502-ACE's log).
+
+## 2026-11-09 · The Flash Cart and the Flash Helper, brought up
+
+- **Machine:** the Flash Helper Rev 1.0 on an Arduino Mega, FH Programmer 1.0.1 (the build that drives `RESB`
+  open-drain), and for the diagnosis a build with raw bus commands added (`tools/flash-cart-bringup/fhdiag/`).
+- **Boards:** the Flash Helper Rev 1.0; the Flash Cart Rev 1.0 in both builds, 512 KB (U1 only) and 1 MB (U1 and U2),
+  both assembled by hand.
+- **Parts:** SST39SF040-70-4C-TU flash chips.
+- **Supply:** the Mega's USB: VCC read 5.21 V against the Mega's bandgap, steady through the session.
+- **Program:** `6502-flash id`, `program --verify` and `verify`, then the diagnostic scripts in
+  `tools/flash-cart-bringup/scripts/`.
+- **Result:**
+  - The 512 KB cart: `U1 $BF $B7 SST39SF040`. A U1 pin 30–31 bridge (CE1B to A10) blanked every page with A10 high,
+    and a write-path fault blocked every command until U1 and U5 were reflowed. Then `BankedDemo-512K.crt` (crc32
+    `06ceaff4`) programmed and the whole 512 KB read back identical, in 31 s. 24 sessions in a row passed `id` after
+    the rework, and 64 of 64 IDs over 8 sessions after a second, thorough cleaning.
+  - The 1 MB cart: FA13 was floating, which broke every command (the unlock needs FA13 low at `$5555` and high at
+    `$2AAA`) and made whole sessions good or bad; reflowing U3 and U6 fixed it. Commands then still worked in only 1
+    session in 8, until a last reflow and clean around U1 and U2's pins 6–8. After that: 128 of 128 IDs over 8
+    sessions, `BankedDemo-1M.crt` (crc32 `b6ec6677`) programmed and verified, and U2 proven with a test image (an
+    address pattern over all 512 KB of U2, crc32 `01d1499b`): 2,147 pages programmed and the whole 1 MB read back
+    identical.
+  - Five times, the Mega came up with no serial port after a cart was seated, until it was replugged; each time it was
+    behind a USB hub, and never once it was plugged straight into the computer.
+- **Log:** none kept but the results above; the tools are in [`tools/flash-cart-bringup/`](tools/flash-cart-bringup/)
+- **Conclusion:** every fault was a joint, not the design: both builds and the Helper work, and were recorded as
+  Tested. One passing `id` isn't enough on a hand-built cart: run it in several sessions.
+
+## Sessions on other machines
+
+Sessions logged in another machine's repository that used a board from this one, newest first.
 
 - **2026-11-26 to 27 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's VCC sweep, after the
   Flash Helper Rev 1.0 verified it. See 6502-ACE
@@ -16,3 +76,40 @@ machine's repository; here it has a one-line pointer.
 - **2026-11-24 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's first sitting. Read on the
   Flash Helper Rev 1.0, it had one byte rewritten; it was reprogrammed and verified there. See 6502-ACE
   [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-24--the-build-up-first-sitting-the-positive-control-and-the-rams-aba).
+- **2026-11-23 · Flash Cart Rev 1.0, 1 MB build:** in the COB, as built, for the read fault and the supply. See
+  6502-COB [`Bench/LOG.md`](https://github.com/acwright/6502-COB/blob/main/Bench/LOG.md#2026-11-23--the-read-fault-as-built-at-1-mhz-and-the-supply).
+- **2026-11-23 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the one-wire fix at 2 MHz, the supply
+  voltage and the banked RAM. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-23--the-one-wire-fix-at-2-mhz-the-supply-voltage-and-the-banked-ram).
+- **2026-11-22 · Flash Cart Rev 1.0, 1 MB build, and Flash Helper Rev 1.0:** the cart verified on the Helper, then
+  in the ACE's J17 for the three-hour soak. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-one-wire-fix-soaked-for-three-hours-at-1-mhz).
+- **2026-11-22 · ROM Cart Rev 1.0a, Flash Cart Rev 1.0, 512 KB build:** in the ACE, with Wizards Lab and BankedDemo,
+  for the joysticks and the keyboard encoder's ports. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-joysticks-and-the-keyboard-encoders-ports).
+- **2026-11-21 · Flash Cart Rev 1.0, 1 MB build, and Flash Helper Rev 1.0:** the cart verified on the Helper, then in
+  the ACE's J17: cleared of its misreads, which need the ACE's Alliance RAM. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-21--the-1-mb-carts-reads-the-cf-card-the-ram-and-the-cart).
+- **2026-11-21 · Flash Cart Rev 1.0, 512 KB build:** in the ACE, with BankedDemo, for its input. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-21--bankeddemos-input).
+- **2026-11-15 · Main Board Rev 1.0:** in today's KIM, with the COB's Clock Card. See 6502-KIM
+  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-15--the-clock-card-rev-10).
+- **2026-11-11 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 at 1 MHz with the 74HCT00, and the
+  1 MB cart again after an ultrasonic clean. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-11--the-flash-carts-at-1-mhz-with-the-74hct00-the-other-writes-and-an-r65c51p2).
+- **2026-11-11 · Main Board Rev 1.0:** in today's KIM for BIOS 1.7 and the KC Monitor v1.1. See 6502-KIM
+  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-11--bios-17-and-the-kc-monitor-v11).
+- **2026-11-10 · Main Board Rev 1.0:** in today's KIM at 2 MHz. See 6502-KIM
+  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-read-fault-at-2-mhz).
+- **2026-11-10 · Main Board Rev 1.0, Flash Cart Rev 1.0, 1 MB build:** the cart in today's KIM: 0 in every condition.
+  See 6502-KIM [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-flash-cart-in-the-kim).
+- **2026-11-10 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 from power-on, cooled, tapped and
+  reflowed. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-carts-reads-the-bisections-first-state-a-cold-cart-and-the-tap-test).
+- **2026-11-09 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 for the read tests, steps 1 to 6. See
+  6502-ACE [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-1-mb-carts-reads-steps-1-to-6).
+- **2026-11-09 · Flash Cart Rev 1.0, 512 KB and 1 MB builds:** their first runs on a machine, the ACE: BankedDemo, the
+  bank test and a save. See 6502-ACE
+  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-flash-cart-on-the-ace-bankeddemo-the-bank-test-and-a-save).
+- **2026-11-03 · Main Board Rev 1.0:** in today's KIM for its baseline against KIMULATOR 1.3.0. See 6502-KIM
+  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-03--a-baseline-against-kimulator-130).

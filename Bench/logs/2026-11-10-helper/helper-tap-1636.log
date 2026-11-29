@@ -1,0 +1,16 @@
+verify 1 start 16:36:08
+Waiting for the Flash Helper to come up...
+Read back and compared in 50.2 s.
+CartReads-1M.crt: every byte of the cart matches the image.
+verify 2 start 16:37:00
+Waiting for the Flash Helper to come up...
+Read back and compared in 50.2 s.
+CartReads-1M.crt: every byte of the cart matches the image.
+verify 3 start 16:37:53
+Waiting for the Flash Helper to come up...
+6502-flash: READ_PAGE: no reply from the Flash Helper in 2000 ms. Is the firmware running on it?
+verify 4 start 16:38:46
+Waiting for the Flash Helper to come up...
+Read back and compared in 50.2 s.
+CartReads-1M.crt: every byte of the cart matches the image.
+end 16:39:39
