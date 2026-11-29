@@ -31,6 +31,7 @@ writes no log of its own: add its session's entry by hand, in the same form.
 | `tools/flash-cart-bringup/scripts/` | The bring-up's host scripts. They import `session.js` from the current directory, so run them from `Firmware/FH Programmer/host/src`; most need the diagnostic firmware, and their first lines say which. Some name the serial port directly: check it first |
 | `tools/flash-cart-bringup/fhdiag/` | The FH Programmer with three diagnostic commands added to `src/protocol.cpp`: `$40` runs a list of raw bus operations (write, read, a `RESB` pulse, a delay, a held write, a held read), and `$41` measures the Mega's supply against its 1.1 V bandgap. Build and upload it with `pio run -t upload` from that folder, and put the normal firmware back afterwards from `Firmware/FH Programmer` |
 | `tools/flash-cart-bringup/banktest/` | The bank test and the read tests the Flash Cart first ran on the ACE (`BankTest`, `ReadTwice`, `ReadModes`), with their image maker and readers; their README has the build. Their serial captures are in 6502-ACE's `Bench/logs/2026-11-09-flash-cart/` |
+| `writeups/` | The bring-up's working notes, copied unchanged on 2026-11-29 so none of their reasoning is lost; [its README](writeups/README.md) says how to read them |
 
 Only plain text goes in git. The cart images and the EEPROM and ATmega reads stay on the bench machine, in the working
 folder `6502-WORKING`'s `archive/` (`flash-cart-bringup-2026-11-09/banktest/` and `p11/cart-reads/build/`).
