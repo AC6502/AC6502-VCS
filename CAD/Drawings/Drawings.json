@@ -4,11 +4,23 @@
   "approved": "2026-11-29"
  },
  "tops": {
-  "Output Board/Rev 1.1": {},
-  "Main Board/Rev 1.1": {},
-  "Input Board/Rev 1.1": {},
-  "Output Board/Rev 1.0": {},
-  "Main Board/Rev 1.0": {},
-  "Input Board/Rev 1.0": {}
+  "Output Board/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Main Board/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Input Board/Rev 1.1": {
+   "approved": "2026-11-29"
+  },
+  "Output Board/Rev 1.0": {
+   "approved": "2026-11-29"
+  },
+  "Main Board/Rev 1.0": {
+   "approved": "2026-11-29"
+  },
+  "Input Board/Rev 1.0": {
+   "approved": "2026-11-29"
+  }
  }
 }
