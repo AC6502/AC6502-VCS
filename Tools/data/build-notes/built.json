@@ -89,7 +89,7 @@
   "read": [
    "6502-VCS/CAD/Images/Main Board/Rev 1.0/Front.png"
   ],
-  "sha1": "33314eac5a11c14bc2b641f6ea9c81c7b41b7e61"
+  "sha1": "5d9640f0fcc89c2bee1b3d4a1e7d2a29a9ff0307"
  },
  "rev11": {
   "calls": [
@@ -171,6 +171,6 @@
   "read": [
    "6502-VCS/CAD/Images/Main Board/Rev 1.1/Front.png"
   ],
-  "sha1": "c735b3fb7535d04575fc6f8930ade97e58e33755"
+  "sha1": "1f57eda225eb9a2c9865b3f674f747d46cfa8f35"
  }
 }

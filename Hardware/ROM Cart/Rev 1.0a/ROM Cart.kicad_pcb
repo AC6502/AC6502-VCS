@@ -2682,9 +2682,6 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/00000000-0000-0000-0000-0000605fe4a5")
-		(sheetname "/")
-		(sheetfile "ROM Cart.kicad_sch")
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3030,9 +3027,6 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/00000000-0000-0000-0000-0000605fef09")
-		(sheetname "/")
-		(sheetfile "ROM Cart.kicad_sch")
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3132,9 +3126,6 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/00000000-0000-0000-0000-0000605ff14c")
-		(sheetname "/")
-		(sheetfile "ROM Cart.kicad_sch")
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -3830,9 +3821,6 @@
 			)
 		)
 		(property ki_fp_filters "MountingHole*")
-		(path "/00000000-0000-0000-0000-0000605ff343")
-		(sheetname "/")
-		(sheetfile "ROM Cart.kicad_sch")
 		(attr board_only exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle

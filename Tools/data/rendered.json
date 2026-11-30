@@ -7,9 +7,9 @@
  "VCS|Input Board|1.1": "7bbf9cea33a71bbcec23115ec567d5b4a4d60c00",
  "VCS|Main Board|1.0": "6705e882f95c2bec186125e151b580290e45eb4d",
  "VCS|Main Board|1.1": "cb43acbaba53d2352d787c2b14109fd37351c6a5",
- "VCS|Output Board|1.0": "70ab5729277a6d4247df8d9d0729a8eb05af9702",
- "VCS|Output Board|1.1": "f4b569aa86e2e17a01a2dfc9622ddadebafecff8",
- "VCS|ROM Cart|1.0a": "037bbcf668e5bce50e49920b11e1b6fe9f54b8e7",
+ "VCS|Output Board|1.0": "bc57e6131bc3ec7813d588996c8710578d1830b0",
+ "VCS|Output Board|1.1": "eadd252ec02483e9290012533134ccb1c8b10fcf",
+ "VCS|ROM Cart|1.0a": "8a920005aa5a4e2d523e5e1ec90848a8477ee69f",
  "VCS|ROM Cart|1.0b": "0af800aacdcfe8ca838e1edb10b0b4d57321f8b9",
  "VCS|ROM Cart|1.1": "7b20a333911f73de191e7acaaea0fcf12c30d669",
  "_about": "What each revision's PCB looked like when its images were rendered. Tools/board-images/render.py writes it, and derived-check.py compares."
