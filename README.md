@@ -361,7 +361,7 @@ The table lists every off-board header on each board's newest revision, read fro
 - **[VCS Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/VCS%20Build%20Guide.pdf)**: the Main Board, Input Board and Output Board at Rev 1.0, the ROM Cart 1.0a and 1.0b, the Flash Cart and the Flash Helper, with the ten changes the Rev 1.0 boards take: the Main Board's pull-ups and the jumpers Rev 1.1 wires in, the Output Board's interrupt jumper, and the optional ones. Then the jumpers, the programmed parts, the meter checks and the first power-on.
 - **[VCS Rev 1.1 Build Guide](Docs/Build%20Guide/Rev%201.1/VCS%20Build%20Guide.pdf)**: the same boards at Rev 1.1. Rev 1.1 needs no hand work, and the guide says so: it gives the parts that matter, the jumpers, the programmed parts, the meter check and the first power-on.
 
-`Tools/build-notes/make.py` builds both from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
+`Tools/forge/forge build` builds both (with `Tools/build-notes/`) from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
 
 ## Bench
 

@@ -1,0 +1,37 @@
+{
+ "_about": "Each board revision's parts-list data the KiCad files can't hold (bom/apply.py, bom/gen_bom.py): fit, a reference's catalogue part where the build notes fit something else; dnp, a reference's Value when it's not fitted; extra, rows not on the board (shunts come from jumpers.json); skip, references left out; note, a line under its table; strip, header pins cut from a strip a footprint doesn't count; notes, a line on one reference's row; issues, a known issue on one reference; board_issue, one on the whole revision; silk_says, what the parts list says the silk prints, where the silk alone doesn't tell.",
+ "VCS|Flash Cart|1.0": {
+  "notes": {
+   "U8": "For assembly by JLCPCB, turn U8 to 90° in the placement review: this revision's positions.csv gives 0°, which is 90° short for a SOT-23-5."
+  }
+ },
+ "VCS|Input Board|1.0": {
+  "issues": {
+   "U2": "The silk says ATmega1284-P; fit the ATmega1284 listed here."
+  }
+ },
+ "VCS|Main Board|1.0": {
+  "fit": {
+   "R4": "10k|R_0805_2012Metric",
+   "R10": "10k|R_0805_2012Metric",
+   "R11": "10k|R_0805_2012Metric",
+   "R12": "10k|R_0805_2012Metric",
+   "R13": "10k|R_0805_2012Metric",
+   "R14": "10k|R_0805_2012Metric"
+  },
+  "issues": {
+   "J10": "Fit a box header for a ribbon cable. The silk shows a plain header, but the holes are the same. Pin 1 is the square pad, and the notch faces the even-numbered pins."
+  }
+ },
+ "VCS|Output Board|1.0": {
+  "issues": {
+   "J1": "`VDD` is the supply for a real SID at pin 28: 12 V for a 6581, 9 V for an 8580. The standard build does not provide it, and it has never been tested. Leave it unconnected with an ARMSID."
+  }
+ },
+ "VCS|ROM Cart|1.0a": {
+  "silk_says": "Rev 1.0. U1's label tells them apart: AT28C256 is Rev 1.0a"
+ },
+ "VCS|ROM Cart|1.0b": {
+  "silk_says": "Rev 1.0. U1's label tells them apart: AT27C256 is Rev 1.0b"
+ }
+}

@@ -1,6 +1,6 @@
 """The VCS Rev 1.1 build guide: the Main Board, Input Board and Output Board at Rev 1.1, the ROM Cart 1.1, the Flash
 Cart 1.1 and the Flash Helper 1.1. Rev 1.1 needs no hand work, so the guide gives the parts that matter, the jumpers,
-the programmed parts, the meter check and the first power-on. Tools/build-notes/make.py builds it into
+the programmed parts, the meter check and the first power-on. Tools/build-notes/guides.py builds it into
 Docs/Build Guide/Rev 1.1/VCS Build Guide.pdf."""
 from guide import *  # noqa: F401,F403
 from _vcs_common import boards_page, jumpers_page, programmed_and_power_on

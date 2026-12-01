@@ -1,5 +1,5 @@
 """The VCS Rev 1.0 build guide: the Main Board, Input Board and Output Board at Rev 1.0, the ROM Cart 1.0a and 1.0b,
-the Flash Cart and the Flash Helper. Tools/build-notes/make.py builds it into Docs/Build Guide/Rev 1.0/VCS Build
+the Flash Cart and the Flash Helper. Tools/build-notes/guides.py builds it into Docs/Build Guide/Rev 1.0/VCS Build
 Guide.pdf. The text follows BOM.md's build notes; the figures are drawn from the boards' PCB files."""
 from guide import *  # noqa: F401,F403
 from figs import marked
