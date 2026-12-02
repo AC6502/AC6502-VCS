@@ -242,9 +242,9 @@
 <text x="408" y="185.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
 <text x="500" y="185.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Used by</text>
 <line x1="408" y1="186.45" x2="604" y2="186.45" stroke="#16202c" stroke-width="0.25"/>
-<text x="408" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-male</text>
+<text x="408" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-male</text>
 <text x="500" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 standoff, female-female</text>
+<text x="408" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-female</text>
 <text x="500" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
 <text x="408" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 pan head</text>
 <text x="500" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
@@ -258,7 +258,7 @@
 <text x="500" y="221.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
 <text x="408" y="232.4" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
 <text x="408" y="238.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 pan head through the back of the plate, a female-male</text>
-<text x="408" y="242.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">standoff, the board, a female-female standoff, the top, and an M3 × 6 pan head.</text>
+<text x="408" y="242.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 pan head.</text>
 <text x="408" y="248.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 countersunk screw from the top, through the plate, into a nut</text>
 <text x="408" y="252.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">in the part below.</text>
 <text x="408" y="258.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>

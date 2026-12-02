@@ -33,7 +33,7 @@ Every revision of every board in this repository, and what is known about each. 
 | ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
 | ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
 | ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
-| VCS Board | 1.0 | Drawn | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | — | — |  |
+| VCS Board | 1.0 | Drawn | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | yes | — |  |
 
 JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is from the listings as saved on 2026-10-23.
 
@@ -181,6 +181,8 @@ What changed in each revision of each board, newest first. The table above has t
 - The netlist was compared with the ACE Board 1.1, the KIM Board 1.1, the three VCS boards 1.1 and the GPIO Card 1.1 on 2026-12-02. Every difference is one of these: the parts left out; the ACE's `IO ENABLE` switch; the Output Board's window jumpers; `SOB`, which is on the Main Board's pull-up and here tied to VCC; and the pin order of the reset transistor and the reset header.
 - The owner routed it by hand. DRC shows no errors and nothing unrouted, and the PCB matches the schematic. DRC's 16 warnings are silkscreen within 0.15 mm of a pad, inside the footprints of J8, D3, TP1 and TP2, and the jack's polarity symbol, which differs from KiCad's library copy.
 - Holes: four at the corners, 6 mm from the edges, and two for the ACE Board's printed VGA Adapter, beside the same notch as the ACE's. The middle has no hole: the board is drawn to rest there on a nylon standoff on the plate (owner, 2026-12-02), and a keep-out, `SUPPORT`, keeps pads away from it. Tracks and vias may cross it, so the standoff can't be metal.
+
+- The top panel in `CAD/Tops/VCS Board/Rev 1.0/` and the plate in `CAD/Parts/VCS Board Plate/` were made from the routed board on 2026-12-02. Their drawings are drafts until the owner approves them.
 
 Where each part comes from, by its designator on the source board:
 
