@@ -138,6 +138,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 - **D2 and JP1:** fit D2, and leave JP1 bridged for the W65C22N. For a W65C22S, cut JP1.
 - **J4 (AUDIO L) and J5 (AUDIO R), the two RCA jacks, are wired together:** both carry the SID's one output, the same signal, so a stereo amplifier's two inputs each get the sound. Either jack alone gives all of it, so a builder can fit just one and leave the other off to save its cost; each jack's parts-list row is the whole of that part.
 - **J6, J7, J11 and J12** are off-board headers, for a machine in a full enclosure. A standard build leaves them empty; the README's [Off-board headers](README.md#off-board-headers) has each one.
+- **The support under the middle of the board** is a nylon standoff, never a metal one: tracks and vias run under its face, with only the solder mask between.
 - **Joysticks and a keyboard** need helpers from [6502-COB](https://github.com/acwright/6502-COB), which aren't in this parts list: a **Joystick Helper** or a **GPIO Helper** for each stick, on J1 (PORT A) and J2 (PORT B), and a **Keyboard Encoder Helper** for a keyboard.
 
 <!-- End of build notes. -->

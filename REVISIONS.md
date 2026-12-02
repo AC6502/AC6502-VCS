@@ -180,7 +180,7 @@ What changed in each revision of each board, newest first. The table above has t
 - The 74HC138 (U10) drives the windows of the 65C22, the SID and the video chip directly, with no `IO ENABLE` switch. `SOB` and the RAM, ROM and gate wiring are the ACE Board 1.1's.
 - The netlist was compared with the ACE Board 1.1, the KIM Board 1.1, the three VCS boards 1.1 and the GPIO Card 1.1 on 2026-12-02. Every difference is one of these: the parts left out; the ACE's `IO ENABLE` switch; the Output Board's window jumpers; `SOB`, which is on the Main Board's pull-up and here tied to VCC; and the pin order of the reset transistor and the reset header.
 - The owner routed it by hand. DRC shows no errors and nothing unrouted, and the PCB matches the schematic. DRC's 16 warnings are silkscreen within 0.15 mm of a pad, inside the footprints of J8, D3, TP1 and TP2, and the jack's polarity symbol, which differs from KiCad's library copy.
-- Holes: four at the corners, 6 mm from the edges, and two for the ACE Board's printed VGA Adapter, beside the same notch as the ACE's. The middle has no hole: the board is drawn to rest there on a standoff on the plate, and a keep-out, `SUPPORT`, keeps pads away from it.
+- Holes: four at the corners, 6 mm from the edges, and two for the ACE Board's printed VGA Adapter, beside the same notch as the ACE's. The middle has no hole: the board is drawn to rest there on a nylon standoff on the plate (owner, 2026-12-02), and a keep-out, `SUPPORT`, keeps pads away from it. Tracks and vias may cross it, so the standoff can't be metal.
 
 Where each part comes from, by its designator on the source board:
 

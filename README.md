@@ -115,7 +115,7 @@ The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Outpu
 
 **No I/O switches or jumpers.** The video chip, the SID and the 65C22 are wired to the windows where the BIOS looks for them. The one jumper, JP1, ships as the board needs it; see [Jumpers](#jumpers).
 
-**The support under the middle.** The board has a screw hole at each corner and none in the middle. It's drawn to rest there on one standoff on the base plate, under the CPU. Its plate and its top panel aren't drawn yet.
+**The support under the middle.** The board has a screw hole at each corner and none in the middle. It's drawn to rest there on one **nylon** standoff on the base plate, under the CPU. Don't use a metal one: tracks and vias run under its face, with only the solder mask between. Its plate and its top panel aren't drawn yet.
 
 ### Main Board
 `Hardware/Main Board/`
