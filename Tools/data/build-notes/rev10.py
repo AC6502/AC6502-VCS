@@ -1,5 +1,5 @@
 """The VCS Rev 1.0 build guide: the Main Board, Input Board and Output Board at Rev 1.0, the ROM Cart 1.0a and 1.0b,
-the Flash Cart and the Flash Helper. Tools/build-notes/guides.py builds it into Docs/Build Guide/Rev 1.0/VCS Build
+the Flash Cart and the Flash Helper, and the VCS Board 1.0, the whole console on one board. Tools/build-notes/guides.py builds it into Docs/Build Guide/Rev 1.0/VCS Build
 Guide.pdf. The text follows BOM.md's build notes; the figures are drawn from the boards' PCB files."""
 from guide import *  # noqa: F401,F403
 from figs import marked
@@ -10,7 +10,7 @@ GUIDE = {
     'rev': '1.0',
     'boards': [('VCS', 'Main Board', '1.0'), ('VCS', 'Input Board', '1.0'), ('VCS', 'Output Board', '1.0'),
                ('VCS', 'ROM Cart', '1.0a'), ('VCS', 'ROM Cart', '1.0b'), ('VCS', 'Flash Cart', '1.0'),
-               ('VCS', 'Flash Helper', '1.0')],
+               ('VCS', 'Flash Helper', '1.0'), ('VCS', 'VCS Board', '1.0')],
     'svgs': {'main': ('VCS', 'Main Board', '1.0'), 'out': ('VCS', 'Output Board', '1.0'),
              'in': ('VCS', 'Input Board', '1.0')},
 }
@@ -28,10 +28,57 @@ PARTS = [
 ]
 
 
+VB_PARTS = [
+    ['U4, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it, and the silkscreen names it. Don\'t substitute an Alliance AS6C62256: it has misread on the family\'s machines.'],
+    ['U1, X1', 'W65C02S, and a 1 MHz can', 'The can drives <code>PHI2</code> directly. Solder it in, with no socket.'],
+    ['U3', 'A pico9918', 'Its own firmware runs BIOS 1.x. <code>A1</code> reaches its <code>MODE1</code>, so a PICO9918 PRO running 6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x.'],
+    ['D1', 'BAT85', 'Always fit it: it is the only path from the pico9918\'s interrupt to <code>IRQB</code>.'],
+    ['U2, D2, JP1', 'W65C22N, BAT85, JP1 left bridged', 'For a W65C22S, cut JP1.'],
+    ['U6', 'ARMSID', 'It needs nothing at pin 28.'],
+    ['J4, J5', 'Two RCA jacks', 'Both carry the SID\'s one output. Either alone gives all of it, so one can be left off.'],
+    ['J6, J7, J11, J12', 'Nothing', 'Headers for a case with its own jacks, switch or LED. A standard build leaves them empty.'],
+]
+
+
+def vcs_board():
+    a = f'''
+{h2(None, "The VCS Board")}
+<p>The whole VCS on one board: the Main Board, the Output Board and the Input Board's 65C22, without the keyboard controller. It needs no hand work, and it is all through-hole.</p>
+{info("<b>No VCS Board has been made yet.</b> These pages come from its files and the tested boards its circuits copy.")}
+{render('VCS', 'VCS Board', '1.0', width='88%')}
+<div class="cap" style="text-align:center"><b>The VCS Board Rev 1.0,</b> rendered from its PCB.</div>
+{warn("<b>Power:</b> a regulated 5 V DC supply, <b>centre positive</b>, in the barrel jack, J8. It goes straight to the power switch, SW1, and nothing protects the board from a reversed supply.")}
+<h3>The parts that matter</h3>
+{table(["Where", "Fit", "Why"], VB_PARTS, ["80pt", "140pt", None])}
+'''
+    b = f'''
+{h2(None, "The VCS Board: check it with the meter, with no power on")}
+<p>Use the continuity beep, with every chip in its socket.</p>
+{table(["From", "To", "What this checks", "Expect"], [
+    ["U1 pin 8 (VCC)", "U1 pin 21 (GND)", "VCC and GND not shorted", "<b>No steady beep.</b> A short chirp is the capacitors charging"],
+    ["U1 pin 8 (VCC)", "SW1 pin 1", "The CPU has power through the switch", "Beep"],
+    ["D1, the banded end", "U3 pin 16", "D1 the right way round", "Beep"],
+], ["96pt", "92pt", None, "150pt"])}
+<div class="warn" style="margin-top:6pt"><b>A steady beep from VCC to GND:</b> don't power the board. Look for a chip in its socket the wrong way round, a solder bridge, or a part in the wrong holes.</div>
+{h2(None, "The VCS Board: the programmed parts")}
+{table(["Part", "Program it with", "How"], [
+    ["U5, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of 6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
+    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running 6502-PICOVDP, set up as the 6502-ACE README's <i>Video card</i> section says"],
+], ["96pt", "170pt", None])}
+{h2(None, "The VCS Board: joysticks and a keyboard")}
+<p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. A joystick plugs in through a helper from 6502-COB: the <b>Joystick Helper</b> for a DB-9 stick, with its pull-ups, or the <b>GPIO Helper</b>. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
+{h2(None, "The VCS Board: first power-on")}
+{boxes("A VGA monitor on the pico9918's video adapter.", "No cartridge in the slot, J9, for the first run.", "The supply in J8. Switch on with SW1: the power LED, D3, lights.")}
+<p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.8 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds BASIC starts.</p>
+{boxes("The reset button, SW3, brings back the start screen.", "With a keyboard: <code>PRINT PEEK(781)</code> prints <b>224</b>, the 65C22 (32), the SID (64) and the video chip (128).", "Switch off, fit a cartridge, and switch on: the cartridge's program starts in place of the start screen.")}
+'''
+    return [a, b]
+
+
 def pages(G):
     p1 = f'''
 <h1>VCS Rev 1.0: Build Guide</h1>
-<p class="sub">How to build a VCS from Rev 1.0 boards. The Main Board 1.0 sets with jumpers what Rev 1.1 wires in, and the Output Board 1.0 needs one cut; the other boards need nothing beyond their parts lists. Rev 1.1 makes these changes on the PCB.</p>
+<p class="sub">How to build a VCS from Rev 1.0 boards. The Main Board 1.0 sets with jumpers what Rev 1.1 wires in, and the Output Board 1.0 needs one cut; the other boards need nothing beyond their parts lists. The VCS Board, the whole console on one board, has its own two pages at the end. Rev 1.1 makes these changes on the PCB.</p>
 {changes_table([
     ("R4 and R10–R14 are 10 kΩ, not 1 kΩ", "Main Board 1.0", "Every board"),
     ("Cartridges: two shunts on J5, or bridge JP3 and JP4", "Main Board 1.0", "Every board"),
@@ -114,4 +161,4 @@ def pages(G):
 ], ["86pt", "92pt", None, "150pt"])}
 {programmed_and_power_on(G, "A 5 V USB supply in the Main Board's USB-C port, J3, and the switch on J1 on, if change 3 wired one.")}
 '''
-    return [p1, boards_page(G) + parts, jumpers_page(G), p4, p5, p6, p7, p8]
+    return [p1, boards_page(G) + parts, jumpers_page(G), p4, p5, p6, p7, p8, *vcs_board()]

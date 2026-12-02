@@ -33,6 +33,7 @@ Every revision of every board in this repository, and what is known about each. 
 | ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
 | ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
 | ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
+| VCS Board | 1.0 | Drawn | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | — | — |  |
 
 JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is from the listings as saved on 2026-10-23.
 
@@ -169,3 +170,82 @@ What changed in each revision of each board, newest first. The table above has t
 - This board used to live in the 6502-COB project, and it was ordered from there. It is now the VCS's CPU and memory board.
 - The PCB file was restored to that layout on 2026-11-04. The later edits are kept in Rev 1.1. The schematic and BOM are today's, and they match this copper.
 - The schematic draws R4, the `RESB` pull-up, with the other pull-ups, R10–R14, as Rev 1.1's does. The netlist is unchanged, so the board is the same (2026-11-06).
+
+### VCS Board
+
+**Rev 1.0** (drawn, not yet made)
+
+- A new board (owner, 2026-12-01): the whole VCS on one through-hole board, 210 × 100 mm. It joins the Main Board 1.1, the Output Board 1.1 and the Input Board 1.1's 65C22. The Input Board's keyboard controller is left out, with its 16 MHz clock, programming header, matrix header and PS/2 socket (owner, 2026-12-02).
+- The schematic is the ACE Board 1.1's drawing without its serial port, RTC, storage, extended RAM and keyboard parts. The reset circuit and the 1 MHz can are the KIM Board 1.1's, with the ACE's `RESET SW` header added. `PORT A` and `PORT B` are box headers wired as the COB GPIO Card 1.1's.
+- The 74HC138 (U10) drives the windows of the 65C22, the SID and the video chip directly, with no `IO ENABLE` switch. `SOB` and the RAM, ROM and gate wiring are the ACE Board 1.1's.
+- The netlist was compared with the ACE Board 1.1, the KIM Board 1.1, the three VCS boards 1.1 and the GPIO Card 1.1 on 2026-12-02. Every difference is one of these: the parts left out; the ACE's `IO ENABLE` switch; the Output Board's window jumpers; `SOB`, which is on the Main Board's pull-up and here tied to VCC; and the pin order of the reset transistor and the reset header.
+- The owner routed it by hand. DRC shows no errors and nothing unrouted, and the PCB matches the schematic. DRC's 16 warnings are silkscreen within 0.15 mm of a pad, inside the footprints of J8, D3, TP1 and TP2, and the jack's polarity symbol, which differs from KiCad's library copy.
+- Holes: four at the corners, 6 mm from the edges, and two for the ACE Board's printed VGA Adapter, beside the same notch as the ACE's. The middle has no hole: the board is drawn to rest there on a standoff on the plate, and a keep-out, `SUPPORT`, keeps pads away from it.
+
+Where each part comes from, by its designator on the source board:
+
+| VCS Board | Value | ACE Board 1.1 | KIM Board 1.1 | Main Board 1.1 | Output Board 1.1 | GPIO Card 1.1 | Input Board 1.1 |
+|---|---|---|---|---|---|---|---|
+| C1 | 2.2nF | C4 | — | — | C2 | — | — |
+| C2 | 2.2nF | C7 | — | — | C3 | — | — |
+| C3 | 1uF | C8 | — | — | C1 | — | — |
+| C4 | 100nF | — | C5 | C1 | — | — | — |
+| C5 | 10uF | — | C6 | C2 | — | — | — |
+| C6 | 100nF | C9 | — | — | — | — | — |
+| C7 | 100nF | C10 | — | — | — | — | — |
+| C8 | 100nF | C11 | — | — | — | — | — |
+| C9 | 100nF | C12 | — | — | — | — | — |
+| C10 | 100nF | C13 | — | — | — | — | — |
+| C11 | 100nF | C14 | — | — | — | — | — |
+| C12 | 100nF | C20 | — | — | — | — | — |
+| C13 | 100nF | C21 | — | — | — | — | — |
+| C14 | 100nF | C22 | — | — | — | — | — |
+| C15 | 100nF | C23 | — | — | — | — | — |
+| C16 | 100nF | C24 | — | — | — | — | — |
+| C17 | 100nF | C25 | — | — | — | — | — |
+| C18 | 10uF | C31 | — | — | — | — | — |
+| D1 | BAT85 | D4 | — | — | D1 | — | — |
+| D2 | BAT85 | D6 | — | — | — | D1 | D1 |
+| D3 | POWER LED | D1 | — | — | — | — | — |
+| J1 | PORT A | J10 | — | — | — | J3 | J2 |
+| J2 | PORT B | J9 | — | — | — | J4 | J1 |
+| J3 | PADDLES | J7 | — | — | — | — | — |
+| J4 | AUDIO L | J11 | — | — | J2 | — | — |
+| J5 | AUDIO R | J14 | — | — | J3 | — | — |
+| J6 | AUDIO | J15 | — | — | — | — | — |
+| J7 | RESET SW | J3 | — | J4 | — | — | — |
+| J8 | 5V DC | J16 | — | — | — | — | — |
+| J9 | CART | J17 | — | J9 | — | — | — |
+| J10 | BUS | J18 | — | J10 | — | — | — |
+| J11 | VCC | J19 | — | — | — | — | — |
+| J12 | POWER LED | J20 | — | — | — | — | — |
+| JP1 | IRQ jumper, bridged | JP3 | — | — | — | JP1 | JP1 |
+| Q1 | 2N3904 | — | Q1 | Q1 | — | — | — |
+| R1 | 10k | R2 | — | R13 | — | — | — |
+| R2 | 10k | R3 | — | R12 | — | — | — |
+| R3 | 10k | R4 | — | R11 | — | — | — |
+| R4 | 10k | R5 | — | R10 | — | — | — |
+| R5 | 10k | R37 | — | R4 | — | — | — |
+| R6 | 1k | R25 | — | R9 | — | — | — |
+| R10 | 1k | R24 | — | — | R1 | — | — |
+| R11 | 1M | — | R16 | R2 | — | — | — |
+| R12 | 47k | — | R17 | R3 | — | — | — |
+| R13 | 10k | — | R18 | R8 | — | — | — |
+| R14 | 330 | R26 | — | — | — | — | — |
+| SW1 | POWER | SW68 | — | — | — | — | — |
+| SW3 | RESET | — | SW26 | SW1 | — | — | — |
+| TP1 | VCC | TP1 | — | — | — | — | — |
+| TP2 | GND | TP2 | — | — | — | — | — |
+| U1 | W65C02S | U1 | — | U6 | — | — | — |
+| U2 | W65C22N | U2 | — | — | — | U2 | U1 |
+| U3 | Pico9918A | U3 | — | — | U1 | — | — |
+| U4 | HM62256LP-70 | U7 | — | U2 | — | — | — |
+| U5 | AT28C256 | U8 | — | U3 | — | — | — |
+| U6 | ARMSID | U9 | — | — | U2 | — | — |
+| U7 | 74HC00 | U11 | — | U4 | — | — | — |
+| U8 | 74HC00 | U14 | — | — | — | — | — |
+| U9 | 74HC00 | U16 | — | U7 | — | — | — |
+| U10 | 74HC138 | U19 | — | — | U4 | — | — |
+| U11 | 74HC138 | U20 | — | — | U3 | — | — |
+| U12 | LM555 | — | U12 | U1 | — | — | — |
+| X1 | 1 MHz | — | X1 | X1 | — | — | — |

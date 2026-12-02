@@ -43,7 +43,8 @@
   "VCS|Input Board|1.1",
   "VCS|Main Board|1.1",
   "VCS|Output Board|1.1",
-  "VCS|ROM Cart|1.1"
+  "VCS|ROM Cart|1.1",
+  "VCS|VCS Board|1.0"
  ],
  "never": [],
  "ordered": {},
@@ -95,6 +96,10 @@
   "VCS|ROM Cart|1.1": [
    "Proven design",
    "Either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places"
+  ],
+  "VCS|VCS Board|1.0": [
+   "Untested",
+   "A new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made"
   ]
  },
  "_replaced": "A made revision whose number a newer design took, by the owner's ruling. Each entry keeps the made boards' JLCPCB order, its date, the commit they were made from, and the last commit that holds the made files; the revision itself is drawn, in 'drawn'. The tools treat it as drawn; register.py names the made boards in its notes.",

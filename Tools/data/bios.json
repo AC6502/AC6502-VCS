@@ -74,5 +74,15 @@
   "category": "nothing to support",
   "reason": "A programmer for the Flash Cart, on an Arduino Mega: it's never in a machine.",
   "source": "Schematic"
+ },
+ {
+  "repo": "VCS",
+  "board": "VCS Board",
+  "revs": [
+   "1.0"
+  ],
+  "category": "compatible",
+  "reason": "The BIOS finds the 65C22 in IO 6 (`$9400`), the SID in IO 7 (`$9800`) and the pico9918, a TMS9918A to BIOS 1.x, in IO 8 (`$9C00`): the board wires each to its window, so there are no I/O jumpers. `A1` reaches the pico9918's `MODE1`, so it also runs BIOS 2.x with a PICO9918 PRO running 6502-PICOVDP, as the ACE does. There is no keyboard controller on the board: a keyboard needs the COB's Keyboard Encoder Helper on the port headers. No VCS Board has been built yet.",
+  "source": "Schematic; BIOS 1.x `Kernal.asm` `ProbeGPIO`, `ProbeSID`, `ProbeVideo`; BIOS 2.x `Kernal.asm` `ProbeVideo`"
  }
 ]

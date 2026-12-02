@@ -15,17 +15,21 @@ NEEDS = {
     ('Flash Cart', '1.1'): 'Nothing beyond its parts list, but its 0.5 mm parts make JLCPCB assembly the way to get one',
     ('Flash Helper', '1.0'): 'Nothing: build it from its parts list',
     ('Flash Helper', '1.1'): 'Nothing by hand',
+    ('VCS Board', '1.0'): 'Nothing by hand: build it from its parts list, then the last two pages',
 }
 
 
 def boards_page(G):
     rev = G['rev']
+    one = [b for b in G['boards'] if b[1] == 'VCS Board']
+    three = [b for b in G['boards'] if b[1] != 'VCS Board']
     other = ('A Rev 1.1 board is in the VCS Rev 1.1 guide. The boards plug into each other the same way at either revision, so a VCS can mix them: each board follows its own revision\'s guide.' if rev == '1.0' else
              'A Rev 1.0 board is in the VCS Rev 1.0 guide: the Main Board 1.0 and the Output Board 1.0 need hand work this guide doesn\'t cover. The boards plug into each other the same way at either revision, so a VCS can mix them: each board follows its own revision\'s guide.')
     return f'''
 {h2(None, "The boards in this build")}
-<p>The VCS is three boards, the <b>Main Board</b>, the <b>Input Board</b> and the <b>Output Board</b>, and the cartridges it plays: the <b>ROM Cart</b> and the <b>Flash Cart</b>. The <b>Flash Helper</b> programs a Flash Cart from a computer, through an Arduino Mega 2560.</p>
-{boards_table(G, NEEDS)}
+<p>The VCS is three boards, the <b>Main Board</b>, the <b>Input Board</b> and the <b>Output Board</b>, and the cartridges it plays: the <b>ROM Cart</b> and the <b>Flash Cart</b>. The <b>Flash Helper</b> programs a Flash Cart from a computer, through an Arduino Mega 2560. {'The <b>VCS Board</b> is the other way to build one: the whole console on one board, with the same cartridges.' if one else 'The VCS Board, the whole console on one board, is in the VCS Rev 1.0 guide.'}</p>
+{boards_table(G, NEEDS, three)}
+{'<h3>The VCS Board build</h3>' + boards_table(G, NEEDS, one) if one else ''}
 <p style="margin-top:4pt">{other} {LABEL_NOTE}</p>
 <h3>Joysticks</h3>
 <p>The Input Board has no joystick connector of its own. The joysticks share its VIA's ports with the keyboard encoder and connect through J1, PORT B, and J2, PORT A, through a helper from 6502-COB: the GPIO Helper, or the Joystick Helper for a DB-9 with its pull-ups. Budget one helper per stick.</p>
