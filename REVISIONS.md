@@ -66,6 +66,7 @@ What changed in each revision of each board, newest first. The table above has t
 
 - The silkscreen says `ATmega1284` at U2, the part the BOM lists. Rev 1.0's says `ATmega1284-P`. C2 and C4 stay 22 pF as on Rev 1.0, the value every made board was built and tested with (2026-11-11). Rev 1.1 was drawn with 20 pF from 2026-11-04 to 2026-11-11, and never made that way.
 - Adds `R2` and `R3`, 10kΩ 0805 pull-ups from `PS2CLK` and `PS2DATA` to `VCC` beside the PS/2 socket, `J3` (2026-11-22). Rev 1.0's PS/2 lines rest on the ATmega's internal pull-ups alone (about 20–50 kΩ), so a spike coupled from elsewhere on the board can cross the input threshold as a false clock edge and corrupt a key. The IB Controller firmware ignores such edges, and the resistors make the lines stiff enough that few spikes reach it. With the internal pull-up in parallel, each line sees about 7.5 kΩ, within a PS/2 host's usual range. They are surface-mount, as `R1` is. The holes and outline are Rev 1.0's, so Rev 1.0's top panel fits.
+- The silkscreen and the schematic name U1 `W65C22N`, the WDC part the parts list orders, where Rev 1.0's say `65C22` (2026-12-02). A W65C22S fits too: cut `JP1`, so its interrupt goes through the diode.
 
 **Rev 1.0**
 
@@ -160,6 +161,7 @@ What changed in each revision of each board, newest first. The table above has t
 - SW1, the reset switch, is marked surface-mount, as its pads are (2026-11-15): the `Tact Switch SMD 5.1mm` footprint was marked through-hole. The parts list now shows it pre-soldered by JLCPCB.
 - The switch headers' values are `POWER SW`, `RESET SW` and `CLOCK ENBL SW` at `J1`, `J4` and `J6`, as on the COB's boards, in place of `PWR_SW`, `RESET_SW` and `CLOCK_ENBL_SW`. The values aren't printed, so the board is unchanged: its silkscreen already says `POWER SW`, `RESET SW` and `CLOCK ENBL`.
 - The board logo moved 0.4 mm right and 0.1 mm down, to the family's place for it: centred on the top holes' line, its end 11.5 mm from the corner (2026-11-13). The open hardware logo it ran onto moved to the bottom left, centred below the ROM socket on the bottom holes' line (owner, 2026-11-13). Silk only: no copper moved.
+- The silkscreen and the schematic name U6 `W65C02S`, the WDC part the parts list orders, where Rev 1.0's say `65C02` (2026-12-02).
 
 **Rev 1.0**
 
