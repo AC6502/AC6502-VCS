@@ -244,7 +244,7 @@ The white strip along the label's bottom edge is for the **cartridge symbols**, 
 
 - **Solid** (`SID.svg`): the program needs it.
 - **Outline** (`SID outline.svg`): the program uses it if it's fitted, and works without it.
-- **Joined** (`JOY or KEY.svg`): either one will do.
+- **Joined** (`JOY or KEY.svg`): any one of them will do. `TMS or VDP or SER.svg` is for a program that needs a console: a screen on either video card, or the serial port.
 
 | Symbol | What the program expects |
 |---|---|
