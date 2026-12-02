@@ -240,6 +240,25 @@ The **Cart Shell**, in `CAD/Parts/Cart Shell/`, is a printed case for a cart, in
 
 A **cartridge label** is 76.2 × 38.1 mm (3 × 1½ inches) with 3 mm corners, and goes inside the groove in the front half. The [label template](CAD/Parts/Cart%20Shell/Cart%20Label%20Template.pdf) ([SVG](CAD/Parts/Cart%20Shell/Cart%20Label%20Template.svg)) shows where to cut, how far to run the background past the cut, and where to keep the words.
 
+The white strip along the label's bottom edge is for the **cartridge symbols**, in [`CAD/Parts/Cart Shell/Symbols/`](CAD/Parts/Cart%20Shell/Symbols/): tiles, 7.2 mm square, that say what hardware the program expects. Centre them in the strip, 0.6 mm apart; nine fit. They come in three styles:
+
+- **Solid** (`SID.svg`): the program needs it.
+- **Outline** (`SID outline.svg`): the program uses it if it's fitted, and works without it.
+- **Joined** (`JOY or KEY.svg`): either one will do.
+
+| Symbol | What the program expects |
+|---|---|
+| `1 MHZ`, `2 MHZ` | Requires 1 MHz, or requires 2 MHz. No clock symbol means it was made for 1 MHz, the standard speed; the two joined mean it was tested at both. |
+| `TMS`, `VDP` | A TMS9918A with BIOS 1.x, or a 6502-PICOVDP with BIOS 2.x |
+| `BIOS 1.6` to `BIOS 2.2` | That BIOS release, or a later one with the same first number. Only for a program that needs it. |
+| `RAM 256`, `RAM 512` | Banked RAM: the low window, or both windows, each with its own bank latch. It isn't the size of a Flash Cart. |
+| `RTC` | The real-time clock, or its NVRAM |
+| `CF` | Storage: a CompactFlash card, or an SD card that the BIOS sees as one |
+| `SER` | The serial port |
+| `SID` | Sound |
+| `JOY`, `KEY` | A joystick, or a keyboard |
+| `VIA` | A circuit of your own on the VIA's ports |
+
 **`CAD/Assembly.json`** says how the VCS is put together: which boards it uses, at which revision, where each sits on the plate and which way round, and where the printed parts go. It is the plate's data. Each top's data is a file beside its cut file (`<Board> Top.json`, or an enclosure's `Top.json`): the top as it is cut, opening by opening, and when its drawing was approved. `Tools/forge/forge build` makes the cut files, STLs, mock-ups and drawings from that data, and only those whose data changed. Edit the data, not the generated files. Beside each top is its mock-up, `<Board> Top Mockup.png`: the board rendered from above, to scale, with the top drawn over it as frosted acrylic, to see how the top lines up before cutting it. The SVGs are what a laser cutter takes. Beside each is its STL, the same part as one 3 mm layer, for a builder who prints the plate or a top instead (stretch it in the slicer for a thicker part). LightBurn and slicer files (`.lbrn2`, `.3mf`, `.bgcode`) are set up for one maker's machines and aren't kept in this repository.
 
 ## Production
