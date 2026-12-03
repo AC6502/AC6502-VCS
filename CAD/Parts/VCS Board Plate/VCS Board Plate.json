@@ -1,5 +1,5 @@
 {
- "_about": "The VCS Board's plate: the DEV's plate with one more hole, for the support under the middle of the board. In the form of CAD/Assembly.json, which is the three-board VCS's plate; Tools/cad/README.md explains the keys. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
+ "_about": "The VCS Board's plate: a hole under each of the board's four corner holes, one for the support under its middle, and the Corners'. In the form of CAD/Assembly.json, which is the three-board VCS's plate; Tools/cad/README.md explains the keys. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
  "kind": "plate",
  "machine": "VCS Board",
  "drawing": {
@@ -27,8 +27,6 @@
  ],
  "printed_parts": [
   {"name": "Corner", "holes": "corners", "builds": ["VCS Board"], "note": "Corners go on all four corners of the plate."},
-  {"name": "DEV's hole", "spare": true, "holes": [[104, 16], [126, 16], [104, 104], [126, 104]], "builds": ["VCS Board"],
-   "note": "The plate is the DEV's with one hole more, the support's, so it also has the DEV's four middle holes. Nothing goes in them."},
   {"name": "VGA Adapter", "holes": [], "builds": ["VCS Board"], "outline": {"at": [144.75, 9], "size": [54.5, 20]},
    "note": "The VGA Adapter fits the notch in the board's back edge and fastens to the board at V1 and V2, not to the plate. The Reset Button sits in its hole in the top and takes no hardware."}
  ]

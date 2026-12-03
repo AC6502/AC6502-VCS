@@ -246,22 +246,23 @@
 <text x="500" y="191.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
 <text x="408" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-female</text>
 <text x="500" y="196.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 pan head</text>
+<text x="408" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 nylon pan head</text>
 <text x="500" y="201.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="206.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 pan head</text>
+<text x="408" y="206.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 nylon pan head</text>
 <text x="500" y="206.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="211.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 countersunk</text>
+<text x="408" y="211.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 nylon countersunk</text>
 <text x="500" y="211.25" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
-<text x="408" y="216.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nut</text>
+<text x="408" y="216.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nylon nut</text>
 <text x="500" y="216.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
 <text x="408" y="221.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber foot, Ø10</text>
 <text x="500" y="221.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
 <text x="408" y="232.4" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
-<text x="408" y="238.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 pan head through the back of the plate, a female-male</text>
-<text x="408" y="242.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 pan head.</text>
-<text x="408" y="248.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 countersunk screw from the top, through the plate, into a nut</text>
-<text x="408" y="252.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">in the part below.</text>
-<text x="408" y="258.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
+<text x="408" y="238.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 nylon pan head through the back of the plate, a</text>
+<text x="408" y="242.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">female-male nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 nylon pan</text>
+<text x="408" y="246.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">head.</text>
+<text x="408" y="252.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 nylon countersunk screw from the top, through the plate, into</text>
+<text x="408" y="256.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">a nylon nut in the part below.</text>
+<text x="408" y="262" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
 <text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS base plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
 <line x1="34" y1="327.1" x2="604" y2="327.1" stroke="#16202c" stroke-width="0.25"/>
