@@ -5,8 +5,7 @@
   "subtitle": "Looking down on the plate, as the computer is used. All dimensions in mm.",
   "notes": [
    "All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main Board's reset button and card slot are toward the front.",
-   "Main Board Rev 1.0 has the same holes as Rev 1.1.",
-   "The Output Board's two extra M3 holes, 25 mm apart at V1 and V2, are for the mount of the pico9918's video adapter. They don't line up with the plate, and that hardware isn't counted."
+   "Main Board Rev 1.0 has the same holes as Rev 1.1."
   ]
  },
  "plate_drawing": {"approved": "2026-11-29"},
@@ -23,13 +22,15 @@
   }
  ],
  "positions": {
-  "V1": {"at": [66.55, 22], "builds": {"VCS": "holds_part"}, "part": "video adapter mount", "count": false},
-  "V2": {"at": [91.55, 22], "builds": {"VCS": "holds_part"}, "part": "video adapter mount", "count": false}
+  "V1": {"at": [66.55, 22], "builds": {"VCS": "holds_part"}, "part": "Card VGA Adapter"},
+  "V2": {"at": [91.55, 22], "builds": {"VCS": "holds_part"}, "part": "Card VGA Adapter"}
  },
  "printed_parts": [
   {"name": "Corner", "holes": "corners", "builds": ["VCS"], "note": "Corners go on all four corners of the plate."},
   {"name": "Center Support", "holes": [[162.5, 52.5], [177.5, 52.5], [162.5, 67.5], [177.5, 67.5]], "builds": ["VCS"],
    "outline": {"at": [157.5, 47.5], "size": [25, 25]},
-   "note": "The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The board stands clear of the retainer on its standoffs."}
+   "note": "The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The board stands clear of the retainer on its standoffs."},
+  {"name": "Card VGA Adapter", "holes": [], "builds": ["VCS"], "outline": {"at": [63.05, 9.6], "size": [32, 16.9]},
+   "note": "The Card VGA Adapter goes under the Output Board at V1 and V2, not on the plate, with the pico9918's VGA adapter on top of the board: each screw goes down through the adapter and the board into the nut in the part. For an HDMI or SCART adapter, the Card HDMI SCART Adapter goes on top of the board in its place: two M3 × 8 nylon countersunk screws and two nylon nuts hold it to the board, and the two M3 × 6 nylon pan heads and two more nylon nuts hold the adapter."}
  ]
 }

@@ -26,6 +26,6 @@
  "printed_parts": [
   {"name": "Corner", "holes": "corners", "builds": ["VCS Board"], "note": "Corners go on all four corners of the plate."},
   {"name": "VGA Adapter", "holes": [], "builds": ["VCS Board"], "outline": {"at": [144.75, 9], "size": [54.5, 20]},
-   "note": "The VGA Adapter fits the notch in the board's back edge and fastens to the board at V1 and V2, not to the plate. The Reset Button sits in its hole in the top and takes no hardware."}
+   "note": "The VGA Adapter fits the notch in the board's back edge and fastens to the board at V1 and V2, not to the plate. For an HDMI or SCART adapter, the HDMI SCART Adapter goes in its place, on the same screws and nuts, and two more M3 × 6 nylon pan heads and two nylon nuts hold the adapter. The Reset Button sits in its hole in the top and takes no hardware."}
  ]
 }
