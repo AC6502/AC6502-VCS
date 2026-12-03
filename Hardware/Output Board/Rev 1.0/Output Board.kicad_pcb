@@ -6810,6 +6810,17 @@
 				(xyz 90 180 90)
 			)
 		)
+		(model "${KIPRJMOD}/../../../Models/VDP Module DIP-40.step"
+			(offset
+				(xyz 0 0 11.938)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")

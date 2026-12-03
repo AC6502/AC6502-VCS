@@ -453,7 +453,7 @@ The table lists every off-board header on each board's newest revision, read fro
 ## Libraries
 `Libraries/`
 
-Shared KiCad symbol and footprint libraries used across all AC6502 hardware projects, with their 3D models in `Models/`. A part is named for what it is and its shape, such as `RJ45 Jack LED` or `CR2032 Holder`, never for a manufacturer's part number, so a replacement part with the same footprint fits without renaming anything. The part numbers to buy are in [BOM.md](BOM.md). Every AC6502 repository carries the same copy of each part.
+Shared KiCad symbol and footprint libraries used across all AC6502 hardware projects, with their 3D models in `Models/`. A part is named for what it is and its shape, such as `RJ45 Jack LED` or `CR2032 Holder`, never for a manufacturer's part number, so a replacement part with the same footprint fits without renaming anything. The part numbers to buy are in [BOM.md](BOM.md). Every AC6502 repository carries the same copy of each part. The modules that plug into a chip's socket, the pico9918 and the ARMSID, have no model anywhere, so theirs are made from the data file beside each (`Models/VDP Module DIP-40.json` and `Models/SID Module DIP-28.json`): their measurements, and their names written in the project's font.
 
 ## Bill of Materials
 
