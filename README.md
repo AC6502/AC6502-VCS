@@ -292,7 +292,7 @@ The white strip along the label's bottom edge is for the **cartridge symbols**, 
 | `JOY`, `KEY` | A joystick, or a keyboard |
 | `VIA` | A circuit of your own on the VIA's ports |
 
-**Each plate's data** is a file beside its cut file (`<Plate>.json`): which boards go on the plate, at which revision, where each sits and which way round, and where the printed parts go. Each top's data is a file beside its cut file (`<Board> Top.json`, or an enclosure's `Top.json`): the top as it is cut, opening by opening, and when its drawing was approved. `Tools/forge/forge build` makes the cut files, STLs, mock-ups and drawings from that data, and only those whose data changed. Edit the data, not the generated files. Beside each top is its mock-up, `<Board> Top Mockup.png`: the board rendered from above, to scale, with the top drawn over it as frosted acrylic, to see how the top lines up before cutting it. The SVGs are what a laser cutter takes. Beside each is its STL, the same part as one 3 mm layer, for a builder who prints the plate or a top instead (stretch it in the slicer for a thicker part). LightBurn and slicer files (`.lbrn2`, `.3mf`, `.bgcode`) are set up for one maker's machines and aren't kept in this repository.
+**Each plate's data** is a file beside its cut file (`<Plate>.json`): which boards go on the plate, at which revision, where each sits and which way round, and where the printed parts go. Each top's data is a file beside its cut file (`<Board> Top.json`, or an enclosure's `Top.json`): the top as it is cut, opening by opening, and when its drawing was approved. Each board's outline, holes and parts are in `CAD/Boards/`, measured once by `Tools/forge/forge measure "Board/Rev"`. `Tools/forge/forge make NAME` makes a part's cut file, STL, mock-up and drawing from that data. Edit the data, not the generated files. Beside each top is its mock-up, `<Board> Top Mockup.png`: the board rendered from above, to scale, with the top drawn over it as frosted acrylic, to see how the top lines up before cutting it. The SVGs are what a laser cutter takes. Beside each is its STL, the same part as one 3 mm layer, for a builder who prints the plate or a top instead (stretch it in the slicer for a thicker part). LightBurn and slicer files (`.lbrn2`, `.3mf`, `.bgcode`) are set up for one maker's machines and aren't kept in this repository.
 
 ## Production
 `Production/`
@@ -427,7 +427,7 @@ The table lists every off-board header on each board's newest revision, read fro
 - **[VCS Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/VCS%20Build%20Guide.pdf)**: the Main Board, Input Board and Output Board at Rev 1.0, the ROM Cart 1.0a and 1.0b, the Flash Cart and the Flash Helper, with the ten changes the Rev 1.0 boards take: the Main Board's pull-ups and the jumpers Rev 1.1 wires in, the Output Board's interrupt jumper, and the optional ones. Then the jumpers, the programmed parts, the meter checks and the first power-on.
 - **[VCS Rev 1.1 Build Guide](Docs/Build%20Guide/Rev%201.1/VCS%20Build%20Guide.pdf)**: the same boards at Rev 1.1. Rev 1.1 needs no hand work, and the guide says so: it gives the parts that matter, the jumpers, the programmed parts, the meter check and the first power-on.
 
-`Tools/forge/forge build` builds both (with `Tools/build-notes/`) from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
+`Tools/forge/forge make guides` builds both (with `Tools/build-notes/`) from the boards' PCB files and the guides' sources in `Tools/data/build-notes/`.
 
 ## Bench
 
