@@ -33,7 +33,7 @@ Every revision of every board in this repository, and what is known about each. 
 | ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
 | ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
 | ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
-| VCS Board | 1.0 | Drawn | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | yes | — |  |
+| VCS Board | 1.0 | Ordered | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | yes | — | JLCPCB order Y107, 2026-12-03; not yet arrived |
 
 JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is from the listings as saved on 2026-10-23.
 
@@ -173,7 +173,7 @@ What changed in each revision of each board, newest first. The table above has t
 
 ### VCS Board
 
-**Rev 1.0** (drawn, not yet made)
+**Rev 1.0** (ordered, not yet arrived)
 
 - A new board (owner, 2026-12-01): the whole VCS on one through-hole board, 210 × 100 mm. It joins the Main Board 1.1, the Output Board 1.1 and the Input Board 1.1's 65C22. The Input Board's keyboard controller is left out, with its 16 MHz clock, programming header, matrix header and PS/2 socket (owner, 2026-12-02).
 - The schematic is the ACE Board 1.1's drawing without its serial port, RTC, storage, extended RAM and keyboard parts. The reset circuit and the 1 MHz can are the KIM Board 1.1's, with the ACE's `RESET SW` header added. `PORT A` and `PORT B` are box headers wired as the COB GPIO Card 1.1's.

@@ -43,11 +43,12 @@
   "VCS|Input Board|1.1",
   "VCS|Main Board|1.1",
   "VCS|Output Board|1.1",
-  "VCS|ROM Cart|1.1",
-  "VCS|VCS Board|1.0"
+  "VCS|ROM Cart|1.1"
  ],
  "never": [],
- "ordered": {},
+ "ordered": {
+  "VCS|VCS Board|1.0": "JLCPCB order Y107, 2026-12-03; not yet arrived"
+ },
  "made_unchecked": {},
  "notes": {
   "VCS|ROM Cart|1.0a": "the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a",

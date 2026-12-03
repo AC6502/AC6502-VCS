@@ -93,7 +93,7 @@ All AC6502 computers share:
 This repository contains KiCad 7.0+ PCB designs for the boards that make up the VCS system. A VCS is built one of two ways:
 
 - **The three-board build**, the Main Board, the Input Board and the Output Board joined by ribbon cable. It is the VCS as built and tested, and it has a keyboard controller.
-- **The VCS Board**, the whole console on one through-hole board, without the keyboard controller. It's drawn and not yet made.
+- **The VCS Board**, the whole console on one through-hole board, without the keyboard controller. It's ordered and not yet built or tested.
 
 Both play the same cartridges, the ROM Cart and the Flash Cart.
 
