@@ -31,6 +31,8 @@
    "outline": {"at": [157.5, 47.5], "size": [25, 25]},
    "note": "The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The board stands clear of the retainer on its standoffs."},
   {"name": "Card VGA Adapter", "holes": [], "builds": ["VCS"], "outline": {"at": [63.05, 9.6], "size": [32, 16.9]},
-   "note": "The Card VGA Adapter goes under the Output Board at V1 and V2, not on the plate, with the pico9918's VGA adapter on top of the board: each screw goes down through the adapter and the board into the nut in the part. For an HDMI or SCART adapter, the Card HDMI SCART Adapter goes on top of the board in its place: two M3 × 8 nylon countersunk screws and two nylon nuts hold it to the board, and the two M3 × 6 nylon pan heads and two more nylon nuts hold the adapter."}
+   "stack": {"text": "{name} on {build}: an M3 × 6 nylon pan head down through the pico9918's VGA adapter and the board into a nylon nut in the {part}. Nothing goes to the plate, and the top has no hole there.",
+             "below": [["M3 nylon nut", 1]], "above": [["M3 × 6 nylon pan head", 1]]},
+   "note": "The Card VGA Adapter goes under the Output Board at V1 and V2, not on the plate, with the pico9918's VGA adapter on top of the board. For an HDMI or SCART adapter, the Card HDMI SCART Adapter goes on top of the board in its place: two M3 × 8 nylon countersunk screws and two nylon nuts hold it to the board, and the two M3 × 6 nylon pan heads and two more nylon nuts hold the adapter."}
  ]
 }

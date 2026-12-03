@@ -234,42 +234,41 @@
 <text x="408" y="128.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Center Support goes under the plate, with the Center Support Retainer on top, under the Main Board. The</text>
 <text x="408" y="132.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board stands clear of the retainer on its standoffs.</text>
 <text x="408" y="137.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Card VGA Adapter goes under the Output Board at V1 and V2, not on the plate, with the pico9918's VGA</text>
-<text x="408" y="141.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">adapter on top of the board: each screw goes down through the adapter and the board into the nut in the</text>
-<text x="408" y="145.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">part. For an HDMI or SCART adapter, the Card HDMI SCART Adapter goes on top of the board in its place: two</text>
-<text x="408" y="149.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 8 nylon countersunk screws and two nylon nuts hold it to the board, and the two M3 × 6 nylon pan heads</text>
-<text x="408" y="153.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">and two more nylon nuts hold the adapter.</text>
-<text x="408" y="159.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main</text>
-<text x="408" y="162.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Board's reset button and card slot are toward the front.</text>
-<text x="408" y="168.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Main Board Rev 1.0 has the same holes as Rev 1.1.</text>
-<text x="408" y="174.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from VCS Multi-Board Plate.svg.</text>
-<text x="408" y="180.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
-<text x="408" y="189.75" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
-<text x="408" y="196.75" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
-<text x="500" y="196.75" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Used by</text>
-<line x1="408" y1="198.15" x2="604" y2="198.15" stroke="#16202c" stroke-width="0.25"/>
-<text x="408" y="202.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-male</text>
-<text x="500" y="202.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="207.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-female</text>
-<text x="500" y="207.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="212.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 nylon pan head</text>
-<text x="500" y="212.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
-<text x="408" y="217.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 nylon pan head</text>
-<text x="500" y="217.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">14</text>
-<text x="408" y="222.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 nylon countersunk</text>
-<text x="500" y="222.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
-<text x="408" y="228" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nylon nut</text>
-<text x="500" y="228" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">10</text>
-<text x="408" y="233.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber foot, Ø10</text>
-<text x="500" y="233.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
-<text x="408" y="244.1" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
-<text x="408" y="250.6" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 nylon pan head through the back of the plate, a</text>
-<text x="408" y="254.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">female-male nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 nylon pan</text>
-<text x="408" y="258.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">head.</text>
-<text x="408" y="264.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">V1 and V2 on the VCS: an M3 × 6 nylon pan head down through the board into a nylon nut in the Card VGA</text>
-<text x="408" y="268" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Adapter. Nothing goes to the plate, and the top has no hole there.</text>
-<text x="408" y="273.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 nylon countersunk screw from the top, through the plate, into</text>
-<text x="408" y="277.6" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">a nylon nut in the part below.</text>
-<text x="408" y="283.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
+<text x="408" y="141.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">adapter on top of the board. For an HDMI or SCART adapter, the Card HDMI SCART Adapter goes on top of the</text>
+<text x="408" y="145.55" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">board in its place: two M3 × 8 nylon countersunk screws and two nylon nuts hold it to the board, and the two</text>
+<text x="408" y="149.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 nylon pan heads and two more nylon nuts hold the adapter.</text>
+<text x="408" y="155.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">All three boards are turned 180° from their PCB files, with their bus connectors to the left. The Main</text>
+<text x="408" y="159.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Board's reset button and card slot are toward the front.</text>
+<text x="408" y="164.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Main Board Rev 1.0 has the same holes as Rev 1.1.</text>
+<text x="408" y="170.45" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from VCS Multi-Board Plate.svg.</text>
+<text x="408" y="176.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
+<text x="408" y="185.85" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
+<text x="408" y="192.85" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
+<text x="500" y="192.85" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Used by</text>
+<line x1="408" y1="194.25" x2="604" y2="194.25" stroke="#16202c" stroke-width="0.25"/>
+<text x="408" y="198.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-male</text>
+<text x="500" y="198.85" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="203.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 10 nylon standoff, female-female</text>
+<text x="500" y="203.9" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="208.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 12 nylon pan head</text>
+<text x="500" y="208.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">12</text>
+<text x="408" y="214" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 6 nylon pan head</text>
+<text x="500" y="214" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">14</text>
+<text x="408" y="219.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 × 16 nylon countersunk</text>
+<text x="500" y="219.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">8</text>
+<text x="408" y="224.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">M3 nylon nut</text>
+<text x="500" y="224.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">10</text>
+<text x="408" y="229.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber foot, Ø10</text>
+<text x="500" y="229.15" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">5</text>
+<text x="408" y="240.2" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">How a hole goes together</text>
+<text x="408" y="246.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">A normal hole, from the bottom up: an M3 × 12 nylon pan head through the back of the plate, a</text>
+<text x="408" y="250.6" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">female-male nylon standoff, the board, a female-female nylon standoff, the top, and an M3 × 6 nylon pan</text>
+<text x="408" y="254.5" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">head.</text>
+<text x="408" y="260.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">V1 and V2 on the VCS: an M3 × 6 nylon pan head down through the pico9918's VGA adapter and the board</text>
+<text x="408" y="264.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">into a nylon nut in the Card VGA Adapter. Nothing goes to the plate, and the top has no hole there.</text>
+<text x="408" y="269.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 nylon countersunk screw from the top, through the plate, into</text>
+<text x="408" y="273.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">a nylon nut in the part below.</text>
+<text x="408" y="279.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
 <text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS Multi-Board Plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
 <line x1="34" y1="327.1" x2="604" y2="327.1" stroke="#16202c" stroke-width="0.25"/>
