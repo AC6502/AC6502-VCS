@@ -111,7 +111,7 @@ The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Outpu
 - **Power**: 5 V DC through a barrel jack (J8), center-positive only, straight to the power switch (SW1), so `VCC` gets the full 5 V. Nothing protects the board from a reversed supply
 - **Reset**: a button (SW3) and a power-on reset
 
-**Joysticks and keyboards.** The joysticks plug into the port headers through a helper from [6502-COB](https://github.com/acwright/6502-COB): the Joystick Helper for a DB-9 stick, with its pull-ups, or the GPIO Helper. `JOY(1)` reads PORT B and `JOY(2)` reads PORT A. For a machine with a keyboard, as the ACE is, add the COB's Keyboard Encoder Helper, which takes both ports.
+**Joysticks and keyboards.** The VCS's default joystick is the **GPIO Helper** from [6502-COB](https://github.com/acwright/6502-COB), in its printed enclosure: its D-pad and its four buttons, `Y`, `X`, `B` and `A` from left to right, are wired to the bits `JOY()` reads, with their pull-ups. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The COB's Joystick Helper takes a DB-9 stick instead, with its pull-ups. `JOY(1)` reads PORT B and `JOY(2)` reads PORT A. For a machine with a keyboard, as the ACE is, add the COB's Keyboard Encoder Helper, which takes both ports.
 
 **No I/O switches or jumpers.** The video chip, the SID and the 65C22 are wired to the windows where the BIOS looks for them. The one jumper, JP1, ships as the board needs it; see [Jumpers](#jumpers).
 
@@ -127,7 +127,7 @@ The core board containing the 65C02 CPU, 32KB SRAM, 32KB EEPROM, clock, and rese
 
 Unified input board supporting a matrix keyboard, PS/2 keyboard, and Atari 2600-compatible joysticks. Uses a 65C22 VIA and an ATmega1284 microcontroller as the keyboard encoder controller.
 
-The joysticks share the VIA ports with the keyboard encoder rather than having connectors of their own: they come in on the `J1` PORT B and `J2` PORT A box headers, with `JOY(1)` reading PORT B and `JOY(2)` reading PORT A. See [Joystick Interface](./Firmware/IB%20Controller/README.md#joystick-interface) for the wiring options and the bitmask the BIOS returns.
+The joysticks share the VIA ports with the keyboard encoder rather than having connectors of their own: they come in on the `J1` PORT B and `J2` PORT A box headers, with `JOY(1)` reading PORT B and `JOY(2)` reading PORT A. The default joystick is the COB's GPIO Helper, as on the VCS Board. See [Joystick Interface](./Firmware/IB%20Controller/README.md#joystick-interface) for the wiring options and the bitmask the BIOS returns.
 
 ### Output Board
 `Hardware/Output Board/`

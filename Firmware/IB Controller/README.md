@@ -74,7 +74,10 @@ on the same 2×6 box headers that carry the VIA ports (`J1` PORT B, `J2` PORT A)
 using either helper board from the [6502-COB](https://github.com/acwright/6502-COB)
 project:
 
-- **GPIO Helper** — box header to box header, for wiring a stick directly to a port.
+- **GPIO Helper** — the VCS's default joystick. Its `J1` PORT A side is a D-pad and
+  four buttons, to ground behind 1kΩ pull-ups, on the bits below. Join it to either
+  port header. Its `J2` side and its eight LEDs are for experimenting with the 65C22;
+  the BIOS doesn't use them, so leave `J2` empty.
 - **Joystick Helper** — converts a port header to a DB-9 with the 1kΩ pull-ups
   fitted, which is where Atari 2600 compatibility comes from.
 
@@ -464,8 +467,8 @@ which minipro
 **Problem**: `JOY(1)`/`JOY(2)` return keystrokes or a stuck value
 - Confirm the BIOS is v1.5 or later — older BIOS reads the port before the
   encoder has released it (see [Joystick Interface](#joystick-interface))
-- Verify the stick's pull-ups are present (the Joystick Helper carries them; a
-  bare box-header connection does not)
+- Verify the stick's pull-ups are present (the GPIO Helper and the Joystick
+  Helper carry them; a bare box-header connection does not)
 
 **Problem**: Incorrect characters output
 - Check for proper pull-up resistors on PS/2 lines

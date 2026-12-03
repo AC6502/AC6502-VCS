@@ -32,7 +32,7 @@ def boards_page(G):
 {'<h3>The VCS Board build</h3>' + boards_table(G, NEEDS, one) if one else ''}
 <p style="margin-top:4pt">{other} {LABEL_NOTE}</p>
 <h3>Joysticks</h3>
-<p>The Input Board has no joystick connector of its own. The joysticks share its VIA's ports with the keyboard encoder and connect through J1, PORT B, and J2, PORT A, through a helper from 6502-COB: the GPIO Helper, or the Joystick Helper for a DB-9 with its pull-ups. Budget one helper per stick.</p>
+<p>The Input Board has no joystick connector of its own. The joysticks share its VIA's ports with the keyboard encoder and connect through J1, PORT B, and J2, PORT A, through a helper from 6502-COB: the GPIO Helper, the VCS's default joystick, or the Joystick Helper for a DB-9 stick. Both have their pull-ups. Join the GPIO Helper's J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them.</p>
 '''
 
 
