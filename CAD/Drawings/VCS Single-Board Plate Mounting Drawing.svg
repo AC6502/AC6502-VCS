@@ -146,7 +146,7 @@
 <text x="298" y="128.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">plate. The Reset Button sits in its hole in the top and takes no hardware.</text>
 <text x="298" y="133.75" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The VCS Board sits as it is drawn in its PCB file, with its video notch at the back and its port headers</text>
 <text x="298" y="137.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">toward the front.</text>
-<text x="298" y="143.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from VCS Board Plate.svg.</text>
+<text x="298" y="143.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from VCS Single-Board Plate.svg.</text>
 <text x="298" y="149.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
 <text x="298" y="158.75" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
 <text x="298" y="165.75" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
@@ -178,8 +178,8 @@
 <text x="298" y="256.2" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners: an M3 × 16 nylon countersunk screw from the top, through the plate, into a nylon nut in the</text>
 <text x="298" y="260.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">part below.</text>
 <text x="298" y="265.8" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner.</text>
-<text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS Board base plate: mounting drawing</text>
+<text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS Single-Board Plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
 <line x1="34" y1="276.5" x2="494" y2="276.5" stroke="#16202c" stroke-width="0.25"/>
-<text x="34" y="281.5" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Drawings/VCS Board Plate Mounting Drawing.svg · three layers of 3 mm clear acrylic</text>
+<text x="34" y="281.5" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Drawings/VCS Single-Board Plate Mounting Drawing.svg · three layers of 3 mm clear acrylic</text>
 <text x="494" y="281.5" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

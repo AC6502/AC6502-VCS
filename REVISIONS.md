@@ -182,7 +182,7 @@ What changed in each revision of each board, newest first. The table above has t
 - The owner routed it by hand. DRC shows no errors and nothing unrouted, and the PCB matches the schematic. DRC's 16 warnings are silkscreen within 0.15 mm of a pad, inside the footprints of J8, D3, TP1 and TP2, and the jack's polarity symbol, which differs from KiCad's library copy.
 - Holes: four at the corners, 6 mm from the edges, and two for the ACE Board's printed VGA Adapter, beside the same notch as the ACE's. The middle has no hole: the board is drawn to rest there on a nylon standoff on the plate (owner, 2026-12-02), and a keep-out, `SUPPORT`, keeps pads away from it. Tracks and vias may cross it, so the standoff can't be metal.
 
-- The top panel in `CAD/Tops/VCS Board/Rev 1.0/` and the plate in `CAD/Parts/VCS Board Plate/` were made from the routed board on 2026-12-02. Their drawings are drafts until the owner approves them.
+- The top panel in `CAD/Tops/VCS Board/Rev 1.0/` and the plate in `CAD/Parts/VCS Single-Board Plate/` were made from the routed board on 2026-12-02, and the owner approved their drawings the same day.
 
 Where each part comes from, by its designator on the source board:
 

@@ -1,13 +1,11 @@
 {
- "_about": "The VCS Board's plate: a hole under each of the board's four corner holes, one for the support under its middle, and the Corners'. In the form of CAD/Assembly.json, which is the three-board VCS's plate; Tools/cad/README.md explains the keys. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
+ "_about": "The VCS Board's plate: a hole under each of the board's four corner holes, one for the support under its middle, and the Corners'. Where each board sits and which way round, and where the printed parts go, are here; the rest is the family's standards, in Tools/cad/standards.json. Tools/cad/README.md explains the keys. Positions are mm, looking down on the plate as the computer is used: x to the right, y towards the front, from the plate's back-left corner. A board's position is its own back-left corner as it sits on the plate; rot turns it from its PCB file, clockwise looking down. plate_drawing.approved is the date the owner approved the plate's dimensioned drawing.",
  "kind": "plate",
- "machine": "VCS Board",
  "drawing": {
-  "title": "VCS Board base plate: mounting drawing",
   "subtitle": "Looking down on the plate, as the computer is used. All dimensions in mm.",
   "notes": ["The VCS Board sits as it is drawn in its PCB file, with its video notch at the back and its port headers toward the front."]
  },
- "plate_drawing": {},
+ "plate_drawing": {"approved": "2026-12-02"},
  "builds": [
   {
    "name": "VCS Board",

@@ -49,7 +49,7 @@
    "Hardware/Output Board/Rev 1.1/Output Board.kicad_pcb",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Assembly.json",
+  "placed_by": "CAD/Parts/VCS Multi-Board Plate/VCS Multi-Board Plate.json",
   "notes": [
    "J8: one side pulled back 0.25 mm to keep 3.5 mm round a mounting hole",
    "J2+U2 lever+U2: opening reaches the board's edge, a notch in the outline"

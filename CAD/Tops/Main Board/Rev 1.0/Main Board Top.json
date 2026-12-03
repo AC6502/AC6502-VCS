@@ -49,7 +49,7 @@
    "Hardware/Main Board/Rev 1.1/Main Board.kicad_pcb",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Assembly.json",
+  "placed_by": "CAD/Parts/VCS Multi-Board Plate/VCS Multi-Board Plate.json",
   "notes": [
    "J10: one side pulled back 0.12 mm to keep 3.5 mm round a mounting hole",
    "U3+J5+U3 lever: would have left 1.35 mm of acrylic at the board's edge, less than 3 mm, so it runs out through the edge",

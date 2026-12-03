@@ -236,7 +236,7 @@
 <text x="408" y="147.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Main Board Rev 1.0 has the same holes as Rev 1.1.</text>
 <text x="408" y="153.05" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The Output Board's two extra M3 holes, 25 mm apart at V1 and V2, are for the mount of the pico9918's video</text>
 <text x="408" y="156.95" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">adapter. They don't line up with the plate, and that hardware isn't counted.</text>
-<text x="408" y="162.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from Plate.svg.</text>
+<text x="408" y="162.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The plate is a stack of three 3 mm clear acrylic layers, each cut from VCS Multi-Board Plate.svg.</text>
 <text x="408" y="168.35" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">The SVG is drawn 1:1, so it can be printed at full size to check a plate.</text>
 <text x="408" y="178.05" font-size="4.2" text-anchor="start" fill="#16202c" font-weight="bold">Hardware</text>
 <text x="408" y="185.05" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Part</text>
@@ -263,8 +263,8 @@
 <text x="408" y="252.4" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Corners and the Center Support: an M3 × 16 nylon countersunk screw from the top, through the plate, into</text>
 <text x="408" y="256.3" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">a nylon nut in the part below.</text>
 <text x="408" y="262" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">Rubber feet: one in the Ø10 recess under each Corner and Center Support.</text>
-<text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS base plate: mounting drawing</text>
+<text x="42" y="15" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">VCS Multi-Board Plate: mounting drawing</text>
 <text x="42" y="23" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">Looking down on the plate, as the computer is used. All dimensions in mm.</text>
 <line x1="34" y1="327.1" x2="604" y2="327.1" stroke="#16202c" stroke-width="0.25"/>
-<text x="34" y="332.1" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Drawings/Plate Mounting Drawing.svg · three layers of 3 mm clear acrylic</text>
+<text x="34" y="332.1" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Drawings/VCS Multi-Board Plate Mounting Drawing.svg · three layers of 3 mm clear acrylic</text>
 <text x="604" y="332.1" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

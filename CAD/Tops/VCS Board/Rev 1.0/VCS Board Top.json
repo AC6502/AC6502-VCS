@@ -3,6 +3,7 @@
  "board": "VCS Board",
  "rev": "1.0",
  "part": "board top",
+ "approved": "2026-12-02",
  "spec": {
   "openings": [
    {
@@ -50,7 +51,7 @@
    "CAD/Models/VCS Board/Rev 1.0/VCS Board.step",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Parts/VCS Board Plate/VCS Board Plate.json",
+  "placed_by": "CAD/Parts/VCS Single-Board Plate/VCS Single-Board Plate.json",
   "notes": [
    "J5: one side pulled back 0.25 mm to keep 3.5 mm round a mounting hole",
    "J1+J2: would have left 0.24 mm of acrylic at the board's edge, less than 3 mm, so it runs out through the edge",

@@ -31,7 +31,7 @@
    "Hardware/Input Board/Rev 1.1/Input Board.kicad_pcb",
    "Tools/cad/standards.json"
   ],
-  "placed_by": "CAD/Assembly.json",
+  "placed_by": "CAD/Parts/VCS Multi-Board Plate/VCS Multi-Board Plate.json",
   "notes": [
    "J4: one side pulled back 0.25 mm to keep 3.5 mm round a mounting hole",
    "J2+J6+J1: would have left 0.66 mm of acrylic at the board's edge, less than 3 mm, so it runs out through the edge",

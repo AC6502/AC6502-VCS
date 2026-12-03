@@ -67,7 +67,7 @@ def vcs_board():
 ], ["96pt", "170pt", None])}
 {h2(None, "The VCS Board: joysticks and a keyboard")}
 <p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. A joystick plugs in through a helper from 6502-COB: the <b>Joystick Helper</b> for a DB-9 stick, with its pull-ups, or the <b>GPIO Helper</b>. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
-<p style="margin-top:4pt"><b>The plate:</b> the screws, the nylon standoffs, the one under the middle of the board included, and the feet are in <code>CAD/Drawings/VCS Board Plate Mounting Drawing</code>.</p>
+<p style="margin-top:4pt"><b>The plate:</b> the screws, the nylon standoffs, the one under the middle of the board included, and the feet are in <code>CAD/Drawings/VCS Single-Board Plate Mounting Drawing</code>.</p>
 {h2(None, "The VCS Board: first power-on")}
 {boxes("A VGA monitor on the pico9918's video adapter.", "No cartridge in the slot, J9, for the first run.", "The supply in J8. Switch on with SW1: the power LED, D3, lights.")}
 <p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.8 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds BASIC starts.</p>
