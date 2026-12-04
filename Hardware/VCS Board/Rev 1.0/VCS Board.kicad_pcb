@@ -20930,7 +20930,7 @@
 			(uuid "5133fa71-e871-431f-a226-114af65901d3")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/../../../Models/RCA Jack White.step"
+		(model "${KIPRJMOD}/../../../Models/RCA Jack Red.step"
 			(offset
 				(xyz 0 0 0)
 			)
