@@ -88,7 +88,7 @@
 <text x="446" y="69.1" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">1</text>
 <text x="288" y="81.15" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">Holes</text>
 <text x="288" y="87.65" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">4 × Ø3.2 through: the mounting holes, an M3 screw into each standoff</text>
-<text x="288" y="92.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">1 × Ø3.3 through: the reset button, under the printed Reset Button</text>
+<text x="288" y="92.7" font-size="3" text-anchor="start" fill="#16202c" font-weight="normal">1 × Ø3.3 through: the reset button, under the printed SMD Reset Button</text>
 <rect x="288" y="229" width="178" height="37" fill="none" stroke="#16202c" stroke-width="0.4"/>
 <text x="290.5" y="234" font-size="2.9" text-anchor="start" fill="#7b8794" font-weight="normal">Part</text>
 <text x="314" y="234" font-size="3.3" text-anchor="start" fill="#16202c" font-weight="bold">Main Board Rev 1.1 top</text>
