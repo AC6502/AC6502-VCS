@@ -63,6 +63,8 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 Sessions logged in another machine's repository that used a board from this one, newest first.
 
+- **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1, taken up again: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/acwright/6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-1-taken-up-again-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting1/ -->
+- **2026-12-07 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/acwright/6502-DEV/blob/main/Bench/LOG.md#2026-12-07--db-controller-sitting-1-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-07-dbc-sitting1/ -->
 - **2026-11-26 to 27 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's VCC sweep, after the
   Flash Helper Rev 1.0 verified it. See 6502-ACE
   [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-26-to-27--the-build-up-the-vcc-sweep-on-0cfr).
