@@ -1,7 +1,7 @@
 # Cartridge test fixtures
 
 The shared oracle for the Flash Cart rollout. 6502-EMULATOR's mapper, the 6502-PICOCALC
-port, 6502-DEV's DB Emulator and `6502-flash` itself all check against **these files**
+port, 6502-DEV's DB Controller and `6502-flash` itself all check against **these files**
 rather than against each other — which is the only way four independent implementations of
 the same contract end up agreeing rather than sharing a bug.
 
