@@ -3,6 +3,8 @@
 
 ![6502-VCS.png](./Images/6502-VCS.png)
 
+*A render of the VCS Board Rev 1.0, the single-board VCS, with two GPIO Helpers as joysticks and a ROM Cart. Photos of real builds are under [Photos](#photos).*
+
 An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 
 > 📖 **Guide:** [AC6502 Documentation](https://acwright.github.io/6502-DOCS/) — the user's and programmer's guide for the whole family.
@@ -30,6 +32,7 @@ An **AC6502** retro-style 8-bit computer based on the **65C02** microprocessor.
 - [Works with the stock BIOS](#works-with-the-stock-bios)
 - [Firmware](#firmware)
   - [IB Controller](#ib-controller)
+- [Photos](#photos)
 - [CAD](#cad)
 - [Production](#production)
 - [Schematics](#schematics)
@@ -250,6 +253,13 @@ Firmware for the ATmega1284 on the Input Board. Provides:
 - Parallel I/O to the AC6502 bus via 65C22 VIA
 
 See [Firmware/IB Controller/README.md](./Firmware/IB%20Controller/README.md) for setup and usage instructions.
+
+## Photos
+
+Photos of the VCS as it was built, as three boards (the VCS Board isn't built yet). They're in `Images/Photos/`, a folder for each revision, and each is named for the build it shows, since some are of builds that have changed since. The picture at the top of this README is a render.
+
+- **[VCS with ROM Cart](Images/Photos/Rev%201.0/VCS%20with%20ROM%20Cart.png)** (Rev 1.0): The VCS Rev 1.0 as built: three boards (Output, Main and Input), with a ROM Cart in the slot.
+- **[VCS with Keyboard Helper](Images/Photos/Rev%201.0/VCS%20with%20Keyboard%20Helper.png)** (Rev 1.0): The VCS Rev 1.0 with a Keyboard Helper, on a monitor, running an older BIOS 1.x.
 
 ## CAD
 `CAD/`
