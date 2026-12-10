@@ -63,7 +63,7 @@ def vcs_board():
 {h2(None, "The VCS Board: the programmed parts")}
 {table(["Part", "Program it with", "How"], [
     ["U5, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of AC6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
-    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running AC6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
+    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running AC6502-PICOVDP, set up as the AC6502-ACE firmware README's <i>Video card</i> section says"],
 ], ["96pt", "170pt", None])}
 {h2(None, "The VCS Board: joysticks and a keyboard")}
 <p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. The default joystick is the <b>GPIO Helper</b> from AC6502-COB, with its D-pad and four buttons. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The <b>Joystick Helper</b> takes a DB-9 stick instead. Both have their pull-ups. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
