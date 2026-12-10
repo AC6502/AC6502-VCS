@@ -2,7 +2,7 @@
 // Generates the cartridge test fixtures.
 //
 // These four files are the shared oracle for the whole Flash Cart rollout
-// (AC6502-VCS PLAN.md §5.5).  6502-EMULATOR's mapper, the PicoCalc port, the DB
+// (AC6502-VCS PLAN.md §5.5).  AC6502-EMULATOR's mapper, the PicoCalc port, the DB
 // Emulator and this tool all check against *them* rather than against each
 // other, which is the only way four independent implementations of the same
 // contract end up agreeing.

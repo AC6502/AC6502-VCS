@@ -13,7 +13,7 @@ Build (from this folder):
 
 `make-image.py` fills every bank except $3F (the fixed region, holding the code)
 with seeded pseudo-random data, chosen so that all 128 sums differ, and writes
-`expected.txt`. `emu-out.txt` is the 6502-EMULATOR run that matched it.
+`expected.txt`. `emu-out.txt` is the AC6502-EMULATOR run that matched it.
 
 ## Also here (2026-11-09, on the ACE)
 

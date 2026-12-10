@@ -1,6 +1,6 @@
 // The simulated cart is a second implementation of PLAN.md §§2 and 3, so these
 // tests are really tests of the specification's corners - the same corners
-// 6502-EMULATOR's `Cart.ts` tests from the other side. Where a number appears
+// AC6502-EMULATOR's `Cart.ts` tests from the other side. Where a number appears
 // here it is the plan's number, not this file's.
 
 import assert from 'node:assert/strict'

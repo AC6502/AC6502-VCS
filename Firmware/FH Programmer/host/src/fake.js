@@ -20,7 +20,7 @@
 // same way twice, not that the firmware was transcribed correctly. The board is
 // still the only thing that proves the board.
 //
-// FlashChip is deliberately the same shape as 6502-EMULATOR's `Flash` in
+// FlashChip is deliberately the same shape as AC6502-EMULATOR's `Flash` in
 // `src/core/Cart.ts`. They implement one normative section between them.
 
 import { EventEmitter } from 'node:events'

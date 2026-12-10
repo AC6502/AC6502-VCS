@@ -2,7 +2,7 @@
 
 > **This is the contract the Flash Cart rollout is written against**, and the reason it
 > lives in this repository is that everything else in the workspace has to agree on it.
-> Four independent implementations — 6502-EMULATOR (`src/core/Cart.ts`), the 6502-PICOCALC
+> Four independent implementations — AC6502-EMULATOR (`src/core/Cart.ts`), the 6502-PICOCALC
 > port (`src/machine/cart.c`), AC6502-DEV's DB Controller (`lib/machine/cart/`) and the Flash
 > Helper's own `6502-flash` (`Firmware/FH Programmer/host/`) — have to behave identically,
 > bit for bit, so the rules are here rather than in any one of them.
@@ -100,7 +100,7 @@ That is a property of the board, not of the tooling — see
 
 ## 2. The mapper contract
 
-Three emulators implement this: 6502-EMULATOR (`src/core/Cart.ts`), 6502-PICOCALC
+Three emulators implement this: AC6502-EMULATOR (`src/core/Cart.ts`), 6502-PICOCALC
 (`src/machine/`), and AC6502-DEV's DB Controller (`lib/machine/cart/`). They must agree
 bit for bit, so the rules are here rather than in any one of them.
 
@@ -143,7 +143,7 @@ bank = reg & BANK_MASK        ; the NC high address pins on a 010A/020A
 every emulator models as **`$FF`**. On the board the bus floats and would in practice hold
 whatever it last carried; `$FF` is a deliberate simplification, chosen because all three
 emulators can implement it identically and it is predictable to debug against. It is
-recorded in 6502-DOCS `ACCURACY.md`.
+recorded in AC6502-DOCS `ACCURACY.md`.
 
 The fixed region is always the **primary** chip. `chip` never applies to it.
 
@@ -221,7 +221,7 @@ DQ5 = 0
 Both standard polling loops then terminate correctly: a DQ7 data-poll matches once the
 window closes, and a DQ6 toggle-loop sees two equal reads.
 
-6502-EMULATOR models the window (it has cycle counts, and it is where carts get written).
+AC6502-EMULATOR models the window (it has cycle counts, and it is where carts get written).
 6502-PICOCALC and the DB Controller may complete instantly; both record it as a known
 divergence, because neither is where a self-programming cart is developed.
 
