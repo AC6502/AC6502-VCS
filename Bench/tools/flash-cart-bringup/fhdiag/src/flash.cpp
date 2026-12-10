@@ -38,7 +38,7 @@ void flash_set_bank(uint8_t reg) {
 }
 
 // Every write in a command sequence sets its own bank first.  This is
-// deliberately not optimised away behind a shadow of the current value: the
+// deliberately not optimized away behind a shadow of the current value: the
 // sequences use banks 2, 1, 2 and then the target, so consecutive writes almost
 // never share a bank, and a shadow would buy nothing while adding exactly the
 // state that PLAN.md §9 names as the thing two implementations get wrong in

@@ -1,5 +1,5 @@
 {
- "_about": "The cartridge label's symbols, which forge makes here (cad/symbols.py): tiles that say what hardware a program on a cartridge expects. Every length is mm. Solid is needed, outline is used if fitted, and joined is any one of them (owner, 2026-12-02). TMS, VDP and SER joined is a program that needs a console: a screen on either video card, or the serial port. strip is the white band along the label's bottom edge and gap the space between two tiles: the template draws the strip from them, its tiles centred. A symbol's icon is a drawing in cad/symbols.py, or its big text; bios lists the releases that get a tile; joined lists the joined ones.",
+ "_about": "The cartridge label's symbols, which forge makes here (cad/symbols.py): tiles that say what hardware a program on a cartridge expects. Every length is mm. Solid is needed, outline is used if fitted, and joined is any one of them (owner, 2026-12-02). TMS, VDP and SER joined is a program that needs a console: a screen on either video card, or the serial port. strip is the white band along the label's bottom edge and gap the space between two tiles: the template draws the strip from them, its tiles centered. A symbol's icon is a drawing in cad/symbols.py, or its big text; bios lists the releases that get a tile; joined lists the joined ones.",
  "tile": 7.2,
  "gap": 0.6,
  "strip": 11.2,

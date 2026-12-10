@@ -13,7 +13,7 @@
 // is a little slower than this one.
 //
 // **`--port fake:` opens no port at all.** It builds the simulated Helper in
-// `fake.js` instead: the whole stack in software, down to a modelled
+// `fake.js` instead: the whole stack in software, down to a modeled
 // SST39SF0x0. Every command works against it, nothing it says is evidence about
 // real hardware, and every path that prints uses `simulated` to say so out loud.
 

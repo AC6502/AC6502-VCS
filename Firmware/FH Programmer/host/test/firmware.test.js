@@ -7,7 +7,7 @@
 // answering the wrong thing to the right question, at a point where the obvious
 // suspects are the cable, the board and the cart.
 //
-// It cannot check behaviour, only constants. The board is still the only thing
+// It cannot check behavior, only constants. The board is still the only thing
 // that proves the board.
 
 import assert from 'node:assert/strict'
@@ -48,10 +48,10 @@ test('every command has the same number on both sides', async () => {
 
 test('every status has the same number on both sides', async () => {
   const fw = await defines('protocol.h')
-  const spelt = { OK: 'ST_OK', CRC: 'ST_CRC', LEN: 'ST_LEN', CMD: 'ST_CMD',
+  const spelled = { OK: 'ST_OK', CRC: 'ST_CRC', LEN: 'ST_LEN', CMD: 'ST_CMD',
                   ARG: 'ST_ARG', TIMEOUT: 'ST_TIMEOUT', FRAME: 'ST_FRAME' }
   for (const [name, value] of Object.entries(STATUS)) {
-    assert.equal(fw.get(spelt[name]), value, spelt[name])
+    assert.equal(fw.get(spelled[name]), value, spelled[name])
   }
   assert.equal([...fw.keys()].filter((k) => k.startsWith('ST_')).length, Object.keys(STATUS).length)
 })

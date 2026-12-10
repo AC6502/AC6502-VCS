@@ -65,7 +65,7 @@ test('a corrupt reply is reported as corrupt, not as silence', async () => {
   await assert.rejects(() => link.send(CMD.PING), (err) => err.status === STATUS.CRC)
 })
 
-test('commands are serialised, and one failing does not sink the next', async () => {
+test('commands are serialized, and one failing does not sink the next', async () => {
   const stream = new Scripted((chunk, n) => (n === 0 ? null : encodeReply(CMD.PING, STATUS.OK)))
   const link = new Link(stream, { timeout: 60 })
 

@@ -141,7 +141,7 @@ export class FlashChip {
    *
    * DQ7 polls the complement of the *written* value, not of what landed, so a
    * `0` asked to become a `1` with no erase first never matches and comes back
-   * as a timeout. That is the point of modelling it: it is what the silicon
+   * as a timeout. That is the point of modeling it: it is what the silicon
    * does, and a tool that quietly wrote the wrong byte instead would be found
    * out on a bench rather than here.
    */

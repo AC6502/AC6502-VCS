@@ -438,10 +438,10 @@
 <line x1="39" y1="278.625" x2="31" y2="278.625" stroke="#1f5fbf" stroke-width="0.12"/>
 <line x1="32" y1="259.875" x2="32" y2="278.625" stroke="#1f5fbf" stroke-width="0.2" marker-start="url(#a)" marker-end="url(#a)"/>
 <text x="30.8" y="269.25" font-size="3" text-anchor="middle" fill="#1f5fbf" font-weight="normal" transform="rotate(-90 30.8 269.25)">12.5</text>
-<text x="106.75" y="255.375" font-size="3" text-anchor="middle" fill="#7b8794" font-weight="normal">The card, 81.8 × 57.62, in grey</text>
+<text x="106.75" y="255.375" font-size="3" text-anchor="middle" fill="#7b8794" font-weight="normal">The card, 81.8 × 57.62, in gray</text>
 <path d="M52.9,210.375 H160.6 A7.5,7.5 0 0 1 168.1,217.875 V277.875 A7.5,7.5 0 0 1 160.6,285.375 H145.6 V296.805 H67.9 V285.375 H52.9 A7.5,7.5 0 0 1 45.4,277.875 V217.875 A7.5,7.5 0 0 1 52.9,210.375z" fill="none" stroke="#7b8794" stroke-width="0.25" stroke-dasharray="2 1.2"/>
 <text x="393" y="46" font-size="4.4" text-anchor="start" fill="#16202c" font-weight="bold">The card's holes</text>
-<text x="433" y="46" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">centres from the card's top-left corner, component side up</text>
+<text x="433" y="46" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">centers from the card's top-left corner, component side up</text>
 <text x="393" y="53" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">No.</text>
 <text x="402" y="53" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">Hole</text>
 <text x="417" y="53" font-size="3.1" text-anchor="start" fill="#16202c" font-weight="bold">x</text>

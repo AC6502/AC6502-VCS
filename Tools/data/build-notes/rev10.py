@@ -47,7 +47,7 @@ def vcs_board():
 {info("<b>No VCS Board has been made yet.</b> These pages come from its files and the tested boards its circuits copy.")}
 {render('VCS', 'VCS Board', '1.0', width='88%')}
 <div class="cap" style="text-align:center"><b>The VCS Board Rev 1.0,</b> rendered from its PCB.</div>
-{warn("<b>Power:</b> a regulated 5 V DC supply, <b>centre positive</b>, in the barrel jack, J8. It goes straight to the power switch, SW1, and nothing protects the board from a reversed supply.")}
+{warn("<b>Power:</b> a regulated 5 V DC supply, <b>center positive</b>, in the barrel jack, J8. It goes straight to the power switch, SW1, and nothing protects the board from a reversed supply.")}
 <h3>The parts that matter</h3>
 {table(["Where", "Fit", "Why"], VB_PARTS, ["80pt", "140pt", None])}
 '''

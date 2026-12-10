@@ -1,6 +1,6 @@
 // One request, one reply, over anything that looks like a stream.
 //
-// The protocol is strictly call-and-response, so this serialises: a command
+// The protocol is strictly call-and-response, so this serializes: a command
 // waits for the previous one's reply before its bytes go out. That is not a
 // performance compromise - the Helper has one flash chip and one bus, and a
 // second command in flight would have nowhere to go - and it is what lets a

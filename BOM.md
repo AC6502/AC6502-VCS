@@ -109,7 +109,7 @@ Rev 1.1 wires in what a Rev 1.0 sets with jumpers, because the VCS is a game con
 - **J10:** fit the box header the parts list orders. Rev 1.0's silkscreen shows a plain 2×20 header with the same holes; Rev 1.1's draws the box header.
 - **U2:** fit the Hitachi HM62256LP-70 the parts list orders, from Jameco, where the silkscreen says `AS6C62256` (see [Known issues](#known-issues)). Rev 1.1's silkscreen names the Hitachi.
 
-Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts that moved a fraction of a millimetre in a tidy-up, and its top panel, which loses the windows over the headers Rev 1.1 drops. A Rev 1.0 uses its own top panel.
+Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts that moved a fraction of a millimeter in a tidy-up, and its top panel, which loses the windows over the headers Rev 1.1 drops. A Rev 1.0 uses its own top panel.
 
 **Output Board**
 
@@ -525,7 +525,7 @@ Cart files: [digikey.csv](BOM/VCS%20Board/Rev%201.0/digikey.csv), [mouser.csv](B
 
 Pin headers are cut from strips, and the cart files count whole strips.
 
-- **D3:** Green shown. The colour is the builder's choice.
+- **D3:** Green shown. The color is the builder's choice.
 - **J8:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
 - **J10:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **SW3:** 5 mm tall, from the board to the top of its button. 6 mm switches come in many heights, and a printed button over one is drawn for this height.
