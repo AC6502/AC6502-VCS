@@ -62,11 +62,11 @@ def vcs_board():
 <div class="warn" style="margin-top:6pt"><b>A steady beep from VCC to GND:</b> don't power the board. Look for a chip in its socket the wrong way round, a solder bridge, or a part in the wrong holes.</div>
 {h2(None, "The VCS Board: the programmed parts")}
 {table(["Part", "Program it with", "How"], [
-    ["U5, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of 6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
-    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running 6502-PICOVDP, set up as the 6502-ACE README's <i>Video card</i> section says"],
+    ["U5, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of AC6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
+    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running 6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
 ], ["96pt", "170pt", None])}
 {h2(None, "The VCS Board: joysticks and a keyboard")}
-<p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. The default joystick is the <b>GPIO Helper</b> from 6502-COB, with its D-pad and four buttons. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The <b>Joystick Helper</b> takes a DB-9 stick instead. Both have their pull-ups. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
+<p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. The default joystick is the <b>GPIO Helper</b> from AC6502-COB, with its D-pad and four buttons. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The <b>Joystick Helper</b> takes a DB-9 stick instead. Both have their pull-ups. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
 <p style="margin-top:4pt"><b>The plate:</b> the screws, the nylon standoffs, the one under the middle of the board included, and the feet are in <code>CAD/Drawings/VCS Single-Board Plate Mounting Drawing</code>.</p>
 {h2(None, "The VCS Board: first power-on")}
 {boxes("A VGA monitor on the pico9918's video adapter.", "No cartridge in the slot, J9, for the first run.", "The supply in J8. Switch on with SW1: the power LED, D3, lights.")}

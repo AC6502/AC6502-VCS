@@ -1,7 +1,7 @@
 # Cartridge test fixtures
 
 The shared oracle for the Flash Cart rollout. 6502-EMULATOR's mapper, the 6502-PICOCALC
-port, 6502-DEV's DB Controller and `6502-flash` itself all check against **these files**
+port, AC6502-DEV's DB Controller and `6502-flash` itself all check against **these files**
 rather than against each other — which is the only way four independent implementations of
 the same contract end up agreeing rather than sharing a bug.
 
@@ -55,7 +55,7 @@ the three vectors.
 
 ### What it proves
 
-A mapper following 6502-VCS `PLAN.md` §2 must produce all of this:
+A mapper following AC6502-VCS `PLAN.md` §2 must produce all of this:
 
 | Bank register | Read `$D000` | Why |
 |---|---|---|
@@ -84,11 +84,11 @@ The `$FF` fill is not cosmetic: after a chip erase those sectors already match, 
 
 ## `sample.sav` — a three-sector save overlay
 
-Against `banked-128K.crt`, in the container of 6502-VCS `PLAN.md` §4.
+Against `banked-128K.crt`, in the container of AC6502-VCS `PLAN.md` §4.
 
 Sectors **0, 28 and 29**, deliberately non-contiguous, and deliberately handed to the
 writer out of order so that a reader proves records come back ascending. Sectors 28 and 29
-are bank 14 — the highest usable bank, where the 6502-CRT template tells a cartridge to
+are bank 14 — the highest usable bank, where the AC6502-CRT template tells a cartridge to
 keep its saves.
 
 Each sector opens with an ASCII line naming itself and then counts `0x00`–`0xFF` repeatedly,

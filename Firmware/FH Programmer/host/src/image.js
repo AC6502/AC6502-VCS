@@ -1,6 +1,6 @@
 // What a `.crt` is, and which mapper it gets.
 //
-// The rules are 6502-VCS PLAN.md §1, and the one that matters most is rule 2:
+// The rules are AC6502-VCS PLAN.md §1, and the one that matters most is rule 2:
 // **the mapper is decided by file size, not by the name.**  The sizes cannot
 // collide - no 32K flash part is in the BOM and no 128K-and-up EEPROM cart
 // exists - so the byte count is sound on its own.  The name is a label for the

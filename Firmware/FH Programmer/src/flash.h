@@ -1,4 +1,4 @@
-// The SST39SF0x0 command set (6502-VCS PLAN.md §3), driven through bus.cpp.
+// The SST39SF0x0 command set (AC6502-VCS PLAN.md §3), driven through bus.cpp.
 //
 // Addresses here are **chip-relative flash addresses**, 0 .. chip size - 1, not
 // CPU addresses.  Turning one into a bus cycle is the bank register's job and

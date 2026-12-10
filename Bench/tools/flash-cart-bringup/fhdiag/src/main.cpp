@@ -11,7 +11,7 @@
 //   flash.cpp     the SST39SF0x0 command set, and the bank translation
 //   protocol.cpp  the framed protocol the `6502-flash` host tool speaks
 //
-// The contract all three implement is 6502-VCS `PLAN.md` §§2, 3 and 5.3, which
+// The contract all three implement is AC6502-VCS `PLAN.md` §§2, 3 and 5.3, which
 // is the normative copy - three emulators and this programmer have to agree bit
 // for bit, so the rules live there rather than in any one implementation.
 //

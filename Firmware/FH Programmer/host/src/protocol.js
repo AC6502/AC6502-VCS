@@ -1,4 +1,4 @@
-// The Flash Helper's framed serial protocol (6502-VCS PLAN.md §5.3).
+// The Flash Helper's framed serial protocol (AC6502-VCS PLAN.md §5.3).
 //
 //   request   AA 55 | cmd       | len:u16 | payload        | crc16
 //   response  AA 55 | cmd | $80 | len:u16 | status payload | crc16

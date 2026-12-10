@@ -1082,5 +1082,5 @@
 <text x="12" y="17" font-size="7.2" text-anchor="start" fill="#16202c" font-weight="bold">Cart Shell: dimensioned drawing</text>
 <text x="12" y="25" font-size="3.6" text-anchor="start" fill="#7b8794" font-weight="normal">The two halves as they are printed, sections through the closed shell with a card in it, and where its label goes.</text>
 <line x1="12" y1="441.3" x2="581" y2="441.3" stroke="#16202c" stroke-width="0.25"/>
-<text x="12" y="446.3" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">6502-VCS · CAD/Drawings/Cart Shell Drawing.svg</text>
+<text x="12" y="446.3" font-size="3" text-anchor="start" fill="#7b8794" font-weight="normal">AC6502-VCS · CAD/Drawings/Cart Shell Drawing.svg</text>
 <text x="581" y="446.3" font-size="3" text-anchor="end" fill="#7b8794" font-weight="normal">© 2026 A.C. Wright Design</text></svg>

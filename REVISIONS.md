@@ -24,14 +24,14 @@ Every revision of every board in this repository, and what is known about each. 
 | Flash Cart | 1.1 | Drawn | **Proven design**: the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
 | Flash Helper | 1.0 | Made, matches order | **Tested** | Y98 | 2026-09-20 | `3680cff` | — | in footprint | — | — | — | symbol has pins the footprint lacks: Arduino Mega pads with no symbol pin |
 | Flash Helper | 1.1 | Drawn | **Proven design**: J1's reference resized and the logo moved; silkscreen only |  |  |  | — | in footprint | — | — | — | symbol has pins the footprint lacks: Arduino Mega pads with no symbol pin |
-| Input Board | 1.0 | Made, matches order | **Tested** | Y86 | 2026-03-13 | `6502-COB 0b0efc6` | — | 100×100 | 6 mm | yes | — |  |
+| Input Board | 1.0 | Made, matches order | **Tested** | Y86 | 2026-03-13 | `AC6502-COB 0b0efc6` | — | 100×100 | 6 mm | yes | — |  |
 | Input Board | 1.1 | Drawn | **Proven design**: silkscreen text, and 10k pull-ups on the PS/2 lines, a textbook circuit not yet tried on these lines |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| Main Board | 1.0 | Made, matches order | **Tested** | Y38 | 2024-06-08 | `6502-COB 7d050b0` | — | 100×100 | 6 mm | yes | — | symbol has pins the footprint lacks: J3 shield pads; ordered when this board lived in the COB project |
+| Main Board | 1.0 | Made, matches order | **Tested** | Y38 | 2024-06-08 | `AC6502-COB 7d050b0` | — | 100×100 | 6 mm | yes | — | symbol has pins the footprint lacks: J3 shield pads; ordered when this board lived in the COB project |
 | Main Board | 1.1 | Drawn | **Proven design**: 10k pull-ups, small part moves and tracks rerouted. The jumpers are gone, and `HRDB` is wired as it is on the tested Rev 1.0 with them fitted |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| Output Board | 1.0 | Made, matches order | **Tested** | Y85 | 2026-01-14 | `6502-COB 379abb8` | — | 100×100 | 6 mm | yes | — |  |
+| Output Board | 1.0 | Made, matches order | **Tested** | Y85 | 2026-01-14 | `AC6502-COB 379abb8` | — | 100×100 | 6 mm | yes | — |  |
 | Output Board | 1.1 | Drawn | **Proven design**: `A1` wired to the pico9918's `MODE1`, so the VCS can run BIOS 2.x, as the tested ACE is wired; a second RCA jack beside J2, on the same signal, as on the ACE; ordinary sockets in place of ZIF, on the ACE's footprints; silkscreen text, the `VDD` header removed, JP1 ships open, and JP2 and JP3 removed and wired as Rev 1.0 ships them |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
-| ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
+| ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `AC6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
+| ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `AC6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
 | ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
 | VCS Board | 1.0 | Ordered | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | yes | — | JLCPCB order Y107, 2026-12-03; not yet arrived |
 
@@ -167,7 +167,7 @@ What changed in each revision of each board, newest first. The table above has t
 **Rev 1.0**
 
 - Initial release. Built and tested. `Hardware/Main Board/Rev 1.0/` and `Production/Main Board/Rev 1.0/` match the boards JLCPCB made (order Y38). The Gerbers and drill files in the production zip are byte-for-byte what JLCPCB received.
-- This board used to live in the 6502-COB project, and it was ordered from there. It is now the VCS's CPU and memory board.
+- This board used to live in the AC6502-COB project, and it was ordered from there. It is now the VCS's CPU and memory board.
 - The PCB file was restored to that layout on 2026-11-04. The later edits are kept in Rev 1.1. The schematic and BOM are today's, and they match this copper.
 - The schematic draws R4, the `RESB` pull-up, with the other pull-ups, R10–R14, as Rev 1.1's does. The netlist is unchanged, so the board is the same (2026-11-06).
 

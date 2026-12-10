@@ -8,7 +8,7 @@
 // variable, and the only path from a `.sav` into an image is `merge`, which
 // always writes a new file and refuses to write over either input.
 //
-// Both are 6502-VCS `PLAN.md`, which is normative for the whole rollout.
+// Both are AC6502-VCS `PLAN.md`, which is normative for the whole rollout.
 
 import { readFile, writeFile } from 'node:fs/promises'
 import { basename, resolve } from 'node:path'

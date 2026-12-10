@@ -1,4 +1,4 @@
-# Bill of materials: 6502-VCS
+# Bill of materials: AC6502-VCS
 
 Every part for every board in this repository, by revision, with supplier numbers.
 
@@ -61,7 +61,7 @@ How to build each board, where it needs more than its parts list.
 
 **Input Board**
 
-> **Joysticks**: there is no DB-9 in this BOM because the board does not carry one. The joysticks share the VIA ports with the keyboard encoder and connect through the `J1` PORT B and `J2` PORT A box headers, using a helper board from the [6502-COB](https://github.com/AC6502/AC6502-COB) project — the **GPIO Helper**, the VCS's default joystick, with its D-pad and four buttons, or the **Joystick Helper** to convert a port to a DB-9. Both have their pull-ups. Budget for one helper per stick.
+> **Joysticks**: there is no DB-9 in this BOM because the board does not carry one. The joysticks share the VIA ports with the keyboard encoder and connect through the `J1` PORT B and `J2` PORT A box headers, using a helper board from the [AC6502-COB](https://github.com/AC6502/AC6502-COB) project — the **GPIO Helper**, the VCS's default joystick, with its D-pad and four buttons, or the **Joystick Helper** to convert a port to a DB-9. Both have their pull-ups. Budget for one helper per stick.
 
 **Building a Rev 1.0:** nothing to do. Rev 1.1's silkscreen says `ATmega1284` at U2, the part both parts lists order, where a Rev 1.0's says `ATmega1284-P`. C2 and C4 are 22 pF on both revisions. Rev 1.1 adds `R2` and `R3`, 10kΩ 0805 pull-ups from `PS2CLK` and `PS2DATA` to VCC; a Rev 1.0 needs nothing with the IB Controller firmware from this repository, which ignores the false clock edges they guard against. To add them anyway, solder an axial 10kΩ (YAGEO MFR-12FTF52-10K) on the underside across J3's pins 5 and 4 (`PS2CLK` to VCC) and another across pins 1 and 4 (`PS2DATA` to VCC), the same circuit; untried. The optional pull-ups are change 10 in the [VCS Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/VCS%20Build%20Guide.pdf).
 
@@ -123,7 +123,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 
 **Building a Rev 1.1:** JP1 and JP2 ship bridged for the AT28C256 that the parts list orders (`28C`). For an AT27C256 (AT27C256R-70PU, Digi-Key AT27C256R-70PU-ND), cut the bridge between pads 1 and 2 on both jumpers, check with a meter that they no longer connect, and bridge pads 2 and 3 (`27C`) with solder. Never fit an AT28C256 with the jumpers on `27C`: its `/WE` would be on `A14`, so a write to the cart's addresses could overwrite it.
 
-**The ROM bank option (J2, not fitted).** A Rev 1.1 reads the upper 16K of its 32K chip, chip addresses `$4000`–`$7FFF`, which is where a 6502-CRT `.crt` puts the program. R1 (10k) holds it there, so always fit R1. To use the lower 16K (`$0000`–`$3FFF`) as well, for a second program, fit J2: three pins cut from a 2.54 mm header strip (Digi-Key S1011EC-40-ND) and a shunt (Digi-Key S9337-ND). Neither is in the parts list. A shunt on `LO` reads the lower 16K; on `HI`, or with no shunt, the upper. 6502-CRT's image and the emulator only know the upper half, so a program for the lower half goes into the image by hand.
+**The ROM bank option (J2, not fitted).** A Rev 1.1 reads the upper 16K of its 32K chip, chip addresses `$4000`–`$7FFF`, which is where an AC6502-CRT `.crt` puts the program. R1 (10k) holds it there, so always fit R1. To use the lower 16K (`$0000`–`$3FFF`) as well, for a second program, fit J2: three pins cut from a 2.54 mm header strip (Digi-Key S1011EC-40-ND) and a shunt (Digi-Key S9337-ND). Neither is in the parts list. A shunt on `LO` reads the lower 16K; on `HI`, or with no shunt, the upper. AC6502-CRT's image and the emulator only know the upper half, so a program for the lower half goes into the image by hand.
 
 **Building a Rev 1.0a:** nothing to do. A Rev 1.0a takes the AT28C256, which Rev 1.1 takes as shipped. Rev 1.1's other changes need nothing on a built board: its card edge has no solder mask on the tab, and a Rev 1.0a's masked edge works in the slot; its shell holes moved to their nominal places, by up to 0.18 mm, and the cart shell is drawn for a Rev 1.0a's; and its capacitors are 2.5 mm pitch, where a Rev 1.0a takes the 5 mm ones its parts list names. A Rev 1.0a can't take an AT27C256: use a Rev 1.0b or a Rev 1.1 for that chip. Rev 1.1's ROM bank option can't be added: the chip's A14 is on the bus's `A14`, which is always high when the cart is read, and there are no pads to change it.
 
@@ -139,7 +139,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 - **J4 (AUDIO L) and J5 (AUDIO R), the two RCA jacks, are wired together:** both carry the SID's one output, the same signal, so a stereo amplifier's two inputs each get the sound. Either jack alone gives all of it, so a builder can fit just one and leave the other off to save its cost; each jack's parts-list row is the whole of that part.
 - **J6, J7, J11 and J12** are off-board headers, for a machine in a full enclosure. A standard build leaves them empty; the README's [Off-board headers](README.md#off-board-headers) has each one.
 - **The support under the middle of the board** is a nylon standoff, never a metal one: tracks and vias run under its face, with only the solder mask between.
-- **Joysticks and a keyboard** need helpers from [6502-COB](https://github.com/AC6502/AC6502-COB), which aren't in this parts list: a **GPIO Helper** (the default joystick) or a **Joystick Helper** (for a DB-9 stick) for each player, on J1 (PORT A) and J2 (PORT B), and a **Keyboard Encoder Helper** for a keyboard.
+- **Joysticks and a keyboard** need helpers from [AC6502-COB](https://github.com/AC6502/AC6502-COB), which aren't in this parts list: a **GPIO Helper** (the default joystick) or a **Joystick Helper** (for a DB-9 stick) for each player, on J1 (PORT A) and J2 (PORT B), and a **Keyboard Encoder Helper** for a keyboard.
 
 <!-- End of build notes. -->
 

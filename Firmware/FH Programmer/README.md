@@ -1,6 +1,6 @@
 # FH Programmer
 
-Firmware for the **Flash Helper**, the AC6502 [6502-VCS](../../README.md) cartridge
+Firmware for the **Flash Helper**, the AC6502 [AC6502-VCS](../../README.md) cartridge
 programmer. It turns an Arduino Mega 2560 R3 into a 65C02 on the far side of a cartridge
 slot, so a Flash Cart is programmed in circuit through the card edge with no chip ever
 removed — which matters, because the flash is a soldered-down TSOP part.
@@ -8,7 +8,7 @@ removed — which matters, because the flash is a soldered-down TSOP part.
 Hardware: [`Hardware/Flash Helper/Rev 1.0/`](../../Hardware/Flash%20Helper/Rev%201.0/).
 Two parts — the Arduino, and one card edge connector.
 
-The contract it implements is 6502-VCS [`PLAN.md`](../../PLAN.md) §§2, 3 and 5.3, which is
+The contract it implements is AC6502-VCS [`PLAN.md`](../../PLAN.md) §§2, 3 and 5.3, which is
 normative for the whole rollout; the board it drives is
 [`Hardware/Flash Cart/Rev 1.0/DESIGN.md`](../../Hardware/Flash%20Cart/Rev%201.0/DESIGN.md).
 
@@ -26,7 +26,7 @@ is set out in [*What has and has not been proved*](#what-has-and-has-not-been-pr
 
 ## Bus interface
 
-The allocation is fixed by the Rev 1.0 schematic and is the same as 6502-COB's `Mega
+The allocation is fixed by the Rev 1.0 schematic and is the same as AC6502-COB's `Mega
 Helper`, so bus-level code ports between the two adapters unchanged.
 
 | Port | Arduino pins | Signals |
@@ -164,7 +164,7 @@ test rather than a bench session.
   whatever its address and `WE#` pins are doing, so a bad joint on those hides until the chip
   refuses a command. And a joint that leaves an input floating can pass one session and fail
   the next. Both carts needed rework before they passed every session. Run `id` several
-  times after a hand build: each run resets the Helper. The 6502-VCS `BOM.md` build notes
+  times after a hand build: each run resets the Helper. The AC6502-VCS `BOM.md` build notes
   list the joints to check.
 
 **With an empty slot**, on an Arduino Mega 2560 R3 (`2341:0042`) running 1.0.0:

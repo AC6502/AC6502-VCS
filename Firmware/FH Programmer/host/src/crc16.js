@@ -1,7 +1,7 @@
 // CRC-16/XMODEM: polynomial 0x1021, initial value 0, MSB first, no reflection
 // and no final XOR.
 //
-// This is the frame check of the Helper's serial protocol (6502-VCS PLAN.md
+// This is the frame check of the Helper's serial protocol (AC6502-VCS PLAN.md
 // §5.3), and it is a different checksum from `crc32.js` on purpose: that one
 // ties a `.sav` to the build of the cartridge it belongs to, this one catches a
 // dropped byte on a 500 kbaud USB link. The firmware carries the same function

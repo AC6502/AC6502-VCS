@@ -4,22 +4,22 @@
   "VCS|ROM Cart|1.0a": [
    "Y60",
    "2025-10-06",
-   "6502-COB 0969243"
+   "AC6502-COB 0969243"
   ],
   "VCS|ROM Cart|1.0b": [
    "Y87",
    "2026-03-22",
-   "6502-COB ab85186"
+   "AC6502-COB ab85186"
   ],
   "VCS|Output Board|1.0": [
    "Y85",
    "2026-01-14",
-   "6502-COB 379abb8"
+   "AC6502-COB 379abb8"
   ],
   "VCS|Input Board|1.0": [
    "Y86",
    "2026-03-13",
-   "6502-COB 0b0efc6"
+   "AC6502-COB 0b0efc6"
   ],
   "VCS|Flash Helper|1.0": [
    "Y98",
@@ -34,7 +34,7 @@
   "VCS|Main Board|1.0": [
    "Y38",
    "2024-06-08",
-   "6502-COB 7d050b0"
+   "AC6502-COB 7d050b0"
   ]
  },
  "drawn": [

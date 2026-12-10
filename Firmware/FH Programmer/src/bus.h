@@ -1,7 +1,7 @@
 // The two bus primitives, and nothing above them knows about flash.
 //
 // The Flash Helper is an Arduino Mega 2560 R3 shield that pretends to be a
-// 65C02 on the far side of a cartridge slot (6502-VCS PLAN.md §5).  Everything
+// 65C02 on the far side of a cartridge slot (AC6502-VCS PLAN.md §5).  Everything
 // it can do is built out of one read cycle and one write cycle, both of them
 // here.
 //

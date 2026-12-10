@@ -48,7 +48,7 @@ beside the image, never inside it. `program` reads the `.crt` and nothing else �
 into an image is `merge`, which always writes a new file and refuses to write over either
 input. See `src/sav.js`.
 
-Both are 6502-VCS [`PLAN.md`](../../../PLAN.md) §§1 and 4.
+Both are AC6502-VCS [`PLAN.md`](../../../PLAN.md) §§1 and 4.
 
 ## The modules
 

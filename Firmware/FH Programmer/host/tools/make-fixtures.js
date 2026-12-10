@@ -2,7 +2,7 @@
 // Generates the cartridge test fixtures.
 //
 // These four files are the shared oracle for the whole Flash Cart rollout
-// (6502-VCS PLAN.md §5.5).  6502-EMULATOR's mapper, the PicoCalc port, the DB
+// (AC6502-VCS PLAN.md §5.5).  6502-EMULATOR's mapper, the PicoCalc port, the DB
 // Emulator and this tool all check against *them* rather than against each
 // other, which is the only way four independent implementations of the same
 // contract end up agreeing.
@@ -85,7 +85,7 @@ function banked128k() {
 // --- sample.sav ------------------------------------------------------------
 // Three dirty sectors against banked-128K.crt, deliberately not contiguous, to
 // prove ascending-order writing and a low sector alongside high ones.  Sectors
-// 28 and 29 are bank 14, the highest usable bank - where the 6502-CRT template
+// 28 and 29 are bank 14, the highest usable bank - where the AC6502-CRT template
 // tells a cartridge to keep its saves.
 function sample(image) {
   const sector = (text) => {

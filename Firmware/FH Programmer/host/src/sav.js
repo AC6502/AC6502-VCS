@@ -1,6 +1,6 @@
 // The `.sav` sidecar: flash writes that must never reach a chip by accident.
 //
-// The whole point of this container is stated in 6502-VCS PLAN.md §4.  A `.crt`
+// The whole point of this container is stated in AC6502-VCS PLAN.md §4.  A `.crt`
 // is opened read-only by every emulator, always; anything a running cartridge
 // programs into its own flash accumulates here instead, beside the image and
 // never inside it.  `6502-flash program` reads the `.crt` and nothing else, and

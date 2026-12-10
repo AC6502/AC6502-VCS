@@ -254,7 +254,7 @@ It is two parts, and one of them is an Arduino:
 | A1 | 1 | Arduino Mega 2560 | Arduino Mega2560 R3 Shield | — | — |
 | J1 | 1 | 6502 Card Connector | Card Edge 2×20 | A31723-ND | 571-5-5530843-4 |
 
-The card edge connector is the same TE 5-5530843-4 the Main Board already fits as J9, so nothing new has to be sourced or drawn. The Mega supplies the MCU, the 16 MHz clock, USB and its own 5 V rail; there is no CH340, no crystal, no bootloader to install and no ISP header. 6502-COB's `Hardware/Mega Helper/` is the same pattern for the COB bus.
+The card edge connector is the same TE 5-5530843-4 the Main Board already fits as J9, so nothing new has to be sourced or drawn. The Mega supplies the MCU, the 16 MHz clock, USB and its own 5 V rail; there is no CH340, no crystal, no bootloader to install and no ISP header. AC6502-COB's `Hardware/Mega Helper/` is the same pattern for the COB bus.
 
 **Power:** cart VCC from the Mega's 5 V rail, already fused at 500 mA on USB. The cart draws on the order of 10–30 mA.
 

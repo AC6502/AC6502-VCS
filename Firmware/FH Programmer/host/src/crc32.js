@@ -2,7 +2,7 @@
 // XOR of 0xFFFFFFFF.
 //
 // This is the checksum the `.sav` container carries to tie a save to the exact
-// `.crt` it was written against (6502-VCS PLAN.md §4).  The Flash Helper
+// `.crt` it was written against (AC6502-VCS PLAN.md §4).  The Flash Helper
 // firmware, the emulators and this tool all have to agree on it, so the
 // implementation is deliberately the plainest possible one.
 

@@ -76,7 +76,7 @@ test('the platformio.ini monitor speed is the protocol speed', async () => {
 })
 
 // RESB is shared with whatever card is in the slot, so the Helper may pull it
-// low and release it, and must never drive it high (6502-VCS README, the shared
+// low and release it, and must never drive it high (AC6502-VCS README, the shared
 // lines). On an AVR a pin drives high when its DDR bit and its PORT bit are both
 // set, so this reads every write to RESB's two bits, function by function, and
 // plays each function from every state the pin can be left in.

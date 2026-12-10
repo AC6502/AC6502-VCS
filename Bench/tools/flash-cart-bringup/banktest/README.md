@@ -25,5 +25,5 @@ with seeded pseudo-random data, chosen so that all 128 sums differ, and writes
   the CF card; `python3 rtstats.py rt-ace.txt 1` (or `-1`) summarises one.
 - `reader.py`: the serial reader (19200 8N1, raw, keeps waiting where `cat` gives up).
 
-What they found is in [`../../../LOG.md`](../../../LOG.md) and 6502-ACE's `Bench/LOG.md` (2026-11-09), and in
+What they found is in [`../../../LOG.md`](../../../LOG.md) and AC6502-ACE's `Bench/LOG.md` (2026-11-09), and in
 [`../../../FLASH-CART-READS.md`](../../../FLASH-CART-READS.md).

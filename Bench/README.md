@@ -16,7 +16,7 @@ Flash Cart on the Flash Helper), what it ran on, what it found, and where its lo
 The date; the machine or rig and its boards, with their revisions; the parts that matter (chip, maker, date code or
 lot); the jumpers and switches; the clock; the ROM; the program; the result; the log folder; and a one-line
 conclusion. A session is logged in the repository of the machine it ran on, so a cart run in the ACE has its session
-in 6502-ACE and a pointer here.
+in AC6502-ACE and a pointer here.
 
 The bench tools in `Tools/bench/` write this log themselves: each run needs a session and its setup, saves its raw
 text and summary in the session's `logs/<date>-<label>/`, rewrites the session's entry at the top of `LOG.md`, and
@@ -30,7 +30,7 @@ writes no log of its own: add its session's entry by hand, in the same form.
 | `logs/2026-11-10-helper/` | The 1 MB cart verified on the Flash Helper while tapped, after the reflow |
 | `tools/flash-cart-bringup/scripts/` | The bring-up's host scripts. They import `session.js` from the current directory, so run them from `Firmware/FH Programmer/host/src`; most need the diagnostic firmware, and their first lines say which. Some name the serial port directly: check it first |
 | `tools/flash-cart-bringup/fhdiag/` | The FH Programmer with three diagnostic commands added to `src/protocol.cpp`: `$40` runs a list of raw bus operations (write, read, a `RESB` pulse, a delay, a held write, a held read), and `$41` measures the Mega's supply against its 1.1 V bandgap. Build and upload it with `pio run -t upload` from that folder, and put the normal firmware back afterwards from `Firmware/FH Programmer` |
-| `tools/flash-cart-bringup/banktest/` | The bank test and the read tests the Flash Cart first ran on the ACE (`BankTest`, `ReadTwice`, `ReadModes`), with their image maker and readers; their README has the build. Their serial captures are in 6502-ACE's `Bench/logs/2026-11-09-flash-cart/` |
+| `tools/flash-cart-bringup/banktest/` | The bank test and the read tests the Flash Cart first ran on the ACE (`BankTest`, `ReadTwice`, `ReadModes`), with their image maker and readers; their README has the build. Their serial captures are in AC6502-ACE's `Bench/logs/2026-11-09-flash-cart/` |
 | `writeups/` | The bring-up's working notes, copied unchanged on 2026-11-29 so none of their reasoning is lost; [its README](writeups/README.md) says how to read them |
 
 Only plain text goes in git. The cart images and the EEPROM and ATmega reads stay on the bench machine, in the working

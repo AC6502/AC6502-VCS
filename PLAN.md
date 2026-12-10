@@ -3,7 +3,7 @@
 > **This is the contract the Flash Cart rollout is written against**, and the reason it
 > lives in this repository is that everything else in the workspace has to agree on it.
 > Four independent implementations — 6502-EMULATOR (`src/core/Cart.ts`), the 6502-PICOCALC
-> port (`src/machine/cart.c`), 6502-DEV's DB Controller (`lib/machine/cart/`) and the Flash
+> port (`src/machine/cart.c`), AC6502-DEV's DB Controller (`lib/machine/cart/`) and the Flash
 > Helper's own `6502-flash` (`Firmware/FH Programmer/host/`) — have to behave identically,
 > bit for bit, so the rules are here rather than in any one of them.
 >
@@ -101,7 +101,7 @@ That is a property of the board, not of the tooling — see
 ## 2. The mapper contract
 
 Three emulators implement this: 6502-EMULATOR (`src/core/Cart.ts`), 6502-PICOCALC
-(`src/machine/`), and 6502-DEV's DB Controller (`lib/machine/cart/`). They must agree
+(`src/machine/`), and AC6502-DEV's DB Controller (`lib/machine/cart/`). They must agree
 bit for bit, so the rules are here rather than in any one of them.
 
 ### Derived constants
@@ -274,7 +274,7 @@ The stale `.sav` is left on disk untouched, never silently deleted.
 | Desktop / CLI | `<stem>.sav` beside the `.crt` |
 | Web | A new key in the existing IndexedDB store, keyed by `image_crc`. **Never bump `DB_VERSION`**: the web host's CompactFlash images live in the same store, and a version bump runs a migration over them for the sake of a key that could simply be added |
 | PicoCalc | The flash region is itself the working copy; `Carts/<name>.sav` on the SD on eject |
-| DB Controller (6502-DEV) | `Carts/<name>.sav` on the SD |
+| DB Controller (AC6502-DEV) | `Carts/<name>.sav` on the SD |
 
 The PicoCalc case is worth stating out loud because it looks like an exception and is not:
 the image the PicoCalc banks out of lives in its own flash, which *is* the cart's flash

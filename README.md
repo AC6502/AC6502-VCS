@@ -1,4 +1,4 @@
-6502-VCS
+AC6502-VCS
 ========
 
 ![6502-VCS.png](./Images/6502-VCS.png)
@@ -68,24 +68,24 @@ All AC6502 computers share:
 
 | Project | Description |
 |---------|-------------|
-| [6502-ACE](https://github.com/AC6502/AC6502-ACE) | All-in-one Computer Experience — A single board computer |
-| [6502-COB](https://github.com/AC6502/AC6502-COB) | Computer On a Backplane — Modular desktop computer with expandable card slots |
-| [6502-DEV](https://github.com/AC6502/AC6502-DEV) | Development Environment Vehicle — Emulation-based dev system |
-| [6502-KIM](https://github.com/AC6502/AC6502-KIM) | Keypad Input Monitor - KIM-1 inspired minimal computer |
-| [6502-VCS](https://github.com/AC6502/AC6502-VCS) | Video Computer System — Cartridge-based retro gaming console (YOU ARE HERE) |
+| [AC6502-ACE](https://github.com/AC6502/AC6502-ACE) | All-in-one Computer Experience — A single board computer |
+| [AC6502-COB](https://github.com/AC6502/AC6502-COB) | Computer On a Backplane — Modular desktop computer with expandable card slots |
+| [AC6502-DEV](https://github.com/AC6502/AC6502-DEV) | Development Environment Vehicle — Emulation-based dev system |
+| [AC6502-KIM](https://github.com/AC6502/AC6502-KIM) | Keypad Input Monitor - KIM-1 inspired minimal computer |
+| [AC6502-VCS](https://github.com/AC6502/AC6502-VCS) | Video Computer System — Cartridge-based retro gaming console (YOU ARE HERE) |
 
 ## Software
 
 | Project | Description |
 |---------|-------------|
-| [6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The shared BIOS (kernel, monitor, BASIC) for all AC6502 computers |
+| [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS) | The shared BIOS (kernel, monitor, BASIC) for all AC6502 computers |
 | [6502-EMULATOR](https://github.com/acwright/6502-EMULATOR) | Emulator for the whole family — desktop app, browser build, and a command line for scripted runs |
-| [6502-PRG](https://github.com/AC6502/AC6502-PRG) | Template project for writing assembly language programs |
-| [6502-CRT](https://github.com/AC6502/AC6502-CRT) | Template project for writing assembly language cartridges |
-| [6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly language example programs and demos |
-| [6502-BAS](https://github.com/AC6502/AC6502-BAS) | BASIC program listings |
-| [6502-WOZMON](https://github.com/AC6502/AC6502-WOZMON) | Wozmon as a standalone ROM |
-| [6502-NOP](https://github.com/AC6502/AC6502-NOP) | An all-NOP ROM, for probing a board during bring-up |
+| [AC6502-PRG](https://github.com/AC6502/AC6502-PRG) | Template project for writing assembly language programs |
+| [AC6502-CRT](https://github.com/AC6502/AC6502-CRT) | Template project for writing assembly language cartridges |
+| [AC6502-ASM](https://github.com/AC6502/AC6502-ASM) | Assembly language example programs and demos |
+| [AC6502-BAS](https://github.com/AC6502/AC6502-BAS) | BASIC program listings |
+| [AC6502-WOZMON](https://github.com/AC6502/AC6502-WOZMON) | Wozmon as a standalone ROM |
+| [AC6502-NOP](https://github.com/AC6502/AC6502-NOP) | An all-NOP ROM, for probing a board during bring-up |
 | [6502-DOCS](https://github.com/acwright/6502-DOCS) | The documentation site — the guide, the printable reference cards, branding and label artwork |
 | [cffs](https://github.com/AC6502/AC6502-CFFS) | Builds CompactFlash disk images for the BIOS filesystem |
 | [bastok](https://github.com/AC6502/AC6502-BASTOK) | Tokenizes BASIC listings into `.prg` images, and back |
@@ -108,13 +108,13 @@ The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Outpu
 - **CPU**: W65C02S at 1 MHz, from a 1 MHz DIP-14 can oscillator (X1)
 - **RAM and ROM**: a 32KB Hitachi HM62256LP-70 (U4) and a 32KB AT28C256 (U5), which holds the BIOS
 - **Cartridges**: a card edge slot (`CART`, J9) facing the front, and the 6502 bus on a 2×20 box header (`BUS`, J10)
-- **Video**: a pico9918 (U3) in IO 8 (`$9C00`), under a notch for the ACE Board's printed VGA Adapter. `A1` reaches its `MODE1`, so a PICO9918 PRO running [6502-PICOVDP](https://github.com/AC6502/AC6502-PICOVDP) runs BIOS 2.x, set up as the 6502-ACE README's [Video card](https://github.com/AC6502/AC6502-ACE#video-card) section says
+- **Video**: a pico9918 (U3) in IO 8 (`$9C00`), under a notch for the ACE Board's printed VGA Adapter. `A1` reaches its `MODE1`, so a PICO9918 PRO running [6502-PICOVDP](https://github.com/AC6502/AC6502-PICOVDP) runs BIOS 2.x, set up as the AC6502-ACE README's [Video card](https://github.com/AC6502/AC6502-ACE#video-card) section says
 - **Audio**: an ARMSID (U6) in IO 7 (`$9800`), on two RCA jacks that carry the same signal, and `PADDLES` (J3), the SID's two paddle inputs
 - **GPIO**: a W65C22N (U2) in IO 6 (`$9400`), with `PORT A` (J1) and `PORT B` (J2) on box headers wired as the COB's GPIO Card's are
 - **Power**: 5 V DC through a barrel jack (J8), center-positive only, straight to the power switch (SW1), so `VCC` gets the full 5 V. Nothing protects the board from a reversed supply
 - **Reset**: a button (SW3) and a power-on reset
 
-**Joysticks and keyboards.** The VCS's default joystick is the **GPIO Helper** from [6502-COB](https://github.com/AC6502/AC6502-COB), in its printed enclosure: its D-pad and its four buttons, `Y`, `X`, `B` and `A` from left to right, are wired to the bits `JOY()` reads, with their pull-ups. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The COB's Joystick Helper takes a DB-9 stick instead, with its pull-ups. `JOY(1)` reads PORT B and `JOY(2)` reads PORT A. For a machine with a keyboard, as the ACE is, add the COB's Keyboard Encoder Helper, which takes both ports.
+**Joysticks and keyboards.** The VCS's default joystick is the **GPIO Helper** from [AC6502-COB](https://github.com/AC6502/AC6502-COB), in its printed enclosure: its D-pad and its four buttons, `Y`, `X`, `B` and `A` from left to right, are wired to the bits `JOY()` reads, with their pull-ups. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The COB's Joystick Helper takes a DB-9 stick instead, with its pull-ups. `JOY(1)` reads PORT B and `JOY(2)` reads PORT A. For a machine with a keyboard, as the ACE is, add the COB's Keyboard Encoder Helper, which takes both ports.
 
 **No I/O switches or jumpers.** The video chip, the SID and the 65C22 are wired to the windows where the BIOS looks for them. The one jumper, JP1, ships as the board needs it; see [Jumpers](#jumpers).
 
@@ -218,7 +218,7 @@ Each revision carries one of three labels:
 <!-- Stock BIOS: generated by Tools/bios/gen.py from Tools/data/bios.json. Edit that file, not this section. -->
 ## Works with the stock BIOS
 
-Whether each board works with the stock BIOS, and what it takes if not. The stock BIOS for the VCS is **BIOS 1.x**, from the `v1.x` branch of [6502-BIOS](https://github.com/AC6502/AC6502-BIOS). The ACE runs BIOS 2.x, for a 6502-PICOVDP. A VCS can also run BIOS 2.x with an Output Board 1.1, or an Output Board 1.0 with the optional wire in its build note, carrying a PICO9918 PRO running 6502-PICOVDP, set up as the [ACE's video card](https://github.com/AC6502/AC6502-ACE#video-card) is. Today's VCSs, built with an Output Board 1.0, stay on BIOS 1.x. The BIOS looks for each card in its own 1 KB window at boot, and uses only what it finds.
+Whether each board works with the stock BIOS, and what it takes if not. The stock BIOS for the VCS is **BIOS 1.x**, from the `v1.x` branch of [AC6502-BIOS](https://github.com/AC6502/AC6502-BIOS). The ACE runs BIOS 2.x, for a 6502-PICOVDP. A VCS can also run BIOS 2.x with an Output Board 1.1, or an Output Board 1.0 with the optional wire in its build note, carrying a PICO9918 PRO running 6502-PICOVDP, set up as the [ACE's video card](https://github.com/AC6502/AC6502-ACE#video-card) is. Today's VCSs, built with an Output Board 1.0, stay on BIOS 1.x. The BIOS looks for each card in its own 1 KB window at boot, and uses only what it finds.
 
 - **Compatible:** the BIOS finds the board and uses it, built from its parts list with the jumpers the [Jumpers](#jumpers) table gives. A card counts only on the window the BIOS expects; on another window it's the builder's experiment.
 - **After a step:** it works once the builder does what the entry names, beyond the parts list and the jumpers.

@@ -7,7 +7,7 @@
 // part is soldered down. So the split is here, in `locate`, and it is the only
 // place in the tool that knows a chip boundary exists.
 //
-// **Skip erased pages.** Cart configs fill with `$FF` (6502-CRT PLAN.md §2), so
+// **Skip erased pages.** Cart configs fill with `$FF` (AC6502-CRT PLAN.md §2), so
 // a 512K image from a small cart is mostly `$FF` and is mostly already correct
 // after a chip erase. Skipping is exact rather than an approximation, and for
 // two independent reasons: a chip erase leaves `$FF` everywhere, and a byte
