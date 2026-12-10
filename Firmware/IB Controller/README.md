@@ -71,7 +71,7 @@ Each key connects a row to a column when pressed. The matrix is scanned with row
 PORT A and PORT B are shared between this encoder and two Atari 2600-compatible
 joysticks. The Input Board has no DB-9 connectors of its own — the sticks arrive
 on the same 2×6 box headers that carry the VIA ports (`J1` PORT B, `J2` PORT A),
-using either helper board from the [6502-COB](https://github.com/acwright/6502-COB)
+using either helper board from the [6502-COB](https://github.com/AC6502/AC6502-COB)
 project:
 
 - **GPIO Helper** — the VCS's default joystick. Its `J1` PORT A side is a D-pad and

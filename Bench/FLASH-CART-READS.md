@@ -3,13 +3,13 @@
 From its first night on the ACE, the hand-built 1 MB Flash Cart now and then read back the wrong byte, while the 512 KB
 cart in the same slot didn't. Was it the cart's build, the 1 MB design, or the ACE? This file says what the sessions of
 2026-11-09 to 2026-11-21 found. The sessions are in 6502-ACE's
-[`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md), the KIM's in 6502-KIM's, and the
+[`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md), the KIM's in 6502-KIM's, and the
 Flash Helper's in [LOG.md](LOG.md).
 
 **The answer (2026-11-21): the cart is cleared.** Its misreads needed an Alliance AS6C62256 RAM in the ACE's U7: with
 a Hitachi HM62256LP-70 there, the full ACE read the 1 MB cart cleanly, A/B/A. The cart also read cleanly in the KIM and
 byte for byte on the Flash Helper. The fault is the ACE's, and its record is 6502-ACE's
-[`Bench/ALLIANCE-RAM.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/ALLIANCE-RAM.md). A factory-built 1 MB
+[`Bench/ALLIANCE-RAM.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/ALLIANCE-RAM.md). A factory-built 1 MB
 cart isn't needed to tell build from design.
 
 ## What the misreads were (2026-11-09)

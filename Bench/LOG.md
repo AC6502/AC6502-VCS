@@ -63,56 +63,56 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 Sessions logged in another machine's repository that used a board from this one, newest first.
 
-- **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 3, cut down: the bench test on the release build". See 6502-DEV [`Bench/LOG.md`](https://github.com/acwright/6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-3-cut-down-the-bench-test-on-the-release-build). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting3/ -->
-- **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1, taken up again: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/acwright/6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-1-taken-up-again-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting1/ -->
-- **2026-12-07 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/acwright/6502-DEV/blob/main/Bench/LOG.md#2026-12-07--db-controller-sitting-1-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-07-dbc-sitting1/ -->
+- **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 3, cut down: the bench test on the release build". See 6502-DEV [`Bench/LOG.md`](https://github.com/AC6502/AC6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-3-cut-down-the-bench-test-on-the-release-build). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting3/ -->
+- **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1, taken up again: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/AC6502/AC6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-1-taken-up-again-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting1/ -->
+- **2026-12-07 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 1: the Teensy, then the bus with real cards". See 6502-DEV [`Bench/LOG.md`](https://github.com/AC6502/AC6502-DEV/blob/main/Bench/LOG.md#2026-12-07--db-controller-sitting-1-the-teensy-then-the-bus-with-real-cards). <!-- pointer: 6502-DEV logs/2026-12-07-dbc-sitting1/ -->
 - **2026-11-26 to 27 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's VCC sweep, after the
   Flash Helper Rev 1.0 verified it. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-26-to-27--the-build-up-the-vcc-sweep-on-0cfr).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-26-to-27--the-build-up-the-vcc-sweep-on-0cfr).
 - **2026-11-26 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's third sitting, after the Flash
   Helper Rev 1.0 verified it. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-26--the-build-up-third-sitting-the-base-alone-again-then-0cfr).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-26--the-build-up-third-sitting-the-base-alone-again-then-0cfr).
 - **2026-11-25 to 26 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 for the build-up's second
   sitting, each verified on the Flash Helper Rev 1.0, the 512 KB reprogrammed with `CartReads-512K.crt` first. See
   6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-25-to-26--the-build-up-second-sitting-down-to-the-base).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-25-to-26--the-build-up-second-sitting-down-to-the-base).
 - **2026-11-24 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the build-up's first sitting. Read on the
   Flash Helper Rev 1.0, it had one byte rewritten; it was reprogrammed and verified there. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-24--the-build-up-first-sitting-the-positive-control-and-the-rams-aba).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-24--the-build-up-first-sitting-the-positive-control-and-the-rams-aba).
 - **2026-11-23 · Flash Cart Rev 1.0, 1 MB build:** in the COB, as built, for the read fault and the supply. See
-  6502-COB [`Bench/LOG.md`](https://github.com/acwright/6502-COB/blob/main/Bench/LOG.md#2026-11-23--the-read-fault-as-built-at-1-mhz-and-the-supply).
+  6502-COB [`Bench/LOG.md`](https://github.com/AC6502/AC6502-COB/blob/main/Bench/LOG.md#2026-11-23--the-read-fault-as-built-at-1-mhz-and-the-supply).
 - **2026-11-23 · Flash Cart Rev 1.0, 1 MB build:** in the ACE's J17 for the one-wire fix at 2 MHz, the supply
   voltage and the banked RAM. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-23--the-one-wire-fix-at-2-mhz-the-supply-voltage-and-the-banked-ram).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-23--the-one-wire-fix-at-2-mhz-the-supply-voltage-and-the-banked-ram).
 - **2026-11-22 · Flash Cart Rev 1.0, 1 MB build, and Flash Helper Rev 1.0:** the cart verified on the Helper, then
   in the ACE's J17 for the three-hour soak. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-one-wire-fix-soaked-for-three-hours-at-1-mhz).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-one-wire-fix-soaked-for-three-hours-at-1-mhz).
 - **2026-11-22 · ROM Cart Rev 1.0a, Flash Cart Rev 1.0, 512 KB build:** in the ACE, with Wizards Lab and BankedDemo,
   for the joysticks and the keyboard encoder's ports. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-joysticks-and-the-keyboard-encoders-ports).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-22--the-joysticks-and-the-keyboard-encoders-ports).
 - **2026-11-21 · Flash Cart Rev 1.0, 1 MB build, and Flash Helper Rev 1.0:** the cart verified on the Helper, then in
   the ACE's J17: cleared of its misreads, which need the ACE's Alliance RAM. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-21--the-1-mb-carts-reads-the-cf-card-the-ram-and-the-cart).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-21--the-1-mb-carts-reads-the-cf-card-the-ram-and-the-cart).
 - **2026-11-21 · Flash Cart Rev 1.0, 512 KB build:** in the ACE, with BankedDemo, for its input. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-21--bankeddemos-input).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-21--bankeddemos-input).
 - **2026-11-15 · Main Board Rev 1.0:** in today's KIM, with the COB's Clock Card. See 6502-KIM
-  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-15--the-clock-card-rev-10).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-11-15--the-clock-card-rev-10).
 - **2026-11-11 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 at 1 MHz with the 74HCT00, and the
   1 MB cart again after an ultrasonic clean. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-11--the-flash-carts-at-1-mhz-with-the-74hct00-the-other-writes-and-an-r65c51p2).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-11--the-flash-carts-at-1-mhz-with-the-74hct00-the-other-writes-and-an-r65c51p2).
 - **2026-11-11 · Main Board Rev 1.0:** in today's KIM for BIOS 1.7 and the KC Monitor v1.1. See 6502-KIM
-  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-11--bios-17-and-the-kc-monitor-v11).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-11-11--bios-17-and-the-kc-monitor-v11).
 - **2026-11-10 · Main Board Rev 1.0:** in today's KIM at 2 MHz. See 6502-KIM
-  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-read-fault-at-2-mhz).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-read-fault-at-2-mhz).
 - **2026-11-10 · Main Board Rev 1.0, Flash Cart Rev 1.0, 1 MB build:** the cart in today's KIM: 0 in every condition.
-  See 6502-KIM [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-flash-cart-in-the-kim).
+  See 6502-KIM [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-flash-cart-in-the-kim).
 - **2026-11-10 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 from power-on, cooled, tapped and
   reflowed. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-carts-reads-the-bisections-first-state-a-cold-cart-and-the-tap-test).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-10--the-1-mb-carts-reads-the-bisections-first-state-a-cold-cart-and-the-tap-test).
 - **2026-11-09 · Flash Cart Rev 1.0, 1 MB and 512 KB builds:** in the ACE's J17 for the read tests, steps 1 to 6. See
-  6502-ACE [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-1-mb-carts-reads-steps-1-to-6).
+  6502-ACE [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-1-mb-carts-reads-steps-1-to-6).
 - **2026-11-09 · Flash Cart Rev 1.0, 512 KB and 1 MB builds:** their first runs on a machine, the ACE: BankedDemo, the
   bank test and a save. See 6502-ACE
-  [`Bench/LOG.md`](https://github.com/acwright/6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-flash-cart-on-the-ace-bankeddemo-the-bank-test-and-a-save).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-ACE/blob/main/Bench/LOG.md#2026-11-09--the-flash-cart-on-the-ace-bankeddemo-the-bank-test-and-a-save).
 - **2026-11-03 · Main Board Rev 1.0:** in today's KIM for its baseline against KIMULATOR 1.3.0. See 6502-KIM
-  [`Bench/LOG.md`](https://github.com/acwright/6502-KIM/blob/main/Bench/LOG.md#2026-11-03--a-baseline-against-kimulator-130).
+  [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-11-03--a-baseline-against-kimulator-130).
