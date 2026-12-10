@@ -1,6 +1,6 @@
 # Flash Cart bank test (1 MB)
 
-For an ACE with a 6502-PICOVDP on BIOS 2.x. At reset it selects each bank value
+For an ACE with an AC6502-PICOVDP on BIOS 2.x. At reset it selects each bank value
 $00–$7F, sums the 8 KB window, and prints `BB SSSS` per bank over serial, then
 `DONE`. Press reset to run it again.
 

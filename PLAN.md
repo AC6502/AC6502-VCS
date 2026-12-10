@@ -2,7 +2,7 @@
 
 > **This is the contract the Flash Cart rollout is written against**, and the reason it
 > lives in this repository is that everything else in the workspace has to agree on it.
-> Four independent implementations — AC6502-EMULATOR (`src/core/Cart.ts`), the 6502-PICOCALC
+> Four independent implementations — AC6502-EMULATOR (`src/core/Cart.ts`), the AC6502-PICOCALC
 > port (`src/machine/cart.c`), AC6502-DEV's DB Controller (`lib/machine/cart/`) and the Flash
 > Helper's own `6502-flash` (`Firmware/FH Programmer/host/`) — have to behave identically,
 > bit for bit, so the rules are here rather than in any one of them.
@@ -100,7 +100,7 @@ That is a property of the board, not of the tooling — see
 
 ## 2. The mapper contract
 
-Three emulators implement this: AC6502-EMULATOR (`src/core/Cart.ts`), 6502-PICOCALC
+Three emulators implement this: AC6502-EMULATOR (`src/core/Cart.ts`), AC6502-PICOCALC
 (`src/machine/`), and AC6502-DEV's DB Controller (`lib/machine/cart/`). They must agree
 bit for bit, so the rules are here rather than in any one of them.
 
@@ -222,7 +222,7 @@ Both standard polling loops then terminate correctly: a DQ7 data-poll matches on
 window closes, and a DQ6 toggle-loop sees two equal reads.
 
 AC6502-EMULATOR models the window (it has cycle counts, and it is where carts get written).
-6502-PICOCALC and the DB Controller may complete instantly; both record it as a known
+AC6502-PICOCALC and the DB Controller may complete instantly; both record it as a known
 divergence, because neither is where a self-programming cart is developed.
 
 ---

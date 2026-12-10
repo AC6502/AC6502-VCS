@@ -1,6 +1,6 @@
 # Flash Cart — Design Spec
 
-Banked flash cartridge for the 6502-VCS. Replaces the fixed 16K ROM Cart (Rev 1.0a / 1.0b) with an in-circuit-programmable, bank-switched cart from 128KB up to 1MB, built entirely from surface-mount parts, sourced from Digi-Key and assembled at home with a stencil.
+Banked flash cartridge for the AC6502-VCS. Replaces the fixed 16K ROM Cart (Rev 1.0a / 1.0b) with an in-circuit-programmable, bank-switched cart from 128KB up to 1MB, built entirely from surface-mount parts, sourced from Digi-Key and assembled at home with a stencil.
 
 Location: `Hardware/Flash Cart/Rev 1.0/` (schematic: `Flash Cart.kicad_sch`)
 

@@ -50,7 +50,7 @@ def programmed_and_power_on(G, power):
 {table(["Part", "Program it with", "How"], [
     ["U3 on the Main Board, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of AC6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
     ["U2 on the Input Board, ATmega1284", "The IB Controller firmware in this repository", "Out of its socket, in a TL866-class programmer, with PlatformIO, in <code>Firmware/IB Controller/</code>: <code>pio run -e atmega1284 -t upload</code>. It writes the fuses too"],
-    ["U1 on the Output Board, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x" + (" on Rev 1.0, with change 9" if rev == "1.0" else "") + ": a PICO9918 PRO running 6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
+    ["U1 on the Output Board, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x" + (" on Rev 1.0, with change 9" if rev == "1.0" else "") + ": a PICO9918 PRO running AC6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
     ["A ROM Cart's ROM", "A cartridge image, such as one built with AC6502-CRT", "The EEPROM programmer. The program sits in the chip's upper 16K"],
     ["A Flash Cart", "A cartridge image, through the Flash Helper", "In the Flash Helper, with <code>6502-flash</code>, the host tool in <code>Firmware/FH Programmer/host/</code>. The Helper's Arduino takes <code>Firmware/FH Programmer/</code>: <code>pio run -t upload</code> over its own USB"],
 ], ["116pt", "150pt", None])}

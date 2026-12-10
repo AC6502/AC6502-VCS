@@ -1,4 +1,4 @@
-; Flash Cart read-stability test, for an ACE with a 6502-PICOVDP on BIOS 2.x.
+; Flash Cart read-stability test, for an ACE with an AC6502-PICOVDP on BIOS 2.x.
 ;
 ; Reads every byte of all 128 bank values twice in a row (lda, then cmp of the
 ; same address) and prints any byte whose two reads disagree:

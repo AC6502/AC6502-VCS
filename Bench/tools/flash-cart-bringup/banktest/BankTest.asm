@@ -1,4 +1,4 @@
-; Flash Cart bank test, for an ACE with a 6502-PICOVDP on BIOS 2.x (6502-VDP.inc).
+; Flash Cart bank test, for an ACE with an AC6502-PICOVDP on BIOS 2.x (6502-VDP.inc).
 ;
 ; At reset: selects each of the 128 bank values $00-$7F in turn, sums the 8,192
 ; bytes it then sees at $C000-$DFFF, and prints one line per bank over serial:

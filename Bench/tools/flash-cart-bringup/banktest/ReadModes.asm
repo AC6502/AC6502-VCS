@@ -1,5 +1,5 @@
 ; Flash Cart read test: does the cycle BEFORE a read decide whether it fails?
-; For an ACE with a 6502-PICOVDP on BIOS 2.x.
+; For an ACE with an AC6502-PICOVDP on BIOS 2.x.
 ;
 ; For every bank $00-$7F, pages $CF and $D7 are each read 4 times over, every byte
 ; twice in a row, in two addressing modes:

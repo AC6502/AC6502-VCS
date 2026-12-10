@@ -20,7 +20,7 @@ PARTS = [
     ['Main Board U6, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz. The can drives <code>PHI2</code> directly.'],
     ['Output Board U2', 'ARMSID', 'Rev 1.1 has no <code>VDD</code> header: the ARMSID needs nothing at pin 28.'],
     ['Output Board J2, J3', 'Two RCA jacks', 'Both carry the SID\'s one output, so a stereo amplifier\'s two inputs each get the sound. Either alone gives all of it, so one can be left off.'],
-    ['Output Board U1', 'A pico9918', 'Its own firmware runs BIOS 1.x. Rev 1.1 wires <code>A1</code> to its <code>MODE1</code>, so a PICO9918 PRO running 6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x. JP1 ships open, so its interrupt passes only through D1.'],
+    ['Output Board U1', 'A pico9918', 'Its own firmware runs BIOS 1.x. Rev 1.1 wires <code>A1</code> to its <code>MODE1</code>, so a PICO9918 PRO running AC6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x. JP1 ships open, so its interrupt passes only through D1.'],
     ['Input Board U2', 'ATmega1284', 'R2 and R3, 10 kΩ pull-ups on the PS/2 lines, are fitted on Rev 1.1.'],
     ['ROM Cart U1', 'AT28C256, or an AT27C256', 'JP1 and JP2 ship bridged on <code>28C</code>. For an AT27C256 (AT27C256R-70PU), cut both between pads 1 and 2, check with a meter, and bridge pads 2 and 3 (<code>27C</code>). Never fit an AT28C256 on <code>27C</code>: a write to the cart\'s addresses could overwrite it.'],
 ]

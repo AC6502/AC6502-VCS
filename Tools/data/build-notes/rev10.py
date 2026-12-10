@@ -31,7 +31,7 @@ PARTS = [
 VB_PARTS = [
     ['U4, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it, and the silkscreen names it. Don\'t substitute an Alliance AS6C62256: it has misread on the family\'s machines.'],
     ['U1, X1', 'W65C02S, and a 1 MHz can', 'The can drives <code>PHI2</code> directly. Solder it in, with no socket.'],
-    ['U3', 'A pico9918', 'Its own firmware runs BIOS 1.x. <code>A1</code> reaches its <code>MODE1</code>, so a PICO9918 PRO running 6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x.'],
+    ['U3', 'A pico9918', 'Its own firmware runs BIOS 1.x. <code>A1</code> reaches its <code>MODE1</code>, so a PICO9918 PRO running AC6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x.'],
     ['D1', 'BAT85', 'Always fit it: it is the only path from the pico9918\'s interrupt to <code>IRQB</code>.'],
     ['U2, D2, JP1', 'W65C22N, BAT85, JP1 left bridged', 'For a W65C22S, cut JP1.'],
     ['U6', 'ARMSID', 'It needs nothing at pin 28.'],
@@ -63,7 +63,7 @@ def vcs_board():
 {h2(None, "The VCS Board: the programmed parts")}
 {table(["Part", "Program it with", "How"], [
     ["U5, AT28C256", "BIOS 1.x, from the <code>v1.x</code> branch of AC6502-BIOS, the VCS's BIOS", "An EEPROM programmer, such as a TL866, before the chip goes in its socket"],
-    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running 6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
+    ["U3, the pico9918", "Its own firmware, as it comes, for BIOS 1.x", "For BIOS 2.x: a PICO9918 PRO running AC6502-PICOVDP, set up as the AC6502-ACE README's <i>Video card</i> section says"],
 ], ["96pt", "170pt", None])}
 {h2(None, "The VCS Board: joysticks and a keyboard")}
 <p>J1, PORT A, and J2, PORT B, are box headers, wired as the COB's GPIO Card's are. The default joystick is the <b>GPIO Helper</b> from AC6502-COB, with its D-pad and four buttons. Join its J1 (PORT A) to a port header with a 12-way ribbon cable, one helper for each player, and leave its J2 empty: that side and its eight LEDs are for experimenting with the 65C22, and the BIOS doesn't use them. The <b>Joystick Helper</b> takes a DB-9 stick instead. Both have their pull-ups. <code>JOY(1)</code> reads PORT B and <code>JOY(2)</code> PORT A. For a keyboard, add the COB's <b>Keyboard Encoder Helper</b>, which takes both ports.</p>
@@ -145,7 +145,7 @@ def pages(G):
 '''
     p7 = f'''
 {h2(9, "Optional, for BIOS 2.x: A1 to the pico9918's MODE1")}
-<p>Rev 1.1 joins <code>A1</code> to U1 pin 11 (<code>MODE1</code>), which opens the pico9918's second port pair; with a PICO9918 PRO running 6502-PICOVDP, a VCS can then run BIOS 2.x. A Rev 1.0's U1 pin 11 connects to nothing, but <code>A1</code> already reaches the SID, at U2 pin 10. Without the wire a VCS with a Rev 1.0 runs BIOS 1.x. <b>This wire hasn't been tried on a board yet.</b></p>
+<p>Rev 1.1 joins <code>A1</code> to U1 pin 11 (<code>MODE1</code>), which opens the pico9918's second port pair; with a PICO9918 PRO running AC6502-PICOVDP, a VCS can then run BIOS 2.x. A Rev 1.0's U1 pin 11 connects to nothing, but <code>A1</code> already reaches the SID, at U2 pin 10. Without the wire a VCS with a Rev 1.0 runs BIOS 1.x. <b>This wire hasn't been tried on a board yet.</b></p>
 <div class="side" style="grid-template-columns:{W.split(':')[1]} 1fr"><div>{fig(marked('out', [{'pad': 'U2:10', 'label': 'U2 pin 10', 'at': 'below'}, {'pad': 'U1:11', 'label': 'U1 pin 11', 'at': 'above'}, {'wire': ('U2:10', 'U1:11')}], side='B', margin=4, size=1.6), "<b>Figure 8.</b> The wire on the underside, from U2 pin 10 (<code>A1</code>) to U1 pin 11 (<code>MODE1</code>), seen from below, so the board is mirrored.")}</div>
 <div>{boxes("An insulated wire on the back from U2 pin 10 to U1 pin 11.", "With the meter, power off: U1 pin 11 beeps to U2 pin 10, and to neither U1 pin 10 nor pin 12.", "On the PICO9918 PRO, a header pin soldered into its <code>MDE1</code> pad, so <code>MODE1</code> reaches the module.", "JP1 cut, as change 8.")}</div></div>
 {h2(10, "Optional, untried: the Input Board's PS/2 pull-ups")}
