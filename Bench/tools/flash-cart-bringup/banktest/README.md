@@ -6,8 +6,8 @@ $00–$7F, sums the 8 KB window, and prints `BB SSSS` per bank over serial, then
 
 Build (from this folder):
 
-    cl65 -t none --asm-include-dir ../../../../Tools/bench/lib \
-      -C ../../../../Tools/bench/lib/6502-1M.cfg -l BankTest.lst \
+    cl65 -t none --asm-include-dir ../../../../../AC6502-FORGE/bench/lib \
+      -C ../../../../../AC6502-FORGE/bench/lib/6502-1M.cfg -l BankTest.lst \
       -o BankTest-linked.crt BankTest.asm
     python3 make-image.py BankTest-linked.crt BankTest-1M.crt expected.txt
 

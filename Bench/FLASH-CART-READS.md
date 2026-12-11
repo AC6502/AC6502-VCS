@@ -15,7 +15,7 @@ cart isn't needed to tell build from design.
 ## What the misreads were (2026-11-09)
 
 The cart was run with a loader image whose bytes say where they came from (`CartReads-1M.crt`, built by
-`Tools/bench/build.mjs`):
+forge's `bench/build.mjs`):
 
 - **Every bad read came from the wrong address, with A13 set** (and now and then A12): a read meant for `$CFxx` got
   the byte at `$EFxx` or `$FFxx`, and one meant for `$D7xx` got `$F7xx`. Bits only ever went from 0 to 1.

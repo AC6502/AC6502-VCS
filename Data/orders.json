@@ -1,0 +1,108 @@
+{
+ "_about": "What is known about each revision beyond its files: made (JLCPCB's order, its date, and the commit it was made from, byte-matched to the export in git), drawn, never made, ordered, notes, tested, and the label each revision carries. forge's revision-audit/register.py writes REVISIONS.md from it.",
+ "made": {
+  "VCS|ROM Cart|1.0a": [
+   "Y60",
+   "2025-10-06",
+   "AC6502-COB 0969243"
+  ],
+  "VCS|ROM Cart|1.0b": [
+   "Y87",
+   "2026-03-22",
+   "AC6502-COB ab85186"
+  ],
+  "VCS|Output Board|1.0": [
+   "Y85",
+   "2026-01-14",
+   "AC6502-COB 379abb8"
+  ],
+  "VCS|Input Board|1.0": [
+   "Y86",
+   "2026-03-13",
+   "AC6502-COB 0b0efc6"
+  ],
+  "VCS|Flash Helper|1.0": [
+   "Y98",
+   "2026-09-20",
+   "3680cff"
+  ],
+  "VCS|Flash Cart|1.0": [
+   "Y97",
+   "2026-09-20",
+   "3680cff"
+  ],
+  "VCS|Main Board|1.0": [
+   "Y38",
+   "2024-06-08",
+   "AC6502-COB 7d050b0"
+  ]
+ },
+ "drawn": [
+  "VCS|Flash Cart|1.1",
+  "VCS|Flash Helper|1.1",
+  "VCS|Input Board|1.1",
+  "VCS|Main Board|1.1",
+  "VCS|Output Board|1.1",
+  "VCS|ROM Cart|1.1"
+ ],
+ "never": [],
+ "ordered": {
+  "VCS|VCS Board|1.0": "JLCPCB order Y107, 2026-12-03; not yet arrived"
+ },
+ "made_unchecked": {},
+ "notes": {
+  "VCS|ROM Cart|1.0a": "the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a",
+  "VCS|ROM Cart|1.0b": "the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b",
+  "VCS|Main Board|1.0": "ordered when this board lived in the COB project"
+ },
+ "tested": {
+  "VCS|Input Board|1.0": "Yes",
+  "VCS|Output Board|1.0": "Yes",
+  "VCS|Main Board|1.0": "Yes",
+  "VCS|ROM Cart|1.0a": "Yes",
+  "VCS|ROM Cart|1.0b": "Yes",
+  "VCS|Flash Cart|1.0": "Yes",
+  "VCS|Flash Helper|1.0": "Yes"
+ },
+ "_labels": "Tested, Proven design or Untested, with a one-line reason. A revision whose 'tested' entry starts with Yes is Tested unless it is listed here; every other revision must be listed. forge's revision-audit/labels.py reads this for REVISIONS.md, BOM.md and the README.",
+ "labels": {
+  "VCS|Flash Cart|1.1": [
+   "Proven design",
+   "The bare card edge and the shell's holes at their nominal places"
+  ],
+  "VCS|Flash Helper|1.1": [
+   "Proven design",
+   "J1's reference resized and the logo moved; silkscreen only"
+  ],
+  "VCS|Input Board|1.1": [
+   "Proven design",
+   "Silkscreen text, and 10k pull-ups on the PS/2 lines, a textbook circuit not yet tried on these lines"
+  ],
+  "VCS|Main Board|1.1": [
+   "Proven design",
+   "10k pull-ups, small part moves and tracks rerouted. The jumpers are gone, and `HRDB` is wired as it is on the tested Rev 1.0 with them fitted"
+  ],
+  "VCS|Output Board|1.1": [
+   "Proven design",
+   "`A1` wired to the pico9918's `MODE1`, so the VCS can run BIOS 2.x, as the tested ACE is wired; a second RCA jack beside J2, on the same signal, as on the ACE; ordinary sockets in place of ZIF, on the ACE's footprints; silkscreen text, the `VDD` header removed, JP1 ships open, and JP2 and JP3 removed and wired as Rev 1.0 ships them"
+  ],
+  "VCS|ROM Cart|1.0a": [
+   "Tested",
+   "Built and tested. Takes an AT28C256 EEPROM"
+  ],
+  "VCS|ROM Cart|1.0b": [
+   "Tested",
+   "Built and tested. Takes an AT27C256 EPROM"
+  ],
+  "VCS|ROM Cart|1.1": [
+   "Proven design",
+   "Either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places"
+  ],
+  "VCS|VCS Board|1.0": [
+   "Untested",
+   "A new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made"
+  ]
+ },
+ "_replaced": "A made revision whose number a newer design took, by the owner's ruling. Each entry keeps the made boards' JLCPCB order, its date, the commit they were made from, and the last commit that holds the made files; the revision itself is drawn, in 'drawn'. The tools treat it as drawn; register.py names the made boards in its notes.",
+ "replaced": {}
+}
