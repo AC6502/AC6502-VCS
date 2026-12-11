@@ -35,6 +35,17 @@ in the firmware's README, which covers both halves.
 `--port` defaults to the only Arduino Mega present and errors with a list if there is more
 than one. `layout` and `merge` need no hardware at all.
 
+## When a command stops
+
+**`READ_PAGE: no reply from the Flash Helper`.** On the bench, about one `verify` in three
+has stopped part way through with this, and every `verify` that finished matched byte for
+byte. The cause isn't known. Run `verify` again on its own before suspecting the cart: the
+second run has always passed.
+
+**The Helper vanishes from USB, or stops answering.** Try another USB cable first: a faulty
+cable has done this. Plug the Mega straight into the computer, not through a hub: behind a
+hub it has come up with no serial port after a cart was seated, until it was plugged in again.
+
 ## Two rules worth knowing before reading the code
 
 **The mapper comes from the size, never the name.** `Cart-512K.crt` that is 262,144 bytes
