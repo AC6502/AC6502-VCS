@@ -33,5 +33,5 @@ writes no log of its own: add its session's entry by hand, in the same form.
 | `tools/flash-cart-bringup/banktest/` | The bank test and the read tests the Flash Cart first ran on the ACE (`BankTest`, `ReadTwice`, `ReadModes`), with their image maker and readers; their README has the build. Their serial captures are in AC6502-ACE's `Bench/logs/2026-11-09-flash-cart/` |
 | `writeups/` | The bring-up's working notes, copied unchanged on 2026-11-29 so none of their reasoning is lost; [its README](writeups/README.md) says how to read them |
 
-Only plain text goes in git. The cart images and the EEPROM and ATmega reads stay on the bench machine, in the working
-folder `6502-WORKING`'s `archive/` (`flash-cart-bringup-2026-11-09/banktest/` and `p11/cart-reads/build/`).
+Only plain text goes in git. The cart images and the EEPROM and ATmega reads are kept off the repository, on the
+owner's Mac.
