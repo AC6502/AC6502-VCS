@@ -196,6 +196,12 @@ pio run                 # build
 pio run -t upload       # upload over the Arduino's own USB
 ```
 
+**The versions it is built with** are pinned in [`platformio.ini`](platformio.ini), and PlatformIO fetches them on the
+first build: the `atmelavr` platform 5.0.0, the Arduino AVR core 5.2.0 and AVR GCC 7.3.0. The same sources and
+versions give the same `firmware.hex`, byte for byte. To prove that a change leaves the firmware alone, such as a
+corrected comment, keep a copy of `.pio/build/megaatmega2560/firmware.hex` from before it, build again, and compare the two
+with `cmp`. If they differ, test the new build on the board.
+
 There is no bootloader to install and no ISP step. Program the board with no cartridge in
 the slot, or with one — either is safe.
 
