@@ -9,7 +9,7 @@ of real builds are in [Images/Photos](Images/Photos/).*
 The **VCS** (Video Computer System) is a 65C02 game console: plug in a cartridge and switch it on, and the game runs,
 with VGA video, SID sound and two joysticks. Without a cartridge it boots to the family's BIOS and BASIC.
 
-**[Website](https://ac6502.org/vcs)** · **[Docs](https://docs.ac6502.org/family/vcs)** · **[Build it](#build-it)** · **[Buy boards](https://www.tindie.com/stores/acwrightdesign/)**
+**[Website](https://ac6502.org/vcs)** · **[Docs](https://docs.ac6502.org/vcs)** · **[Build it](#build-it)** · **[Buy boards](https://www.tindie.com/stores/acwrightdesign/)**
 
 ## What's on the boards
 
@@ -83,7 +83,7 @@ Each revision carries one of three labels:
 6. **House it,** if you like: the base plates, the tops, the cartridge shell, its label template and the printed
    parts are in [CAD/README.md](CAD/README.md).
 
-Then start with [the VCS in the docs](https://docs.ac6502.org/family/vcs).
+Then start with [the VCS in the docs](https://docs.ac6502.org/vcs).
 
 ## More in this repository
 
@@ -98,8 +98,7 @@ Then start with [the VCS in the docs](https://docs.ac6502.org/family/vcs).
 - **[Docs/CONTRIBUTING.md](Docs/CONTRIBUTING.md):** changing a board or a data file, the files the tools write,
   and the checks to run.
 
-AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org) and
-[the family in the docs](https://docs.ac6502.org/family/).
+AC6502 is a family of five 65C02 computers: see [ac6502.org](https://ac6502.org).
 
 ## License
 
