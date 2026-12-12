@@ -47,7 +47,7 @@ These change what you buy or fit. The boards themselves stay as they were made.
 | Input Board | 1.0 | U2 | The silk says ATmega1284-P; fit the ATmega1284 listed here. |
 | Main Board | 1.0 | R4, R10–R14 | Fit 10k, not 1k. If your board came with 1k soldered here, replace it. See the build notes. |
 | Main Board | 1.0 | J10 | Fit a box header for a ribbon cable. The silk shows a plain header, but the holes are the same. Pin 1 is the square pad, and the notch faces the even-numbered pins. |
-| Main Board | 1.0 | U2 | The silk says AS6C62256; fit the Hitachi HM62256LP-70 listed here, from Jameco. The Alliance AS6C62256 that this parts list ordered until 2026-11-28 has misread on the family's machines, now and then returning a byte with one bit wrong, so that programs crash or misbehave; the Hitachi hasn't, in testing on the ACE and the KIM. |
+| Main Board | 1.0 | U2 | The silk says AS6C62256; fit the Hitachi HM62256LP-70 listed here, from Jameco. The Alliance AS6C62256 that this parts list ordered until 2026-11-28 has misread on the family's machines when run hard by our bench test programs, now and then returning a byte with one bit wrong. BASIC, games and everyday use have shown no sign of it. The Hitachi hasn't misread, in testing on the ACE and the KIM. |
 | Output Board | 1.0 | J1 | `VDD` is the supply for a real SID at pin 28: 12 V for a 6581, 9 V for an 8580. The standard build does not provide it, and it has never been tested. Leave it unconnected with an ARMSID. |
 | Output Board | 1.0 | U2 | The silk says 6581; fit an ARMSID. |
 
@@ -310,7 +310,7 @@ Cart files: [digikey.csv](BOM/Main%20Board/Rev%201.1/digikey.csv), [mouser.csv](
 
 - **J3:** What LCSC C2988369 is. The footprint is HRO TYPE-C-31-M-12, and JLCPCB placed this part on the made boards.
 - **J10:** Male box header with a keying notch, for a 40-way ribbon cable.
-- **U2:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines, now and then returning a byte with one bit wrong, so that programs crash or misbehave; the Hitachi hasn't, in testing on the ACE and the KIM.
+- **U2:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines when run hard by our bench test programs, now and then returning a byte with one bit wrong. BASIC, games and everyday use have shown no sign of it. The Hitachi hasn't misread, in testing on the ACE and the KIM.
 
 ### Main Board Rev 1.0
 
@@ -356,7 +356,7 @@ Cart files: [digikey.csv](BOM/Main%20Board/Rev%201.0/digikey.csv), [mouser.csv](
 Pin headers are cut from strips, and the cart files count whole strips.
 
 - **J3:** What LCSC C2988369 is. The footprint is HRO TYPE-C-31-M-12, and JLCPCB placed this part on the made boards.
-- **U2:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines, now and then returning a byte with one bit wrong, so that programs crash or misbehave; the Hitachi hasn't, in testing on the ACE and the KIM.
+- **U2:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines when run hard by our bench test programs, now and then returning a byte with one bit wrong. BASIC, games and everyday use have shown no sign of it. The Hitachi hasn't misread, in testing on the ACE and the KIM.
 
 
 ## Output Board
@@ -529,5 +529,5 @@ Pin headers are cut from strips, and the cart files count whole strips.
 - **J8:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
 - **J10:** Male box header with a keying notch, for a 40-way ribbon cable.
 - **SW3:** 5 mm tall, from the board to the top of its button. 6 mm switches come in many heights, and a printed button over one is drawn for this height.
-- **U4:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines, now and then returning a byte with one bit wrong, so that programs crash or misbehave; the Hitachi hasn't, in testing on the ACE and the KIM.
+- **U4:** Hitachi HM62256LP-70, out of production: buy it from Jameco. The parts lists order it from 2026-11-28, in place of the Alliance AS6C62256 they ordered before. The Alliance has misread on the family's machines when run hard by our bench test programs, now and then returning a byte with one bit wrong. BASIC, games and everyday use have shown no sign of it. The Hitachi hasn't misread, in testing on the ACE and the KIM.
 - **U6:** A modern replacement for the MOS 6581 SID, which is out of production. Every tested build uses one. A real 6581 also needs 12 V at pin 28, which the standard build does not provide.
