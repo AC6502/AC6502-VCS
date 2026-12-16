@@ -20,7 +20,7 @@ The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Outpu
 - **CPU**: W65C02S at 1 MHz, from a 1 MHz DIP-14 can oscillator (X1)
 - **RAM and ROM**: a 32KB Hitachi HM62256LP-70 (U4) and a 32KB AT28C256 (U5), which holds the BIOS
 - **Cartridges**: a card edge slot (`CART`, J9) facing the front, and the 6502 bus on a 2×20 box header (`BUS`, J10)
-- **Video**: a pico9918 (U3) in IO 8 (`$9C00`), under a notch for the ACE Board's printed VGA Adapter. `A1` reaches its `MODE1`, so a PICO9918 PRO running [AC6502-PICOVDP](https://github.com/AC6502/AC6502-PICOVDP) runs BIOS 2.x, set up as the AC6502-ACE firmware README's [Video card](https://github.com/AC6502/AC6502-ACE/blob/main/Firmware/README.md#video-card) section says
+- **Video**: a pico9918 (U3) in IO 8 (`$9C00`), under a notch for the ACE Board's printed VGA Adapter. Its firmware has to be v1.0.3 or newer: see [Video card](../Firmware/README.md#video-card). `A1` reaches its `MODE1`, so a PICO9918 PRO running [AC6502-PICOVDP](https://github.com/AC6502/AC6502-PICOVDP) runs BIOS 2.x, set up as the AC6502-ACE firmware README's [Video card](https://github.com/AC6502/AC6502-ACE/blob/main/Firmware/README.md#video-card) section says
 - **Audio**: an ARMSID (U6) in IO 7 (`$9800`), on two RCA jacks that carry the same signal, and `PADDLES` (J3), the SID's two paddle inputs
 - **GPIO**: a W65C22N (U2) in IO 6 (`$9400`), with `PORT A` (J1) and `PORT B` (J2) on box headers wired as the COB's GPIO Card's are
 - **Power**: 5 V DC through a barrel jack (J8), center-positive only, straight to the power switch (SW1), so `VCC` gets the full 5 V. Nothing protects the board from a reversed supply
@@ -47,7 +47,7 @@ The joysticks share the VIA ports with the keyboard encoder rather than having c
 ## Output Board
 `Hardware/Output Board/`
 
-Combined VGA video output (via Raspberry Pi Pico running [Pico9918](https://github.com/visrealm/pico9918)) and SID audio output (via ARMSID). Provides TMS9918A-compatible graphics modes at 640×480 VGA and 3-voice SID synthesis.
+Combined VGA video output (via Raspberry Pi Pico running [Pico9918](https://github.com/visrealm/pico9918)) and SID audio output (via ARMSID). Provides TMS9918A-compatible graphics modes at 640×480 VGA and 3-voice SID synthesis. The pico9918's firmware has to be v1.0.3 or newer: see [Video card](../Firmware/README.md#video-card).
 
 ## ROM Cart
 `Hardware/ROM Cart/`
