@@ -1,0 +1,128 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 153,
+  "pages": {
+    "F2": 96,
+    "F3": 57
+  },
+  "progress": [
+    [
+      128,
+      17
+    ],
+    [
+      256,
+      30
+    ],
+    [
+      384,
+      42
+    ],
+    [
+      512,
+      50
+    ],
+    [
+      640,
+      63
+    ],
+    [
+      768,
+      77
+    ],
+    [
+      896,
+      84
+    ],
+    [
+      1024,
+      92
+    ],
+    [
+      1152,
+      97
+    ],
+    [
+      1280,
+      108
+    ],
+    [
+      1408,
+      113
+    ],
+    [
+      1536,
+      121
+    ],
+    [
+      1664,
+      127
+    ],
+    [
+      1792,
+      133
+    ],
+    [
+      1920,
+      144
+    ],
+    [
+      2048,
+      153
+    ]
+  ],
+  "records": 153,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 78,
+    "cmpWasWrong": 75
+  },
+  "others": [
+    "F3A3: read 6D, true 4C, A13-flipped 4C",
+    "F23E: read FB, true B0, A13-flipped 90",
+    "F35C: read AE, true AD, A13-flipped 86",
+    "F2C7: read 85, true A4, A13-flipped 78",
+    "F354: read F1, true 4A, A13-flipped 85",
+    "F3A9: read 49, true 6C, A13-flipped 20",
+    "F24F: read 20, true 60, A13-flipped A9",
+    "F2F3: read C5, true 54, A13-flipped 01",
+    "F2A9: read 80, true FB, A13-flipped 85",
+    "F39D: read 58, true 27, A13-flipped 0C",
+    "F39A: read F0, true 49, A13-flipped A0",
+    "F21B: read A0, true 4C, A13-flipped D1",
+    "F2A1: read F0, true 20, A13-flipped D0",
+    "F282: read 34, true F9, A13-flipped 62",
+    "F254: read F9, true 01, A13-flipped 09",
+    "F3C3: read 20, true F3, A13-flipped 86",
+    "F2BF: read F9, true FA, A13-flipped 84",
+    "F25F: read A5, true 90, A13-flipped 09",
+    "F261: read 85, true 20, A13-flipped AA",
+    "F351: read 12, true B1, A13-flipped 65",
+    "F32C: read 12, true C8, A13-flipped 48",
+    "F269: read DA, true FD, A13-flipped 68",
+    "F32E: read 48, true 35, A13-flipped 01",
+    "F28A: read D0, true 20, A13-flipped 18",
+    "F2C8: read 30, true 35, A13-flipped C8",
+    "F274: read 40, true C9, A13-flipped 68",
+    "F2B4: read F9, true FB, A13-flipped 79",
+    "F280: read 2B, true 20, A13-flipped 0C",
+    "F230: read 02, true 70, A13-flipped A2",
+    "F249: read 85, true 4C, A13-flipped B0",
+    "F269: read DA, true FD, A13-flipped 68",
+    "F358: read 48, true 24, A13-flipped 03",
+    "F3A8: read 4C, true 20, A13-flipped D2",
+    "F2B4: read F9, true FB, A13-flipped 79",
+    "F297: read A5, true B0, A13-flipped 53",
+    "F2A2: read 08, true 5E, A13-flipped DA",
+    "F337: read AC, true 4C, A13-flipped 12",
+    "F27C: read EC, true 80, A13-flipped 00",
+    "F240: read FD, true 4C, A13-flipped AA",
+    "F293: read FB, true 35, A13-flipped C8"
+  ],
+  "recordsDisagreeingWithBiosBin": 0,
+  "label": "1mhz-alliance-run1",
+  "started": "2026-12-16T14:55:32.505Z",
+  "finished": "2026-12-16T15:05:13.505Z"
+}

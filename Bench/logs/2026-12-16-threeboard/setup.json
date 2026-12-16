@@ -1,0 +1,35 @@
+{
+  "title": "The three-board VCS at 1 MHz and 2 MHz, the Alliance and the Hitachi",
+  "machine": "VCS",
+  "boards": [
+    {
+      "board": "Main Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the VCS's own, not the one in the KIM on 2026-12-15"
+    },
+    {
+      "board": "Input Board",
+      "rev": "1.0",
+      "repo": "VCS"
+    },
+    {
+      "board": "Output Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "pico9918 v1.3.0, VGA monitor"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "in the Main Board's J9 (CART)"
+    }
+  ],
+  "parts": "The Main Board's RAM: an Alliance AS6C62256 (date code not readable in place), then the Hitachi HM62256LP-70 used in the KIM on 2026-12-15",
+  "supply": "USB-C; not measured",
+  "jumpers": "the recommended defaults on all three boards",
+  "clock": "1 MHz can, then a 2 MHz can, then 1 MHz again (NOTES.md)",
+  "rom": "BIOS 1.8",
+  "conclusion": "see LOG.md: the 1 MHz misses follow the Alliance; 2 MHz breaks with a board on the ribbon (issue #4)"
+}

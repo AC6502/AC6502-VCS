@@ -1,0 +1,106 @@
+{
+  "step": "ramwrites",
+  "passes": 64,
+  "total": 45198,
+  "codeSumFailures": 384,
+  "byPattern": {
+    "$00": 31374,
+    "$FF": 56832,
+    "$55": 58368,
+    "$AA": 58368,
+    "page^offset": 51200,
+    "~(page^offset)": 51200
+  },
+  "records": 100,
+  "kinds": {
+    "readFault": 0,
+    "storedWrong": 100
+  },
+  "bitUp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bitDown": [
+    0,
+    52,
+    52,
+    48,
+    48,
+    0,
+    40,
+    0
+  ],
+  "examples": [
+    "$1002 $00: expected 02, read 00, again 00",
+    "$1003 $00: expected 02, read 00, again 00",
+    "$1004 $00: expected 04, read 00, again 00",
+    "$1005 $00: expected 04, read 00, again 00",
+    "$1006 $00: expected 06, read 00, again 00",
+    "$1007 $00: expected 06, read 00, again 00",
+    "$1008 $00: expected 08, read 00, again 00",
+    "$1009 $00: expected 08, read 00, again 00",
+    "$100A $00: expected 0A, read 00, again 00",
+    "$100B $00: expected 0A, read 00, again 00",
+    "$100C $00: expected 0C, read 00, again 00",
+    "$100D $00: expected 0C, read 00, again 00",
+    "$100E $00: expected 0E, read 00, again 00",
+    "$100F $00: expected 0E, read 00, again 00",
+    "$1010 $00: expected 10, read 00, again 00",
+    "$1011 $00: expected 10, read 00, again 00",
+    "$1012 $00: expected 12, read 00, again 00",
+    "$1013 $00: expected 12, read 00, again 00",
+    "$1014 $00: expected 14, read 00, again 00",
+    "$1015 $00: expected 14, read 00, again 00"
+  ],
+  "progress": [
+    [
+      8,
+      54878,
+      48
+    ],
+    [
+      16,
+      16046,
+      96
+    ],
+    [
+      24,
+      42750,
+      144
+    ],
+    [
+      32,
+      3918,
+      192
+    ],
+    [
+      40,
+      30622,
+      240
+    ],
+    [
+      48,
+      57326,
+      288
+    ],
+    [
+      56,
+      18494,
+      336
+    ],
+    [
+      64,
+      45198,
+      384
+    ]
+  ],
+  "label": "2mhz-hitachi-outputonly-run1",
+  "started": "2026-12-16T16:41:05.656Z",
+  "finished": "2026-12-16T16:47:31.817Z"
+}

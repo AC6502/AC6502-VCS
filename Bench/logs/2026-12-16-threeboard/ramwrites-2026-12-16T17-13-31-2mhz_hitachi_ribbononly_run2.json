@@ -1,0 +1,78 @@
+{
+  "step": "ramwrites",
+  "passes": 64,
+  "total": 0,
+  "codeSumFailures": 0,
+  "byPattern": {},
+  "records": 0,
+  "kinds": {
+    "readFault": 0,
+    "storedWrong": 0
+  },
+  "bitUp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "examples": [],
+  "progress": [
+    [
+      8,
+      0,
+      0
+    ],
+    [
+      16,
+      0,
+      0
+    ],
+    [
+      24,
+      0,
+      0
+    ],
+    [
+      32,
+      0,
+      0
+    ],
+    [
+      40,
+      0,
+      0
+    ],
+    [
+      48,
+      0,
+      0
+    ],
+    [
+      56,
+      0,
+      0
+    ],
+    [
+      64,
+      0,
+      0
+    ]
+  ],
+  "label": "2mhz-hitachi-ribbononly-run2",
+  "started": "2026-12-16T17:13:31.831Z",
+  "finished": "2026-12-16T17:17:51.777Z"
+}
