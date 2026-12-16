@@ -1,5 +1,7 @@
 // Read ramwrites' image back from the machine and compare with the .prg sent.
 // usage: node readback.mjs [--load]   (--load: LOAD the .prg fresh first, without RUN)
+// The .prg loads at $0800, BASIC's program text; the logs of 2026-12-16 were made before this
+// was corrected and label every address one too high.
 import { readFileSync, writeFileSync } from 'node:fs'
 import { Ace } from '/Users/acwright/Developer/AC6502/AC6502-FORGE/bench/lib/ace.mjs'
 
@@ -32,7 +34,7 @@ try {
     writeFileSync(`${S}/readback-${fresh ? 'fresh' : 'afterrun'}-${k}.bin`, got)
     const diffs = []
     for (let i = 0; i < prg.length; i++) {
-      if (got[i] !== prg[i]) diffs.push(`$${(0x0801 + i).toString(16).toUpperCase()} ${hex(prg[i])}->${got[i] === undefined ? '--' : hex(got[i])}`)
+      if (got[i] !== prg[i]) diffs.push(`$${(0x0800 + i).toString(16).toUpperCase()} ${hex(prg[i])}->${got[i] === undefined ? '--' : hex(got[i])}`)
     }
     console.log(`read ${k}: ${got.length} bytes, ${diffs.length} differ: ${diffs.slice(0, 80).join(' ')}`)
   }

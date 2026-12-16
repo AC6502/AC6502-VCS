@@ -61,8 +61,11 @@ first). The records aren't RAM misses: each byte read back twice the same and ma
 wrote `$00` and read `$00`); the expected values the program computed were wrong.
 
 `readback.mjs` (this folder) read the program back over XMODEM with BASIC's bare `SAVE`, twice
-(`readback-afterrun.log`): in the code (`$080C`–`$0AD3`) one byte differs, `$0875` `$C8`→`$7D`; the rest of the
-differences are the program's own counters and records, from `$0AD4` on. `$0875` is the `INY` straight after
+(`readback-afterrun.log`): in the code (`$080C`–`$0AD3`) one byte differs, `$0874` `$C8`→`$7D`; the rest of the
+differences are the program's own counters and records, from `$0AD4` on. The two logs label every address one too
+high (`$0875` for `$0874`): the script counted from `$0801`, and BASIC's program text, where `LOAD` puts the `.prg`,
+starts at `$0800` (its `CodeStart`, `$080C`, is file offset 12). The script here is corrected; the logs stay as
+written. `$0874` is the `INY` straight after
 `sta (PTR),y`, the instruction that writes the patterns: one of the program's writes also landed on the address the
 CPU fetched next. The program loaded fresh and not run read back with no difference, twice (`readback-fresh.log`), so
 the load is clean.
