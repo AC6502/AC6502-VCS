@@ -9,20 +9,36 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
-## 2026-12-16 · The Input Board's firmware back to the July build, to compare
+## 2026-12-16 · Wizards Lab's stalls: the pico9918 from v1.0.2 to v1.3.0
 
-- **Machine:** no machine: the Input Board's ATmega1284 (the IB Controller), out of its socket, in the TL866II+.
-- **Program:** `minipro`: the chip read three times, then written and verified, then read three times.
-- **Result:** the chip held the current firmware: all three reads matched the image built from today's source (hex
-  `383f6179…`, flash image `e17ecace…`), fuses `ff/ff/ff`. Each code commit since May was rebuilt with the pinned
-  versions; the older build read on 2026-11-23 (`813ba0b4…`) is 8d412d8 (2026-07-31, the ports released for the
-  joysticks), byte for byte. That build (hex `25e0a1bd…`) was written to the chip, and all three reads matched
-  `813ba0b4…`. The fuses are the same in both builds and were left alone. After the owner tried it, the current
-  firmware (hex `383f6179…`) was written back the same day: verified, three reads matched `e17ecace…`, fuses
-  `ff/ff/ff`.
-- **Log:** none; the reads are binary and stay on the bench machine.
-- **Conclusion:** the ATmega holds the current firmware again. The July build can be rebuilt from 8d412d8 with the
-  pinned versions whenever it's needed.
+- **Machine:** the three-board VCS (Main, Input and Output Boards), BIOS 1.8, 1 MHz, the Wizards Lab cartridge. For
+  the firmware steps, the Input Board's ATmega1284 (the IB Controller) out of its socket in the TL866II+, and the
+  Output Board's pico9918 (v1.3 board) on USB in its bootloader.
+- **Symptom:** in Wizards Lab, a piece held down with the stick sometimes paused as it fell, where the emulator moves
+  it smoothly every time. Left, right and rotate stalled the same way. A piece falling on its own at level 1 showed
+  no pause in a couple of games, but at that speed one lost frame can't be seen.
+- **Program and results, in order:**
+  - The ATmega: read three times, all matching the image built from today's source (hex `383f6179…`, flash image
+    `e17ecace…`), fuses `ff/ff/ff`. Each code commit since May was rebuilt with the pinned versions; the older build
+    read on 2026-11-23 (`813ba0b4…`) is 8d412d8 (2026-07-31, the ports released for the joysticks), byte for byte.
+    That build (hex `25e0a1bd…`) was written and verified, three reads matched `813ba0b4…`, and the owner played
+    with it: the stalls were the same. The current firmware was written back: verified, three reads matched
+    `e17ecace…`, fuses `ff/ff/ff` (the fuses are the same in both builds and were never rewritten).
+  - The stick: an Atari stick on the Keyboard Helper's port and a GPIO Helper wired to the Input Board stalled the
+    same way.
+  - The emulator, headless (BIOS 1.x, TMS9918A, 1 MHz, the released cartridge): the game finishes a frame's work in
+    about 1,000 of the frame's 16,667 cycles and spends the rest reading the status register for the frame flag,
+    every 9 cycles. Its few frames over budget fall at a lock or a cascade, and they are the same cycles on the
+    hardware.
+  - The pico9918 showed v1.0.2 on its splash. In v1.0.2, in TMS9918A mode, every status read clears the frame flag,
+    even when the value the CPU read was taken before the flag was set; that frame is lost, and the game waits a
+    whole frame more. v1.0.3 clears only the flags the CPU read (visrealm/pico9918 57da27e). The emulator's flag is
+    set between instructions, so no read can lose it. The pico9918 was updated to v1.3.0
+    (`pico9918-v1-3-0.uf2` from the release, SHA-256 `5763f25e…`), and its splash shows v1.3.0.
+  - On v1.3.0 the owner played again: no stalls.
+- **Log:** none; the chip reads are binary and stay on the bench machine.
+- **Conclusion:** the stalls were frames the pico9918's firmware v1.0.2 lost, not the IB Controller or the sticks.
+  The VCS runs pico9918 v1.3.0, and the ATmega holds the current firmware.
 
 ## 2026-11-23 · The EEPROM to BIOS 1.8, and the Input Board's firmware
 
