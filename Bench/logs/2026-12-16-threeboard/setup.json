@@ -17,7 +17,7 @@
       "board": "Output Board",
       "rev": "1.0",
       "repo": "VCS",
-      "note": "pico9918 v1.3.0, VGA monitor"
+      "note": "pico9918 v1.3.0, VGA monitor; JP1 cut; the Output Board the DEV's bench sessions used (owner, 2026-12-16)"
     },
     {
       "board": "Serial Card",
@@ -31,5 +31,5 @@
   "jumpers": "the recommended defaults on all three boards",
   "clock": "1 MHz can, then a 2 MHz can, then 1 MHz again",
   "rom": "BIOS 1.8",
-  "conclusion": "at 1 MHz with both boards, the Alliance missed on the pointer `$F2` and `$F3` (D1 read as 0), 153 and 127 times; the Hitachi read clean; the Alliance back in missed 43 and 39 times, on `$F3`, closing the A/B/A. `ramwrites` was clean with both. At 2 MHz the VCS breaks with a board on the ribbon: with both boards it doesn't reach BASIC (the Alliance) or crashes at boot (the Hitachi), and with either board alone a program breaks or changes its own code. It runs clean with the ribbon off J10 or bare. The same pattern as today's KIM of 2026-12-15, on a second Main Board; issue #4 holds the paper work."
+  "conclusion": "at 1 MHz with both boards, the Alliance missed on the pointer `$F2` and `$F3` (D1 read as 0), 153 and 127 times; the Hitachi read clean; the Alliance back in missed 43 and 39 times, on `$F3`, closing the A/B/A. `ramwrites` was clean with both. At 2 MHz the VCS breaks with a board on the ribbon: with both boards it doesn't reach BASIC (the Alliance) or crashes at boot (the Hitachi), and with either board alone a program breaks or changes its own code. It runs clean with the ribbon off J10 or bare. The same pattern as today's KIM of 2026-12-15, on a second Main Board; the paper work is in [2MHZ.md](2MHZ.md), tracked in issue #4."
 }
