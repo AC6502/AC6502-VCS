@@ -17,10 +17,12 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
   `383f6179…`, flash image `e17ecace…`), fuses `ff/ff/ff`. Each code commit since May was rebuilt with the pinned
   versions; the older build read on 2026-11-23 (`813ba0b4…`) is 8d412d8 (2026-07-31, the ports released for the
   joysticks), byte for byte. That build (hex `25e0a1bd…`) was written to the chip, and all three reads matched
-  `813ba0b4…`. The fuses are the same in both builds and were left alone.
+  `813ba0b4…`. The fuses are the same in both builds and were left alone. After the owner tried it, the current
+  firmware (hex `383f6179…`) was written back the same day: verified, three reads matched `e17ecace…`, fuses
+  `ff/ff/ff`.
 - **Log:** none; the reads are binary and stay on the bench machine.
-- **Conclusion:** the ATmega holds the July build, for a comparison with the current firmware on the VCS. Write the
-  current firmware back when the comparison is done.
+- **Conclusion:** the ATmega holds the current firmware again. The July build can be rebuilt from 8d412d8 with the
+  pinned versions whenever it's needed.
 
 ## 2026-11-23 · The EEPROM to BIOS 1.8, and the Input Board's firmware
 
