@@ -26,10 +26,10 @@
       "note": "in the Main Board's J9 (CART)"
     }
   ],
-  "parts": "The Main Board's RAM: an Alliance AS6C62256 (date code not readable in place), then the Hitachi HM62256LP-70 used in the KIM on 2026-12-15",
+  "parts": "The Main Board's RAM: an Alliance AS6C62256 (date code not readable in place), then the Hitachi HM62256LP-70 used in the KIM on 2026-12-15, then the Alliance again, moved 2026-12-16",
   "supply": "USB-C; not measured",
   "jumpers": "the recommended defaults on all three boards",
-  "clock": "1 MHz can, then a 2 MHz can, then 1 MHz again (NOTES.md)",
+  "clock": "1 MHz can, then a 2 MHz can, then 1 MHz again",
   "rom": "BIOS 1.8",
-  "conclusion": "see LOG.md: the 1 MHz misses follow the Alliance; 2 MHz breaks with a board on the ribbon (issue #4)"
+  "conclusion": "at 1 MHz with both boards, the Alliance missed on the pointer `$F2` and `$F3` (D1 read as 0), 153 and 127 times; the Hitachi read clean; the Alliance back in missed 43 and 39 times, on `$F3`, closing the A/B/A. `ramwrites` was clean with both. At 2 MHz the VCS breaks with a board on the ribbon: with both boards it doesn't reach BASIC (the Alliance) or crashes at boot (the Hitachi), and with either board alone a program breaks or changes its own code. It runs clean with the ribbon off J10 or bare. The same pattern as today's KIM of 2026-12-15, on a second Main Board; issue #4 holds the paper work."
 }

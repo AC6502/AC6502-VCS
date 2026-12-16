@@ -1,0 +1,105 @@
+{
+  "step": 1,
+  "passes": 2048,
+  "total": 39,
+  "pages": {
+    "F3": 39
+  },
+  "progress": [
+    [
+      128,
+      3
+    ],
+    [
+      256,
+      9
+    ],
+    [
+      384,
+      14
+    ],
+    [
+      512,
+      16
+    ],
+    [
+      640,
+      17
+    ],
+    [
+      768,
+      20
+    ],
+    [
+      896,
+      20
+    ],
+    [
+      1024,
+      23
+    ],
+    [
+      1152,
+      23
+    ],
+    [
+      1280,
+      25
+    ],
+    [
+      1408,
+      27
+    ],
+    [
+      1536,
+      29
+    ],
+    [
+      1664,
+      31
+    ],
+    [
+      1792,
+      33
+    ],
+    [
+      1920,
+      37
+    ],
+    [
+      2048,
+      39
+    ]
+  ],
+  "records": 39,
+  "kinds": {
+    "ldaReadFlipped": 0,
+    "ldaReadFF": 0,
+    "ldaReadOther": 18,
+    "cmpWasWrong": 21
+  },
+  "others": [
+    "F344: read 20, true B1, A13-flipped 2C",
+    "F3DD: read F2, true A5, A13-flipped 91",
+    "F3AB: read E6, true B0, A13-flipped D1",
+    "F31E: read A5, true F0, A13-flipped 7F",
+    "F310: read FB, true 18, A13-flipped A5",
+    "F34F: read 2F, true A0, A13-flipped 68",
+    "F31D: read 03, true 04, A13-flipped 20",
+    "F369: read 14, true 05, A13-flipped 3C",
+    "F324: read AE, true C8, A13-flipped 85",
+    "F32D: read 03, true 84, A13-flipped BD",
+    "F3EA: read F1, true A5, A13-flipped A4",
+    "F3A7: read 7C, true DA, A13-flipped FA",
+    "F35A: read 15, true 4B, A13-flipped 62",
+    "F3DF: read 2E, true C9, A13-flipped C8",
+    "F3B8: read B0, true 4A, A13-flipped 01",
+    "F3D5: read F9, true A0, A13-flipped 18",
+    "F3C3: read 20, true F3, A13-flipped 86",
+    "F3ED: read 20, true 00, A13-flipped 66"
+  ],
+  "recordsDisagreeingWithBiosBin": 0,
+  "label": "1mhz-alliance-again-run2",
+  "started": "2026-12-16T18:34:20.209Z",
+  "finished": "2026-12-16T18:44:00.218Z"
+}

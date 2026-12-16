@@ -13,7 +13,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 <!-- bench session: logs/2026-12-16-threeboard/ -->
 
 - **Machine:** VCS: the Main Board Rev 1.0, the VCS's own, not the one in the KIM on 2026-12-15; the Input Board Rev 1.0; the Output Board Rev 1.0, pico9918 v1.3.0, VGA monitor; the Serial Card Rev 1.0 (AC6502-COB), in the Main Board's J9 (CART)
-- **Parts:** The Main Board's RAM: an Alliance AS6C62256 (date code not readable in place), then the Hitachi HM62256LP-70 used in the KIM on 2026-12-15
+- **Parts:** The Main Board's RAM: an Alliance AS6C62256 (date code not readable in place), then the Hitachi HM62256LP-70 used in the KIM on 2026-12-15, then the Alliance again, moved 2026-12-16
 - **Supply:** USB-C; not measured
 - **Jumpers and switches:** the recommended defaults on all three boards
 - **Clock:** 1 MHz can, then a 2 MHz can, then 1 MHz again
@@ -21,14 +21,10 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 - **Program:** `romreads`, `ramwrites`; `readback.mjs` (in the log folder) to read a program back over XMODEM
 - **Result**, run by run in order (the setup behind each label in `NOTES.md`; at 2 MHz with the Alliance and both
   boards the VCS didn't reach BASIC, 2 boots, so nothing was run):
-  - `romreads` ×10: 153 failures (1mhz-alliance-run1), 127 failures (1mhz-alliance-run2), 0 failures (2mhz-hitachi-mainonly-run1), 0 failures (2mhz-hitachi-mainonly-run2), error: nothing from the machine for 3 minutes (2mhz-hitachi-inputonly-run1), error: nothing from the machine for 3 minutes (2mhz-hitachi-inputonly-run2), 0 failures (2mhz-hitachi-outputonly-run1), 0 failures (2mhz-hitachi-outputonly-run2), 0 failures (1mhz-hitachi-run1), 0 failures (1mhz-hitachi-run2)
+  - `romreads` ×12: 153 failures (1mhz-alliance-run1), 127 failures (1mhz-alliance-run2), 0 failures (2mhz-hitachi-mainonly-run1), 0 failures (2mhz-hitachi-mainonly-run2), error: nothing from the machine for 3 minutes (2mhz-hitachi-inputonly-run1), error: nothing from the machine for 3 minutes (2mhz-hitachi-inputonly-run2), 0 failures (2mhz-hitachi-outputonly-run1), 0 failures (2mhz-hitachi-outputonly-run2), 0 failures (1mhz-hitachi-run1), 0 failures (1mhz-hitachi-run2), 43 failures (1mhz-alliance-again-run1), 39 failures (1mhz-alliance-again-run2)
   - `ramwrites` ×10: 0 failures (1mhz-alliance-run1), 0 failures (1mhz-alliance-run2), 0 failures (2mhz-hitachi-mainonly-run1), 0 failures (2mhz-hitachi-mainonly-run2), 45,198 failures (2mhz-hitachi-outputonly-run1), 45,075 failures (2mhz-hitachi-outputonly-run2), 0 failures (2mhz-hitachi-ribbononly-run1), 0 failures (2mhz-hitachi-ribbononly-run2), 0 failures (1mhz-hitachi-run1), 0 failures (1mhz-hitachi-run2)
 - **Log:** [`logs/2026-12-16-threeboard/`](logs/2026-12-16-threeboard/), with the notes made at the bench in `NOTES.md`
-- **Conclusion:** at 1 MHz with both boards, the Alliance missed on the pointer `$F2` and `$F3` (D1 read as 0), 153
-  and 127 times, and the Hitachi read clean; `ramwrites` was clean with both. At 2 MHz the VCS breaks with a board on
-  the ribbon: with both boards it doesn't reach BASIC (the Alliance) or crashes at boot (the Hitachi), and with either
-  board alone a program breaks or changes its own code. It runs clean with the ribbon off J10 or bare. The same pattern
-  as today's KIM of 2026-12-15, on a second Main Board; issue #4 holds the paper work.
+- **Conclusion:** at 1 MHz with both boards, the Alliance missed on the pointer `$F2` and `$F3` (D1 read as 0), 153 and 127 times; the Hitachi read clean; the Alliance back in missed 43 and 39 times, on `$F3`, closing the A/B/A. `ramwrites` was clean with both. At 2 MHz the VCS breaks with a board on the ribbon: with both boards it doesn't reach BASIC (the Alliance) or crashes at boot (the Hitachi), and with either board alone a program breaks or changes its own code. It runs clean with the ribbon off J10 or bare. The same pattern as today's KIM of 2026-12-15, on a second Main Board; issue #4 holds the paper work.
 
 ## 2026-12-16 · Wizards Lab's stalls: the pico9918 from v1.0.2 to v1.3.0
 

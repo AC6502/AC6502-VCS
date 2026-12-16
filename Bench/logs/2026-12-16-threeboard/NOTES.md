@@ -23,6 +23,7 @@ was written down before its runs.
 | | 2 MHz, the Hitachi | the Output Board only | clean splash, BASIC; `romreads` 0, 0; `ramwrites`: its own code changed, ×2 (below) |
 | | 2 MHz, the Hitachi | the ribbon on J10, both ends loose | `ramwrites` completed ×2 |
 | D | 1 MHz, the Hitachi | both boards | `romreads` 0, 0; `ramwrites` completed ×2 |
+| E | 1 MHz, the Alliance again | both boards | `romreads` 43 and 39 misses, all on `$F3` |
 
 "Completed" is 64 passes, 0 wrong, the code sum intact. A board was taken off at its own end of the ribbon, so the
 ribbon stayed on J10 in every split but the first.
@@ -38,8 +39,15 @@ doesn't match any of them. `ramwrites` never reads a pointer high byte of `$F2` 
 ## Step D: the Hitachi at 1 MHz
 
 The same build as Step A with the RAM the one change: both `romreads` runs read 0 misses, and both `ramwrites` runs
-completed. By the rule written first, the 1 MHz misses follow the Alliance; an A/B/A (the Alliance back in, at
-1 MHz) would close it, and wasn't run. The parts lists have ordered the Hitachi since 2026-11-28.
+completed. By the rule written first, the 1 MHz misses follow the Alliance.
+
+## Step E: the Alliance again, the A/B/A closed
+
+The Alliance went back in U2 (it stays in the VCS for now; the Hitachi goes to the VCS Board's build, owner,
+2026-12-16). Rule written first: misses again close the A/B/A; two clean runs would leave Step A resting on one sitting.
+`romreads` missed 43 and 39 times, every one on `$F3`, none on `$F2`. Every wrong first read (11 and 18) is the ROM
+byte from page `$F1`, D1 read as 0, as in Step A. The 1 MHz misses follow the Alliance; the count and the values
+moved between the sittings, as the paper review in AC6502-ACE's `Bench/ALLIANCE-RAM.md` describes.
 
 ## The Main Board alone at 2 MHz
 
