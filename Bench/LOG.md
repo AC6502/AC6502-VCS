@@ -9,6 +9,19 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
+## 2026-12-16 · The Input Board's firmware back to the July build, to compare
+
+- **Machine:** no machine: the Input Board's ATmega1284 (the IB Controller), out of its socket, in the TL866II+.
+- **Program:** `minipro`: the chip read three times, then written and verified, then read three times.
+- **Result:** the chip held the current firmware: all three reads matched the image built from today's source (hex
+  `383f6179…`, flash image `e17ecace…`), fuses `ff/ff/ff`. Each code commit since May was rebuilt with the pinned
+  versions; the older build read on 2026-11-23 (`813ba0b4…`) is 8d412d8 (2026-07-31, the ports released for the
+  joysticks), byte for byte. That build (hex `25e0a1bd…`) was written to the chip, and all three reads matched
+  `813ba0b4…`. The fuses are the same in both builds and were left alone.
+- **Log:** none; the reads are binary and stay on the bench machine.
+- **Conclusion:** the ATmega holds the July build, for a comparison with the current firmware on the VCS. Write the
+  current firmware back when the comparison is done.
+
 ## 2026-11-23 · The EEPROM to BIOS 1.8, and the Input Board's firmware
 
 - **Machine:** no machine: the VCS's AT28C256 and the Input Board's ATmega1284 (the IB Controller), each out of its
