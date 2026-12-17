@@ -8997,7 +8997,7 @@
 		(path "/00000000-0000-0000-0000-000060613878")
 		(sheetname "Root")
 		(sheetfile "Main Board.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(fp_line
 			(start 2.25 -2.55)
 			(end -2.25 -2.55)
