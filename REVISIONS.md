@@ -20,22 +20,22 @@ Every revision of every board in this repository, and what is known about each. 
 
 | Board | Rev | Status | Label | Order | Ordered | Made from | Tindie stock | Size (mm) | Holes | Top panel | Enclosure | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Flash Cart | 1.0 | Made, matches order | **Tested** | Y97 | 2026-09-20 | `3680cff` | — | 81.8×57.62 | — | — | — |  |
+| Flash Cart | 1.0 | Made, matches order | **Tested** | Y97 | 2026-09-20 | `3680cff` | 7 | 81.8×57.62 | — | — | — |  |
 | Flash Cart | 1.1 | Drawn | **Proven design**: the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
-| Flash Helper | 1.0 | Made, matches order | **Tested** | Y98 | 2026-09-20 | `3680cff` | — | in footprint | — | — | — | symbol has pins the footprint lacks: Arduino Mega pads with no symbol pin |
+| Flash Helper | 1.0 | Made, matches order | **Tested** | Y98 | 2026-09-20 | `3680cff` | 4 | in footprint | — | — | — | symbol has pins the footprint lacks: Arduino Mega pads with no symbol pin |
 | Flash Helper | 1.1 | Drawn | **Proven design**: J1's reference resized and the logo moved; silkscreen only |  |  |  | — | in footprint | — | — | — | symbol has pins the footprint lacks: Arduino Mega pads with no symbol pin |
-| Input Board | 1.0 | Made, matches order | **Tested** | Y86 | 2026-03-13 | `AC6502-COB 0b0efc6` | — | 100×100 | 6 mm | yes | — |  |
+| Input Board | 1.0 | Made, matches order | **Tested** | Y86 | 2026-03-13 | `AC6502-COB 0b0efc6` | 3 | 100×100 | 6 mm | yes | — |  |
 | Input Board | 1.1 | Drawn | **Proven design**: silkscreen text, and 10k pull-ups on the PS/2 lines, a textbook circuit not yet tried on these lines |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| Main Board | 1.0 | Made, matches order | **Tested** | Y38 | 2024-06-08 | `AC6502-COB 7d050b0` | — | 100×100 | 6 mm | yes | — | symbol has pins the footprint lacks: J3 shield pads; ordered when this board lived in the COB project |
+| Main Board | 1.0 | Made, matches order | **Tested** | Y38 | 2024-06-08 | `AC6502-COB 7d050b0` | 3 | 100×100 | 6 mm | yes | — | symbol has pins the footprint lacks: J3 shield pads; ordered when this board lived in the COB project |
 | Main Board | 1.1 | Drawn | **Proven design**: 10k pull-ups, small part moves and tracks rerouted. The jumpers are gone, and `HRDB` is wired as it is on the tested Rev 1.0 with them fitted |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| Output Board | 1.0 | Made, matches order | **Tested** | Y85 | 2026-01-14 | `AC6502-COB 379abb8` | — | 100×100 | 6 mm | yes | — |  |
+| Output Board | 1.0 | Made, matches order | **Tested** | Y85 | 2026-01-14 | `AC6502-COB 379abb8` | 3 | 100×100 | 6 mm | yes | — |  |
 | Output Board | 1.1 | Drawn | **Proven design**: `A1` wired to the pico9918's `MODE1`, so the VCS can run BIOS 2.x, as the tested ACE is wired; a second RCA jack beside J2, on the same signal, as on the ACE; ordinary sockets in place of ZIF, on the ACE's footprints; silkscreen text, the `VDD` header removed, JP1 ships open, and JP2 and JP3 removed and wired as Rev 1.0 ships them |  |  |  | — | 100×100 | 6 mm | yes | — |  |
-| ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `AC6502-COB 0969243` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
-| ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `AC6502-COB ab85186` | — | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
+| ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `AC6502-COB 0969243` | 3 | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
+| ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `AC6502-COB ab85186` | 4 | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
 | ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
-| VCS Board | 1.0 | Ordered | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | — | 210×100 | 6 mm | yes | — | JLCPCB order Y107, 2026-12-03; not yet arrived |
+| VCS Board | 1.0 | Ordered | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |  |  |  | 0 | 210×100 | 6 mm | yes | — | JLCPCB order Y107, 2026-12-03; not yet arrived |
 
-JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is from the listings as saved on 2026-10-23.
+JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is each revision's stock in its computer's Tindie listing, from `Data/tindie.json`; a dash is a revision not on sale.
 
 <!-- History: hand-written. forge keeps everything from here to the end. -->
 
