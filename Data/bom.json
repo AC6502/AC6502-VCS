@@ -33,5 +33,11 @@
  },
  "VCS|ROM Cart|1.0b": {
   "silk_says": "Rev 1.0. U1's label tells them apart: AT27C256 is Rev 1.0b"
+ },
+ "VCS|VCS Board|1.0": {
+  "notes": {
+   "C5": "7 mm tall, to fit under the top, which sits 10 mm above the board. Many 10 µF electrolytics are 11 mm tall, and the top won't go down over one.",
+   "C18": "7 mm tall, to fit under the top, which sits 10 mm above the board. Many 10 µF electrolytics are 11 mm tall, and the top won't go down over one."
+  }
  }
 }

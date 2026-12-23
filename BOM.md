@@ -526,6 +526,7 @@ Cart files: [digikey.csv](BOM/VCS%20Board/Rev%201.0/digikey.csv), [mouser.csv](B
 
 Pin headers are cut from strips, and the cart files count whole strips.
 
+- **C5, C18:** 7 mm tall, to fit under the top, which sits 10 mm above the board. Many 10 µF electrolytics are 11 mm tall, and the top won't go down over one.
 - **D3:** Green shown. The color is the builder's choice.
 - **J8:** Replaces GCT DCJ200-10-A-K1-K, now obsolete, which older builds used. Its pads and body match this footprint on the datasheet. No board has been built with it yet.
 - **J10:** Male box header with a keying notch, for a 40-way ribbon cable.
