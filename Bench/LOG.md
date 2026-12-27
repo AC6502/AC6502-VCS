@@ -9,6 +9,23 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
+## 2026-12-27 · The first VCS Board at 2 MHz, with a second 2 MHz can
+<!-- bench session: logs/2026-12-27-vcsboard-second-can/ -->
+
+- **Machine:** VCS: the VCS Board Rev 1.0, the first one built; the Serial Card Rev 1.0 (AC6502-COB), in the cartridge slot, J9, for the serial runs
+- **Parts:** U4 the VCS's own Hitachi HM62256LP-70, JAPAN 2005, 00003MM0; U2 the W65C22N6TPG-14, date code 2146; U6 the ARMSID; U8 a TI CD74HC00E, 3CA1S7M G4; U3 empty
+- **Supply:** the ACE's brick, in J8; not measured
+- **Jumpers and switches:** nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before
+- **Clock:** X1, in a socket: two cans with the same markings, MCO-1510A 2.0000MHz TQG 9H. The one that failed in the sessions before now carries a mark
+- **ROM:** BIOS 2.2.0, the same chip as in the sessions before
+- **Program:** `ramwrites`; `many.asm`, from the session before: 40 fills, counted on the board
+- **Result**, run by run in order:
+  - The second can: `many.asm`, 0 failed of 40; `ramwrites` ×1: 0 failures (2mhz-can2-run1)
+  - The first can, marked: `many.asm`, 40 failed of 40, 766 to 1,024 bytes skipped each time
+  - The second can again: `many.asm`, 0 failed of 40
+- **Log:** [`logs/2026-12-27-vcsboard-second-can/`](logs/2026-12-27-vcsboard-second-can/)
+- **Conclusion:** the 2 MHz fault of the sessions before is one oscillator can. With a second can of the same type and lot the board runs clean at 2 MHz; with the first one back every fill fails; with the second again it is clean. Only the can changed between those three. What is wrong with it wasn't measured. Closes issue #7.
+
 ## 2026-12-27 · The first VCS Board at 2 MHz, with the ARMSID and the 65C22 in and out
 <!-- bench session: logs/2026-12-27-vcsboard-chips-out/ -->
 
@@ -71,7 +88,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
   - `fill.asm` at 2 MHz: blocks of 255 or 256 bytes skipped, 7 fills of 7, two of them with interrupts off
     (`fillmap-2mhz.txt`). At 1 MHz: clean, 2 of 2.
 - **Log:** [`logs/2026-12-27-vcsboard/`](logs/2026-12-27-vcsboard/)
-- **Conclusion:** at 1 MHz the first VCS Board passes everything run on it, and is recorded as Tested. At 2 MHz `romreads` is clean but `ramwrites` fails, and a plain fill skips the same blocks of RAM in 7 fills of 7, with interrupts on or off (issue #7). `JOY()` adds false keys when no keyboard encoder is fitted, at both speeds (AC6502-BIOS issue #6); masking the key interrupts round it stops them.
+- **Conclusion:** at 1 MHz the first VCS Board passes everything run on it, and is recorded as Tested. At 2 MHz `romreads` is clean but `ramwrites` fails, and a plain fill skips the same blocks of RAM in 7 fills of 7, with interrupts on or off(issue #7; traced later the same day to the 2 MHz can). `JOY()` adds false keys when no keyboard encoder is fitted, at both speeds (AC6502-BIOS issue #6); masking the key interrupts round it stops them.
 
 ## 2026-12-16 · The three-board VCS at 1 MHz and 2 MHz, the Alliance and the Hitachi
 <!-- bench session: logs/2026-12-16-threeboard/ -->

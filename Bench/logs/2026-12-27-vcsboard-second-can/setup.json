@@ -1,0 +1,24 @@
+{
+  "title": "The first VCS Board at 2 MHz, with a second 2 MHz can",
+  "machine": "VCS",
+  "boards": [
+    {
+      "board": "VCS Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the first one built"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "in the cartridge slot, J9, for the serial runs"
+    }
+  ],
+  "parts": "U4 the VCS's own Hitachi HM62256LP-70, JAPAN 2005, 00003MM0; U2 the W65C22N6TPG-14, date code 2146; U6 the ARMSID; U8 a TI CD74HC00E, 3CA1S7M G4; U3 empty",
+  "supply": "the ACE's brick, in J8; not measured",
+  "jumpers": "nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before",
+  "clock": "X1, in a socket: two cans with the same markings, MCO-1510A 2.0000MHz TQG 9H. The one that failed in the sessions before now carries a mark",
+  "rom": "BIOS 2.2.0, the same chip as in the sessions before",
+  "conclusion": "the 2 MHz fault of the sessions before is one oscillator can. With a second can of the same type and lot the board runs clean at 2 MHz; with the first one back every fill fails; with the second again it is clean. Only the can changed between those three. What is wrong with it wasn't measured. Closes issue #7."
+}
