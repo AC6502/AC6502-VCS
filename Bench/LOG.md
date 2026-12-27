@@ -9,6 +9,22 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
+## 2026-12-27 · The first VCS Board at 2 MHz, with the ACE's RAM
+<!-- bench session: logs/2026-12-27-vcsboard-ram-swap/ -->
+
+- **Machine:** VCS: the VCS Board Rev 1.0, the first one built; the Serial Card Rev 1.0 (AC6502-COB), in the cartridge slot, J9, for the serial runs
+- **Parts:** U4 the ACE's RAM, the Hitachi HM62256LP-70 marked JAPAN 0432 03225993 as the ACE's log has it, in place of the Hitachi of the session before; U3 empty; the rest as in that session
+- **Supply:** the ACE's brick, in J8; not measured
+- **Jumpers and switches:** nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before
+- **Clock:** X1 the 2 MHz can, in a socket
+- **ROM:** BIOS 2.2.0, the same chip as in the session before
+- **Program:** `ramwrites`; `fill.asm` with `fillmap.mjs`, from the session before
+- **Result**, run by run in order:
+  - `ramwrites` ×1: 57,860 failures (2mhz-ace-hitachi-run1)
+  - `fill.asm` ×2: blocks of 255 or 256 bytes skipped, 1,280 and 1,534 bytes in all (`fillmap-2mhz.txt`)
+- **Log:** [`logs/2026-12-27-vcsboard-ram-swap/`](logs/2026-12-27-vcsboard-ram-swap/)
+- **Conclusion:** the RAM chip isn't the cause: with the ACE's Hitachi in U4 the fill skips blocks in the same pages, and `ramwrites` fails. This run also failed its code sum 5 times and printed its banner twice more partway through, which the first chip's run didn't. The GPIO Helper isn't the cause either: it was unplugged. Tracked in issue #7.
+
 ## 2026-12-27 · The first VCS Board, at 1 MHz and 2 MHz
 <!-- bench session: logs/2026-12-27-vcsboard/ -->
 

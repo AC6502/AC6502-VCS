@@ -1,0 +1,102 @@
+{
+  "step": "ramwrites",
+  "passes": 64,
+  "total": 57860,
+  "codeSumFailures": 5,
+  "byPattern": {
+    "$00": 51360,
+    "page^offset": 6500
+  },
+  "records": 100,
+  "kinds": {
+    "readFault": 0,
+    "storedWrong": 100
+  },
+  "bitUp": [
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100,
+    100
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "examples": [
+    "$3F06 $00: expected 00, read FF, again FF",
+    "$3F0C $00: expected 00, read FF, again FF",
+    "$3F0D $00: expected 00, read FF, again FF",
+    "$3F0E $00: expected 00, read FF, again FF",
+    "$3F0F $00: expected 00, read FF, again FF",
+    "$3F10 $00: expected 00, read FF, again FF",
+    "$3F11 $00: expected 00, read FF, again FF",
+    "$3F12 $00: expected 00, read FF, again FF",
+    "$3F13 $00: expected 00, read FF, again FF",
+    "$3F14 $00: expected 00, read FF, again FF",
+    "$3F15 $00: expected 00, read FF, again FF",
+    "$3F16 $00: expected 00, read FF, again FF",
+    "$3F17 $00: expected 00, read FF, again FF",
+    "$3F18 $00: expected 00, read FF, again FF",
+    "$3F19 $00: expected 00, read FF, again FF",
+    "$3F1A $00: expected 00, read FF, again FF",
+    "$3F1B $00: expected 00, read FF, again FF",
+    "$3F1C $00: expected 00, read FF, again FF",
+    "$3F1D $00: expected 00, read FF, again FF",
+    "$3F1E $00: expected 00, read FF, again FF"
+  ],
+  "progress": [
+    [
+      8,
+      7495,
+      1
+    ],
+    [
+      16,
+      14818,
+      1
+    ],
+    [
+      24,
+      22214,
+      1
+    ],
+    [
+      32,
+      29314,
+      2
+    ],
+    [
+      40,
+      36742,
+      3
+    ],
+    [
+      48,
+      43926,
+      3
+    ],
+    [
+      56,
+      50906,
+      4
+    ],
+    [
+      64,
+      57860,
+      5
+    ]
+  ],
+  "label": "2mhz-ace-hitachi-run1",
+  "started": "2026-12-27T14:50:59.571Z",
+  "finished": "2026-12-27T14:55:23.365Z"
+}

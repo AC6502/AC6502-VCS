@@ -1,0 +1,24 @@
+{
+  "title": "The first VCS Board at 2 MHz, with the ACE's RAM",
+  "machine": "VCS",
+  "boards": [
+    {
+      "board": "VCS Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the first one built"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "in the cartridge slot, J9, for the serial runs"
+    }
+  ],
+  "parts": "U4 the ACE's RAM, the Hitachi HM62256LP-70 marked JAPAN 0432 03225993 as the ACE's log has it, in place of the Hitachi of the session before; U3 empty; the rest as in that session",
+  "supply": "the ACE's brick, in J8; not measured",
+  "jumpers": "nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before",
+  "clock": "X1 the 2 MHz can, in a socket",
+  "rom": "BIOS 2.2.0, the same chip as in the session before",
+  "conclusion": "the RAM chip isn't the cause: with the ACE's Hitachi in U4 the fill skips blocks in the same pages, and `ramwrites` fails. This run also failed its code sum 5 times and printed its banner twice more partway through, which the first chip's run didn't. The GPIO Helper isn't the cause either: it was unplugged. Tracked in issue #7."
+}

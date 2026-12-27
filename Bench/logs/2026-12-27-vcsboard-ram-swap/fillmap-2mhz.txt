@@ -1,0 +1,4 @@
+fill 1: 28672 bytes read, 1280 not 00, in 5 runs: $3F06-$4005 $5F1F-$601E $6FEF-$70EE $77FF-$78FE $7D1F-$7E1E
+  values: {"FF":1279,"FE":1}
+fill 2: 28672 bytes read, 1534 not 00, in 6 runs: $3F0C-$400B $5F20-$601E $6F80-$707E $77FF-$78FE $7BDF-$7CDE $7D1F-$7E1E
+  values: {"FF":1534}
