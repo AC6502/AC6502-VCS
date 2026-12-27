@@ -9,6 +9,24 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
+## 2026-12-27 · The first VCS Board at 2 MHz, with the ARMSID and the 65C22 in and out
+<!-- bench session: logs/2026-12-27-vcsboard-chips-out/ -->
+
+- **Machine:** VCS: the VCS Board Rev 1.0, the first one built; the Serial Card Rev 1.0 (AC6502-COB), in the cartridge slot, J9, for the serial runs
+- **Parts:** U4 the ACE's Hitachi, as in the session before; U2 a W65C22N6TPG-14, date code 2146; U6 the ARMSID; each in or out as the result says, moved 2026-12-27; U3 empty
+- **Supply:** the ACE's brick, in J8; not measured
+- **Jumpers and switches:** nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before
+- **Clock:** X1 the 2 MHz can, in a socket
+- **ROM:** BIOS 2.2.0, the same chip as in the session before
+- **Program:** `fill.asm` with `fillmap.mjs`, from the first session of the day; `ramwrites`
+- **Result**, in order, two fills in each state:
+  - ARMSID out, 65C22 in: 767 and 767 bytes skipped, 3 blocks each
+  - both out: 0 and 0; `ramwrites` 0 failures in 32 passes of 64, cut short by the next power-off
+  - ARMSID out, 65C22 back in: 767 and 767, 3 blocks each
+  - ARMSID in, 65C22 out: 256 and 255, 1 block each
+- **Log:** [`logs/2026-12-27-vcsboard-chips-out/`](logs/2026-12-27-vcsboard-chips-out/)
+- **Conclusion:** at 2 MHz the fault grows with the chips on the bus. With neither the ARMSID nor the 65C22 the fill is clean; the ARMSID alone gives 1 skipped block, the 65C22 alone 3, both 4 to 6 (the two sessions before). The 65C22 was taken out and put back with the ARMSID out: fail, clean, fail. So it isn't one bad chip. Tracked in issue #7.
+
 ## 2026-12-27 · The first VCS Board at 2 MHz, with the ACE's RAM
 <!-- bench session: logs/2026-12-27-vcsboard-ram-swap/ -->
 
