@@ -13,7 +13,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 <!-- bench session: logs/2026-12-27-vcsboard-chips-out/ -->
 
 - **Machine:** VCS: the VCS Board Rev 1.0, the first one built; the Serial Card Rev 1.0 (AC6502-COB), in the cartridge slot, J9, for the serial runs
-- **Parts:** U4 the ACE's Hitachi, as in the session before; U2 a W65C22N6TPG-14, date code 2146; U6 the ARMSID; each in or out as the result says, moved 2026-12-27; U3 empty
+- **Parts:** U4 the ACE's Hitachi, as in the session before, then the VCS's own Hitachi again for the last runs; U2 a W65C22N6TPG-14, date code 2146; U6 the ARMSID; each in or out as the result says, moved 2026-12-27; U3 empty
 - **Supply:** the ACE's brick, in J8; not measured
 - **Jumpers and switches:** nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before
 - **Clock:** X1 the 2 MHz can, in a socket
@@ -23,10 +23,11 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
   - ARMSID out, 65C22 in: 767 and 767 bytes skipped, 3 blocks each
   - both out: 0 and 0; `ramwrites` 0 failures in 32 passes of 64, cut short by the next power-off
   - ARMSID out, 65C22 back in: 767 and 767, 3 blocks each
-  - ARMSID in, 65C22 out: 256 and 255, 1 block each; run again a few minutes later, 0 and 0; then `many.asm`, which
-    counts 40 fills on the board itself, 4 failed, 1 block each (40 fills in 29.4 s, which is 2 MHz)
+  - ARMSID in, 65C22 out: 256 and 255, 1 block each (the owner thinks the board may not have started properly)
+  - the same chips, with the VCS's own Hitachi back in U4 and a power cycle: 0 and 0; then `many.asm`, which counts 40
+    fills on the board itself, 4 failed, 1 block each (40 fills in 29.4 s, which is 2 MHz)
 - **Log:** [`logs/2026-12-27-vcsboard-chips-out/`](logs/2026-12-27-vcsboard-chips-out/)
-- **Conclusion:** at 2 MHz the fault follows the chips on the bus. With neither the ARMSID nor the 65C22 it is clean; with the ARMSID alone it is intermittent, 6 failing fills of 44; with the 65C22 alone every fill fails, 4 of 4, 3 blocks each; with both every fill failed too, 9 of 9, 4 to 6 blocks (the two sessions before). The 65C22 was taken out and put back with the ARMSID out: fail, clean, fail. So it isn't one bad chip. Tracked in issue #7.
+- **Conclusion:** at 2 MHz the fault follows the chips on the bus. With neither the ARMSID nor the 65C22 it is clean; with the ARMSID alone it is intermittent: 2 failing fills of 2 with the ACE's RAM, a start the owner doubts, and 4 of 42 with the first Hitachi after a power cycle; with the 65C22 alone every fill fails, 4 of 4, 3 blocks each; with both every fill failed too, 9 of 9, 4 to 6 blocks (the two sessions before). The 65C22 was taken out and put back with the ARMSID out: fail, clean, fail. So it isn't one bad chip. Tracked in issue #7.
 
 ## 2026-12-27 · The first VCS Board at 2 MHz, with the ACE's RAM
 <!-- bench session: logs/2026-12-27-vcsboard-ram-swap/ -->
