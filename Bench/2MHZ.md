@@ -5,6 +5,9 @@ well, and it ran only with nothing on the Main Board's J10 ribbon. This file wor
 records, BIOS 1.8 and the test programs, the netlists and the copper. It ends with the bench tests that will decide,
 each with its rule written before it runs. It is tracked in [issue #4](https://github.com/AC6502/AC6502-VCS/issues/4).
 
+**Read this first (2026-12-27):** every 2 MHz run below used an oscillator can since found bad, so the failures may be the
+can's. See *Would the VCS Board share it?*
+
 Everything here is a hypothesis until one of those tests says otherwise. The scripts behind the numbers are in
 [tools/2mhz/](tools/2mhz/).
 
@@ -228,9 +231,9 @@ reason to change the VCS Board now. Its first build will be tried at both clock 
 
 **Tried on 2026-12-27: it is clean at both speeds, with a good can.** With the first 2 MHz can it failed `ramwrites`, and
 the fault grew with the chips on the bus. A second can of the same type and lot ran clean, the first failed again, and
-the second ran clean again, with nothing else changed. So one can was at fault. If it is the can the three-board VCS had
-on 2026-12-16, it may explain that failure too, and T0's setup with the good can is the first thing to run: which can was
-used then isn't recorded. [Issue #7](https://github.com/AC6502/AC6502-VCS/issues/7) has it, and
+the second ran clean again, with nothing else changed. So one can was at fault. **It is the can every
+earlier 2 MHz run had, the three-board VCS's and the KIM's among them** (owner, 2026-12-27), so every row of the table at
+the top was measured with it. Before T0 or any scope work, V-both and V-out run again with the good can. [Issue #7](https://github.com/AC6502/AC6502-VCS/issues/7) has it, and
 [LOG.md](LOG.md#2026-12-27--the-first-vcs-board-at-1-mhz-and-2-mhz) the runs.
 
 ## What the paper work can't settle
