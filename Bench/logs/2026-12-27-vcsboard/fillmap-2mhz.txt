@@ -1,0 +1,8 @@
+fill.prg at 2 MHz, GPIO Helper on PORT A, Serial Card in J9, U3 empty: the blocks of $1000-$7FFF still $FF after the $00 fill.
+first build: 1022 bytes: $3F14-$4012(255) $5F20-$601E(255) $6F7F-$707E(256) $7D3F-$7E3E(256)
+first build: 1024 bytes: $3F0A-$4009(256) $5F1F-$601E(256) $6F7F-$707E(256) $7D5F-$7E5E(256)
+first build: 1279 bytes: $3F14-$4012(255) $5F1F-$601E(256) $6F7F-$707E(256) $7BFF-$7CFE(256) $7D3F-$7E3E(256)
+irqoff: 1022 bytes: $3F08-$4006(255) $5F1F-$601E(256) $6F80-$707E(255) $7D5F-$7E5E(256)
+irqoff: 1279 bytes: $3F08-$4006(255) $5F1F-$601E(256) $6F7F-$707E(256) $7BFF-$7CFE(256) $7D5F-$7E5E(256)
+irqon: 1023 bytes: $3F1A-$4018(255) $5F1F-$601E(256) $6FDF-$70DE(256) $7D3F-$7E3E(256)
+irqon: 1023 bytes: $3F0C-$400A(255) $5F1F-$601E(256) $6F7F-$707E(256) $7D3F-$7E3E(256)

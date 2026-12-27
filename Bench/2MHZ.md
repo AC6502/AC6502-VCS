@@ -226,6 +226,12 @@ hangs off J10 on a ribbon at 2 MHz. At 1 MHz, its rated speed, V-1M shows even t
 reason to change the VCS Board now. Its first build will be tried at both clock speeds
 ([issue #1](https://github.com/AC6502/AC6502-VCS/issues/1)).
 
+**Tried on 2026-12-27: it is clean at 1 MHz and fails at 2 MHz, with nothing on J10.** So a ribbon isn't needed for a
+failure, and the paragraph above was wrong to expect a clean run. The failure isn't the three-board VCS's: the program's
+code stays as it was, and its `$00` pattern skips blocks of RAM. It may still have the same root, since both are at the
+instruction after a store. [Issue #7](https://github.com/AC6502/AC6502-VCS/issues/7) has it, and
+[LOG.md](LOG.md#2026-12-27--the-first-vcs-board-at-1-mhz-and-2-mhz) the runs.
+
 ## What the paper work can't settle
 
 - Why 1 MHz is clean (V-1M). Nothing found depends on the clock period. The cans differ, and that is untested.

@@ -1,0 +1,30 @@
+{
+  "title": "The first VCS Board, at 1 MHz and 2 MHz",
+  "machine": "VCS",
+  "boards": [
+    {
+      "board": "VCS Board",
+      "rev": "1.0",
+      "repo": "VCS",
+      "note": "the first one built"
+    },
+    {
+      "board": "Serial Card",
+      "rev": "1.0",
+      "repo": "COB",
+      "note": "in the cartridge slot, J9, for the serial runs"
+    },
+    {
+      "board": "GPIO Helper",
+      "repo": "COB",
+      "note": "on PORT B, J2, then on PORT A, J1, from the 2 MHz runs on",
+      "rev": "1.0"
+    }
+  ],
+  "parts": "U4 the RAM, a Hitachi HM62256LP-70; U5 the ACE's AT28C256; U3 empty for the serial runs, because the ACE's PICO9918 PRO stack, borrowed for this session, is too tall to sit beside the Serial Card",
+  "supply": "the ACE's brick, in J8; not measured",
+  "jumpers": "JP1 not checked this session; the Serial Card's J3 and J4 as the setup step asked, at $9000 and on ground",
+  "clock": "X1 a 1 MHz can, then a 2 MHz can, then 1 MHz again, in a socket",
+  "rom": "BIOS 2.2.0, read back over serial from $A000 to $FFFF: 0 bytes differ from the release",
+  "conclusion": "at 1 MHz the first VCS Board passes everything run on it, and is recorded as Tested. At 2 MHz `romreads` is clean but `ramwrites` fails, and a plain fill skips the same blocks of RAM in 7 fills of 7, with interrupts on or off (issue #7). `JOY()` adds false keys when no keyboard encoder is fitted, at both speeds (AC6502-BIOS issue #6); masking the key interrupts round it stops them."
+}

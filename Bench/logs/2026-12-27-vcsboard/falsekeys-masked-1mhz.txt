@@ -1,0 +1,4 @@
+J: JOY as it is; D: key interrupts masked round JOY, both ports read to clear the flags, then unmasked
+run 1: C 0, J 154 (first byte 255), D 0
+run 2: C 0, J 135 (first byte 255), D 0
+run 3: C 0, J 141 (first byte 255), D 0

@@ -1,0 +1,29 @@
+08:26:26  waiting for the reset
+08:27:07  banner: "\r\nAC6502 BIOS v2.2\r\nBASIC v2.0 30697 BYTES FREE\r\nSER VIA SID\r\n\r\nOK\r\n"
+08:27:13  other text: "C 19 19\r"
+08:27:13  other text: "J 19 163 255\r"
+08:27:13  other text: "D 163 163\r"
+08:27:13  PORT B 255 none | PORT A 255 none
+08:27:18  322 readings
+08:27:23  652 readings
+08:27:28  982 readings
+08:27:33  1312 readings
+08:27:38  1640 readings
+08:27:43  1968 readings
+08:27:45  PORT B 255 none | PORT A 239 UP
+08:27:45  PORT B 255 none | PORT A 255 none
+08:27:45  PORT B 255 none | PORT A 223 DOWN
+08:27:46  PORT B 255 none | PORT A 255 none
+08:27:46  PORT B 255 none | PORT A 191 LEFT
+08:27:47  PORT B 255 none | PORT A 255 none
+08:27:47  PORT B 255 none | PORT A 127 RIGHT
+08:27:47  PORT B 255 none | PORT A 255 none
+08:27:48  PORT B 255 none | PORT A 251 X
+08:27:48  2297 readings
+08:27:49  PORT B 255 none | PORT A 255 none
+08:27:50  PORT B 255 none | PORT A 247 Y
+08:27:50  PORT B 255 none | PORT A 255 none
+08:27:51  PORT B 255 none | PORT A 253 B
+08:27:51  PORT B 255 none | PORT A 255 none
+08:27:52  PORT B 255 none | PORT A 254 A
+08:27:52  pressed on PORT B: none | on PORT A: A+B+X+Y+UP+DOWN+LEFT+RIGHT

@@ -35,6 +35,11 @@
    "Y38",
    "2024-06-08",
    "AC6502-COB 7d050b0"
+  ],
+  "VCS|VCS Board|1.0": [
+   "Y107",
+   "2026-12-03",
+   "695396b"
   ]
  },
  "drawn": [
@@ -47,9 +52,7 @@
  ],
  "never": [],
  "ordered": {},
- "made_unchecked": {
-  "VCS|VCS Board|1.0": "JLCPCB order Y107, 2026-12-03, made and on hand (owner, 2026-12-22); not yet compared with JLCPCB's copy of its files"
- },
+ "made_unchecked": {},
  "notes": {
   "VCS|ROM Cart|1.0a": "the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a",
   "VCS|ROM Cart|1.0b": "the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b",
@@ -63,7 +66,7 @@
   "VCS|ROM Cart|1.0b": "Yes",
   "VCS|Flash Cart|1.0": "Yes",
   "VCS|Flash Helper|1.0": "Yes",
-  "VCS|VCS Board|1.0": "Not yet"
+  "VCS|VCS Board|1.0": "Yes"
  },
  "_labels": "Tested, Proven design or Untested, with a one-line reason. A revision whose 'tested' entry starts with Yes is Tested unless it is listed here; every other revision must be listed. forge's revision-audit/labels.py reads this for REVISIONS.md, BOM.md and the README.",
  "labels": {
@@ -98,10 +101,6 @@
   "VCS|ROM Cart|1.1": [
    "Proven design",
    "Either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places"
-  ],
-  "VCS|VCS Board|1.0": [
-   "Untested",
-   "A new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet"
   ]
  },
  "_replaced": "A made revision whose number a newer design took, by the owner's ruling. Each entry keeps the made boards' JLCPCB order, its date, the commit they were made from, and the last commit that holds the made files; the revision itself is drawn, in 'drawn'. The tools treat it as drawn; register.py names the made boards in its notes.",

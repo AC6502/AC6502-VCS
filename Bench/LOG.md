@@ -9,6 +9,33 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ---
 
+## 2026-12-27 · The first VCS Board, at 1 MHz and 2 MHz
+<!-- bench session: logs/2026-12-27-vcsboard/ -->
+
+- **Machine:** VCS: the VCS Board Rev 1.0, the first one built; the Serial Card Rev 1.0 (AC6502-COB), in the cartridge slot, J9, for the serial runs; the GPIO Helper Rev 1.0 (AC6502-COB), on PORT B, J2, then on PORT A, J1, from the 2 MHz runs on
+- **Parts:** U4 the RAM, a Hitachi HM62256LP-70; U5 the ACE's AT28C256; U3 empty for the serial runs, because the ACE's PICO9918 PRO stack, borrowed for this session, is too tall to sit beside the Serial Card
+- **Supply:** the ACE's brick, in J8; not measured
+- **Jumpers and switches:** JP1 not checked this session; the Serial Card's J3 and J4 as the setup step asked, at $9000 and on ground
+- **Clock:** X1 a 1 MHz can, then a 2 MHz can, then 1 MHz again, in a socket
+- **ROM:** BIOS 2.2.0, read back over serial from $A000 to $FFFF: 0 bytes differ from the release
+- **Program:** `ramwrites`, `romreads`; in the log folder, `viairq.asm` (the 65C22's interrupt), `joy3.mjs` with
+  `probe.bas` (the port, and false keys) and `fill.asm` with `fillmap.mjs` (which bytes of a fill don't land); by hand
+- **Result**, run by run in order:
+  - Before the serial runs, with the PICO9918 PRO in U3 (owner): BASIC at the first power-on, with the 65C22, the SID
+    and the video chip found; Wizards Lab from its cartridge, with picture, sound and a GPIO Helper on PORT B; both RCA
+    jacks. The top fits, and the VGA adapter seats in its holder.
+  - With the Serial Card in: `PEEK(781)` 112, the serial port, the 65C22 and the SID.
+  - `ramwrites` ×2: 0 failures (1mhz-run1), 47,482 failures (2mhz-run1)
+  - `romreads` ×2: 0 failures (1mhz-run1), 0 failures (2mhz-run1)
+  - `viairq` at 1 MHz: 0 interrupts with the timer's interrupt off, 100 with it on, as in the emulator.
+  - PORT A at 2 MHz: all eight of the GPIO Helper's buttons read, one line each. The reset button restarts it.
+  - False keys: five calls of `JOY(2)` put 144 bytes of `$FF` in the input buffer at 2 MHz, and 126, 87 and 139 at 1 MHz;
+    0 with the CA1 and CB1 interrupts off. This silenced the serial console twice before it was understood.
+  - `fill.asm` at 2 MHz: blocks of 255 or 256 bytes skipped, 7 fills of 7, two of them with interrupts off
+    (`fillmap-2mhz.txt`). At 1 MHz: clean, 2 of 2.
+- **Log:** [`logs/2026-12-27-vcsboard/`](logs/2026-12-27-vcsboard/)
+- **Conclusion:** at 1 MHz the first VCS Board passes everything run on it, and is recorded as Tested. At 2 MHz `romreads` is clean but `ramwrites` fails, and a plain fill skips the same blocks of RAM in 7 fills of 7, with interrupts on or off (issue #7). `JOY()` adds false keys when no keyboard encoder is fitted, at both speeds (AC6502-BIOS issue #6); masking the key interrupts round it stops them.
+
 ## 2026-12-16 · The three-board VCS at 1 MHz and 2 MHz, the Alliance and the Hitachi
 <!-- bench session: logs/2026-12-16-threeboard/ -->
 

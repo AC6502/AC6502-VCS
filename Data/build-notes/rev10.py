@@ -44,7 +44,7 @@ def vcs_board():
     a = f'''
 {h2(None, "The VCS Board")}
 <p>The whole VCS on one board: the Main Board, the Output Board and the Input Board's 65C22, without the keyboard controller. It needs no hand work, and it is all through-hole.</p>
-{info("<b>The first VCS Board is built and starts BASIC, but its tests haven't been run yet.</b> These pages come from its files and the tested boards its circuits copy.")}
+{info("<b>The VCS Board Rev 1.0 is built and tested,</b> at 1 MHz, with BIOS 2.2.0 and a PICO9918 PRO.")}
 {render('VCS', 'VCS Board', '1.0', width='88%')}
 <div class="cap" style="text-align:center"><b>The VCS Board Rev 1.0,</b> rendered from its PCB.</div>
 {warn("<b>Power:</b> a regulated 5 V DC supply, <b>center positive</b>, in the barrel jack, J8. It goes straight to the power switch, SW1, and nothing protects the board from a reversed supply.")}

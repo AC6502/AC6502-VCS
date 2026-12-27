@@ -36,7 +36,7 @@ Look on the board: the silk prints the revision next to the copyright line. [REV
 | [ROM Cart](#rom-cart) | 1.0a | Rev 1.0. U1's label tells them apart: AT28C256 is Rev 1.0a | Made, tested | **Tested**: built and tested. Takes an AT28C256 EEPROM |
 | [ROM Cart](#rom-cart) | 1.0b | Rev 1.0. U1's label tells them apart: AT27C256 is Rev 1.0b | Made, tested | **Tested**: built and tested. Takes an AT27C256 EPROM |
 | [ROM Cart](#rom-cart) | 1.1 | Rev 1.1 | Drawn, not made yet | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |
-| [VCS Board](#vcs-board) | 1.0 | Rev 1.0 | Made, not tested yet | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet |
+| [VCS Board](#vcs-board) | 1.0 | Rev 1.0 | Made, tested | **Tested** |
 
 ## Known issues
 
@@ -131,7 +131,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 
 **VCS Board**
 
-**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. The first one is built and starts BASIC, but its tests haven't been run yet, so its label is **Untested**.
+**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. The first one is built and tested.
 
 - **U4:** fit the Hitachi HM62256LP-70 the parts list orders, from Jameco. Don't substitute an Alliance AS6C62256: it has misread on the family's machines.
 - **D1:** always fit it. It is the only path from the pico9918's `/INT`, which drives high as well as low, to `IRQB`, so without it the video chip never interrupts.
@@ -475,7 +475,7 @@ Cart files: [digikey.csv](BOM/ROM%20Cart/Rev%201.0a/digikey.csv), [mouser.csv](B
 
 ### VCS Board Rev 1.0
 
-Made, not tested yet. **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet.
+Made, tested. **Tested**.
 
 Cart files: [digikey.csv](BOM/VCS%20Board/Rev%201.0/digikey.csv), [mouser.csv](BOM/VCS%20Board/Rev%201.0/mouser.csv)
 

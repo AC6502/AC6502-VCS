@@ -1,0 +1,5 @@
+08:25:21  waiting for the reset
+08:25:31  banner: "\r\nAC6502 BIOS v2.2\r\nBASIC v2.0 30697 BYTES FREE\r\nSER VIA SID\r\n\r\nOK\r\n"
+08:25:32  PORT B 255 none | PORT A 255 none
+08:25:35  STOPPED after 10 readings; last text " 255 255\r\n 255 255\r\n 255 255\r\n 255 255\r\n 255 255\r\n 255 255\r\n"
+08:25:35  pressed on PORT B: none | on PORT A: none

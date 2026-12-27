@@ -1,0 +1,102 @@
+{
+  "step": "ramwrites",
+  "passes": 64,
+  "total": 47482,
+  "codeSumFailures": 0,
+  "byPattern": {
+    "$00": 47481,
+    "~(page^offset)": 1
+  },
+  "records": 100,
+  "kinds": {
+    "readFault": 0,
+    "storedWrong": 100
+  },
+  "bitUp": [
+    100,
+    41,
+    100,
+    23,
+    99,
+    36,
+    97,
+    18
+  ],
+  "bitDown": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "examples": [
+    "$3F05 $00: expected 00, read FF, again FF",
+    "$3F06 $00: expected 00, read 5D, again 5D",
+    "$3F07 $00: expected 00, read 55, again 55",
+    "$3F08 $00: expected 00, read 75, again 75",
+    "$3F09 $00: expected 00, read 55, again 55",
+    "$3F0A $00: expected 00, read 55, again 55",
+    "$3F0B $00: expected 00, read 55, again 55",
+    "$3F0C $00: expected 00, read 55, again 55",
+    "$3F0D $00: expected 00, read 55, again 55",
+    "$3F0E $00: expected 00, read 55, again 55",
+    "$3F0F $00: expected 00, read 55, again 55",
+    "$3F10 $00: expected 00, read 55, again 55",
+    "$3F11 $00: expected 00, read 55, again 55",
+    "$3F12 $00: expected 00, read 55, again 55",
+    "$3F13 $00: expected 00, read 55, again 55",
+    "$3F14 $00: expected 00, read 55, again 55",
+    "$3F15 $00: expected 00, read 55, again 55",
+    "$3F16 $00: expected 00, read 5D, again 5D",
+    "$3F17 $00: expected 00, read 55, again 55",
+    "$3F18 $00: expected 00, read 55, again 55"
+  ],
+  "progress": [
+    [
+      8,
+      6093,
+      0
+    ],
+    [
+      16,
+      12059,
+      0
+    ],
+    [
+      24,
+      17976,
+      0
+    ],
+    [
+      32,
+      23457,
+      0
+    ],
+    [
+      40,
+      29620,
+      0
+    ],
+    [
+      48,
+      35697,
+      0
+    ],
+    [
+      56,
+      41663,
+      0
+    ],
+    [
+      64,
+      47482,
+      0
+    ]
+  ],
+  "label": "2mhz-run1",
+  "started": "2026-12-27T14:28:13.105Z",
+  "finished": "2026-12-27T14:32:34.872Z"
+}
