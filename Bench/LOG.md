@@ -11,7 +11,8 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 ## 2026-12-27 · The VCS Board's own EEPROM to BIOS 2.2.0
 
-- **Machine:** no machine: the AT28C256 that will stay in the first VCS Board's U5, in the TL866II+.
+- **Machine:** no machine: the AT28C256 that will stay in the first VCS Board's U5, in the TL866II+. It came out of the
+  three-board VCS, which has no BIOS chip until another is written.
 - **Program:** `minipro`: read twice first, then written, verified, and read back three times.
 - **Result:** BIOS 1.8 (SHA-256 `0343d53e…`) → 2.2.0, SHA-256 `ff71d418…`, every read-back matching.
 - **Log:** none; the reads are binary and stay on the bench machine.
