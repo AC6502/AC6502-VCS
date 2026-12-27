@@ -26,8 +26,8 @@ with VGA video, SID sound and two joysticks. Without a cartridge it boots to the
 
 ## The boards
 
-- **VCS Board:** the whole console on one through-hole board, without the keyboard controller. It's ordered, and not
-  yet built or tested.
+- **VCS Board:** the whole console on one through-hole board, without the keyboard controller. The first one
+  is built and starts BASIC; its tests haven't been run yet.
 - **Or the three-board build:** the **Main Board**, the **Input Board** and the **Output Board**, joined by ribbon
   cable. It's the VCS as built and tested, with a keyboard controller.
 - **ROM Cart or Flash Cart:** the cartridges. The ROM Cart holds a program in an EEPROM or EPROM; the Flash Cart is
@@ -56,7 +56,7 @@ Each revision carries one of three labels:
 | Main Board | 1.1 | **Proven design** | 10k pull-ups, small part moves and tracks rerouted. The jumpers are gone, and `HRDB` is wired as it is on the tested Rev 1.0 with them fitted. |
 | Output Board | 1.1 | **Proven design** | `A1` wired to the pico9918's `MODE1`, so the VCS can run BIOS 2.x, as the tested ACE is wired; a second RCA jack beside J2, on the same signal, as on the ACE; ordinary sockets in place of ZIF, on the ACE's footprints; silkscreen text, the `VDD` header removed, JP1 ships open, and JP2 and JP3 removed and wired as Rev 1.0 ships them. |
 | ROM Cart | 1.1 | **Proven design** | Either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places. |
-| VCS Board | 1.0 | **Untested** | A new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made. |
+| VCS Board | 1.0 | **Untested** | A new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet. |
 <!-- End of which revision to make -->
 
 ## Build it

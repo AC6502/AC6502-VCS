@@ -44,7 +44,7 @@ def vcs_board():
     a = f'''
 {h2(None, "The VCS Board")}
 <p>The whole VCS on one board: the Main Board, the Output Board and the Input Board's 65C22, without the keyboard controller. It needs no hand work, and it is all through-hole.</p>
-{info("<b>No VCS Board has been made yet.</b> These pages come from its files and the tested boards its circuits copy.")}
+{info("<b>The first VCS Board is built and starts BASIC, but its tests haven't been run yet.</b> These pages come from its files and the tested boards its circuits copy.")}
 {render('VCS', 'VCS Board', '1.0', width='88%')}
 <div class="cap" style="text-align:center"><b>The VCS Board Rev 1.0,</b> rendered from its PCB.</div>
 {warn("<b>Power:</b> a regulated 5 V DC supply, <b>center positive</b>, in the barrel jack, J8. It goes straight to the power switch, SW1, and nothing protects the board from a reversed supply.")}
@@ -81,7 +81,7 @@ def pages(G):
 <h1>VCS Rev 1.0: Build Guide</h1>
 <p class="sub">How to build a VCS from Rev 1.0 boards. The Main Board 1.0 sets with jumpers what Rev 1.1 wires in, and the Output Board 1.0 needs one cut; the other boards need nothing beyond their parts lists. The VCS Board, the whole console on one board, has its own two pages at the end. Rev 1.1 makes these changes on the PCB.</p>
 {changes_table([
-    ("R4 and R10–R14 are 10 kΩ, not 1 kΩ", "Main Board 1.0", "Every board"),
+    ("Optional: 10 kΩ at R4 and R10–R14 in place of 1 kΩ", "Main Board 1.0", "Nobody has to: the board runs with either"),
     ("Cartridges: two shunts on J5, or bridge JP3 and JP4", "Main Board 1.0", "Every board"),
     ("Power: bridge JP2, or a switch on J1", "Main Board 1.0", "Every board"),
     ("Clock: bridge JP6, or a switch on J6", "Main Board 1.0", "Every board"),
@@ -101,10 +101,10 @@ def pages(G):
 {table(["Where", "Fit", "Why"], PARTS, ["104pt", "140pt", None])}
 '''
     p4 = f'''
-{h2(1, "Main Board: R4 and R10–R14 are 10 kΩ")}
-<p>These pull up the shared lines: <code>RESB</code>, <code>RDY</code>, <code>IRQB</code>, <code>NMIB</code>, <code>BE</code> and <code>SOB</code>. Rev 1.0 was first drawn with 1 kΩ there, and a board made then came with 1 kΩ fitted. With a 1 kΩ pull-up, a device that pulls <code>IRQB</code> low sinks 5 mA, more than the 3.2 mA that the W65C22's and W65C21's IRQ outputs are rated for. R4 isn't part of the reset circuit's timing: the circuit only pulls <code>RESB</code> low, through Q1.</p>
+{h2(1, "Optional: 10 kΩ at R4 and R10–R14 on the Main Board")}
+<p>These pull up the shared lines: <code>RESB</code>, <code>RDY</code>, <code>IRQB</code>, <code>NMIB</code>, <code>BE</code> and <code>SOB</code>. The boards came with 1 kΩ there and run with it. We recommend 10 kΩ, which the parts list has. 10 kΩ is a softer pull-up: a device that pulls <code>IRQB</code> low sinks 0.5 mA instead of 5 mA, and the W65C22's and W65C21's IRQ outputs are rated for 3.2 mA. R4 isn't part of the reset circuit's timing: the circuit only pulls <code>RESB</code> low, through Q1.</p>
 <div class="side" style="grid-template-columns:{W.split(':')[1]} 1fr"><div>{fig(marked('main', [{'ref': r, 'grow': 1.2, 'at': 'left'} for r in ('R4', 'R10', 'R11', 'R12', 'R13', 'R14')], margin=5, size=3.2, max_h='2.6in'), "<b>Figure 1.</b> R4 and R10–R14 on the Main Board.")}</div>
-<div>{boxes("All six read 10 kΩ (103 on an 0805 part). Replace any 1 kΩ (102).")}</div></div>
+<div>{boxes("If you make the change, all six read 10 kΩ (103 on an 0805 part) in place of 1 kΩ (102).")}</div></div>
 '''
     p4 += f'''
 {h2(2, "Main Board: cartridges, through J5 or JP3 and JP4")}

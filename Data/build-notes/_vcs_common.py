@@ -2,7 +2,7 @@
 from guide import *  # noqa: F401,F403
 
 NEEDS = {
-    ('Main Board', '1.0'): 'Changes 1–6; 7 is optional',
+    ('Main Board', '1.0'): 'Changes 2–6; 1 and 7 are optional',
     ('Main Board', '1.1'): 'Nothing by hand: Rev 1.1 wires in what Rev 1.0 sets with jumpers',
     ('Input Board', '1.0'): 'Nothing. Change 10 is optional and untried',
     ('Input Board', '1.1'): 'Nothing by hand',

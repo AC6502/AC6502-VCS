@@ -36,7 +36,7 @@ Look on the board: the silk prints the revision next to the copyright line. [REV
 | [ROM Cart](#rom-cart) | 1.0a | Rev 1.0. U1's label tells them apart: AT28C256 is Rev 1.0a | Made, tested | **Tested**: built and tested. Takes an AT28C256 EEPROM |
 | [ROM Cart](#rom-cart) | 1.0b | Rev 1.0. U1's label tells them apart: AT27C256 is Rev 1.0b | Made, tested | **Tested**: built and tested. Takes an AT27C256 EPROM |
 | [ROM Cart](#rom-cart) | 1.1 | Rev 1.1 | Drawn, not made yet | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |
-| [VCS Board](#vcs-board) | 1.0 | Rev 1.0 | Ordered, not tested yet | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made |
+| [VCS Board](#vcs-board) | 1.0 | Rev 1.0 | Made, not tested yet | **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet |
 
 ## Known issues
 
@@ -45,7 +45,7 @@ These change what you buy or fit. The boards themselves stay as they were made.
 | Board | Revision | Parts | Issue |
 |---|---|---|---|
 | Input Board | 1.0 | U2 | The silk says ATmega1284-P; fit the ATmega1284 listed here. |
-| Main Board | 1.0 | R4, R10–R14 | Fit 10k, not 1k. If your board came with 1k soldered here, replace it. See the build notes. |
+| Main Board | 1.0 | R4, R10–R14 | Optional: we recommend 10k here, a softer pull-up. A board that came with 1k soldered on runs with it as it is. See the build notes. |
 | Main Board | 1.0 | J10 | Fit a box header for a ribbon cable. The silk shows a plain header, but the holes are the same. Pin 1 is the square pad, and the notch faces the even-numbered pins. |
 | Main Board | 1.0 | U2 | The silk says AS6C62256; fit the Hitachi HM62256LP-70 listed here, from Jameco. The Alliance AS6C62256 that this parts list ordered until 2026-11-28 has misread on the family's machines when run hard by our bench test programs, now and then returning a byte with one bit wrong. BASIC, games and everyday use have shown no sign of it. The Hitachi hasn't misread, in testing on the ACE and the KIM. |
 | Output Board | 1.0 | J1 | `VDD` is the supply for a real SID at pin 28: 12 V for a 6581, 9 V for an 8580. The standard build does not provide it, and it has never been tested. Leave it unconnected with an ARMSID. |
@@ -100,7 +100,7 @@ time. Each run resets the Helper, and a joint that leaves an input floating can 
 **Building a Rev 1.0**
 
 Rev 1.1 wires in what a Rev 1.0 sets with jumpers, because the VCS is a game console that runs as soon as it is plugged in. On a Rev 1.0, set them by hand; the hardware README's [Jumpers](Hardware/README.md#jumpers) table has each one. The [VCS Rev 1.0 Build Guide](Docs/Build%20Guide/Rev%201.0/VCS%20Build%20Guide.pdf) has each of these as changes 1–7, with figures.
-- **Pull-ups:** fit 10kΩ for R4 and R10–R14, the pull-ups on the shared lines, not 1kΩ: Rev 1.0 was first drawn with 1kΩ there, and its files have said 10kΩ since. With a 1kΩ pull-up, a device that pulls `IRQB` low sinks 5 mA, more than the 3.2 mA that the W65C22's and W65C21's IRQ outputs are rated for. R4, the `RESB` pull-up, isn't part of the reset circuit's timing: the circuit only pulls `RESB` low, through Q1. Rev 1.1 has 10kΩ on all six.
+- **Pull-ups (optional):** the boards came with 1kΩ at R4 and R10–R14, the pull-ups on the shared lines, and run with it. We recommend 10kΩ, which the parts list has. 10kΩ is a softer pull-up: a device that pulls `IRQB` low sinks 0.5 mA instead of 5 mA, and the W65C22's and W65C21's IRQ outputs are rated for 3.2 mA. R4, the `RESB` pull-up, isn't part of the reset circuit's timing: the circuit only pulls `RESB` low, through Q1. Rev 1.1 has 10kΩ on all six.
 - **Cartridges (`HRDB`):** fit two shunts on J5, or bridge JP3 and JP4. Without them a cartridge can't take `$C000`–`$FFFF`. Rev 1.1 wires bus pins 4 and 6 to `HRDB`.
 - **Power:** bridge JP2, or wire a switch to J1. Until one is done the board has no power. Rev 1.1 powers on when USB is plugged in.
 - **D1, if the machine needs a full 5 V:** remove D1 and bridge its two pads with solder. D1 is the 1N5819 that JLCPCB fits between the USB-C port and `VCC`, and it drops `VCC` to about 4.6 V; Rev 1.1 has none. With D1 bridged, power the machine from one USB port at a time: a board that feeds `VCC` from its own USB would otherwise feed back into the Main Board's USB supply.
@@ -131,7 +131,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 
 **VCS Board**
 
-**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. It hasn't been made yet, so its label is **Untested**.
+**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. The first one is built and starts BASIC, but its tests haven't been run yet, so its label is **Untested**.
 
 - **U4:** fit the Hitachi HM62256LP-70 the parts list orders, from Jameco. Don't substitute an Alliance AS6C62256: it has misread on the family's machines.
 - **D1:** always fit it. It is the only path from the pico9918's `/INT`, which drives high as well as low, to `IRQB`, so without it the video chip never interrupts.
@@ -338,7 +338,7 @@ Cart files: [digikey.csv](BOM/Main%20Board/Rev%201.0/digikey.csv), [mouser.csv](
 | R1, R9 | 2 | 1k | YAGEO RC0805FR-071KL | [311-1.00KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-1.00KCRCT-ND) | [603-RC0805FR-071KL](https://www.mouser.com/ProductDetail/603-RC0805FR-071KL) | LCSC [C17513](https://www.lcsc.com/search?q=C17513) | Yes |
 | R2 | 1 | 1M | YAGEO RC0805FR-071ML | [311-1.00MCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-1.00MCRCT-ND) | [603-RC0805FR-071ML](https://www.mouser.com/ProductDetail/603-RC0805FR-071ML) | LCSC [C17514](https://www.lcsc.com/search?q=C17514) | Yes |
 | R3 | 1 | 47k | YAGEO RC0805FR-0747KL | [311-47.0KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-47.0KCRCT-ND) | [603-RC0805FR-0747KL](https://www.mouser.com/ProductDetail/603-RC0805FR-0747KL) | LCSC [C17713](https://www.lcsc.com/search?q=C17713) | Yes |
-| R4, R10–R14 | 6 | 10k | YAGEO RC0805FR-0710KL | [311-10.0KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-10.0KCRCT-ND) | [603-RC0805FR-0710KL](https://www.mouser.com/ProductDetail/603-RC0805FR-0710KL) | LCSC [C17414](https://www.lcsc.com/search?q=C17414) | No: 1k is soldered here; replace it |
+| R4, R10–R14 | 6 | 10k | YAGEO RC0805FR-0710KL | [311-10.0KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-10.0KCRCT-ND) | [603-RC0805FR-0710KL](https://www.mouser.com/ProductDetail/603-RC0805FR-0710KL) | LCSC [C17414](https://www.lcsc.com/search?q=C17414) | No: 1k is soldered here, and works; 10k is optional |
 | R5, R6 | 2 | 5.1k | YAGEO RC0805FR-075K1L | [311-5.10KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-5.10KCRCT-ND) | [603-RC0805FR-075K1L](https://www.mouser.com/ProductDetail/603-RC0805FR-075K1L) | LCSC [C27834](https://www.lcsc.com/search?q=C27834) | Yes |
 | R7 | 1 | 330 | YAGEO RC0805FR-07330RL | [311-330CRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-330CRCT-ND) | [603-RC0805FR-07330RL](https://www.mouser.com/ProductDetail/603-RC0805FR-07330RL) | LCSC [C17630](https://www.lcsc.com/search?q=C17630) | Yes |
 | R8 | 1 | 10k | YAGEO RC0805FR-0710KL | [311-10.0KCRCT-ND](https://www.digikey.com/en/products/filter?keywords=311-10.0KCRCT-ND) | [603-RC0805FR-0710KL](https://www.mouser.com/ProductDetail/603-RC0805FR-0710KL) | LCSC [C17414](https://www.lcsc.com/search?q=C17414) | Yes |
@@ -475,7 +475,7 @@ Cart files: [digikey.csv](BOM/ROM%20Cart/Rev%201.0a/digikey.csv), [mouser.csv](B
 
 ### VCS Board Rev 1.0
 
-Ordered, not tested yet. **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. Not yet made.
+Made, not tested yet. **Untested**: a new board: the Main Board, the Output Board and the Input Board's 65C22 joined on one through-hole board, without the keyboard controller. Its circuits are the ACE Board 1.1's, with the KIM Board 1.1's reset circuit and 1 MHz can. The first one is built and starts BASIC, but its tests haven't been run yet.
 
 Cart files: [digikey.csv](BOM/VCS%20Board/Rev%201.0/digikey.csv), [mouser.csv](BOM/VCS%20Board/Rev%201.0/mouser.csv)
 

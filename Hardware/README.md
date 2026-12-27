@@ -8,7 +8,7 @@ inside it. This page has each board in detail, and what applies to them all. Whi
 A VCS is built one of two ways:
 
 - **The three-board build**, the Main Board, the Input Board and the Output Board joined by ribbon cable. It is the VCS as built and tested, and it has a keyboard controller.
-- **The VCS Board**, the whole console on one through-hole board, without the keyboard controller. It's ordered and not yet built or tested.
+- **The VCS Board**, the whole console on one through-hole board, without the keyboard controller. The first one is built and starts BASIC; its tests haven't been run yet.
 
 Both play the same cartridges, the ROM Cart and the Flash Cart.
 
@@ -122,7 +122,7 @@ Whether each board works with the stock BIOS, and what it takes if not. The stoc
 | Output Board | 1.0 | **After a step** | Cut JP1, as its build note says: bridged, as made, it lets the pico9918 hold `IRQB` high, so the Input Board's interrupts don't reach the 65C02. Then the BIOS finds the SID in IO 7 (`$9800`) and the pico9918, a TMS9918A to BIOS 1.x, in IO 8 (`$9C00`). For BIOS 2.x, the build note also has an optional wire from `A1` to the pico9918's `MODE1`. | BIOS 1.x `Kernal.asm` `ProbeSID`, `ProbeVideo`; BOM.md build notes |
 | Output Board | 1.1 | **Compatible** | The BIOS finds the SID in IO 7 (`$9800`) and the pico9918, a TMS9918A to BIOS 1.x, in IO 8 (`$9C00`). JP1 ships open. Rev 1.1 also lets a VCS run BIOS 2.x: `A1` reaches the pico9918's `MODE1`, so a PICO9918 PRO running AC6502-PICOVDP answers on both its port pairs, as on the ACE. | BIOS 1.x `Kernal.asm` `ProbeSID`, `ProbeVideo`; BIOS 2.x `Kernal.asm` `ProbeVideo` |
 | ROM Cart | 1.0a, 1.0b, 1.1 | **Compatible** | A cartridge: with one in, `HRDB` gives it `$C000`–`$FFFF` and the reset vector, and its program calls the BIOS's Kernal, which stays at `$A000`–`$B7FF`. | README [Extra pins](#extra-pins-exp0exp3-and-hrdb) |
-| VCS Board | 1.0 | **Compatible** | The BIOS finds the 65C22 in IO 6 (`$9400`), the SID in IO 7 (`$9800`) and the pico9918, a TMS9918A to BIOS 1.x, in IO 8 (`$9C00`): the board wires each to its window, so there are no I/O jumpers. `A1` reaches the pico9918's `MODE1`, so it also runs BIOS 2.x with a PICO9918 PRO running AC6502-PICOVDP, as the ACE does. There is no keyboard controller on the board: a keyboard needs the COB's Keyboard Encoder Helper on the port headers. No VCS Board has been built yet. | Schematic; BIOS 1.x `Kernal.asm` `ProbeGPIO`, `ProbeSID`, `ProbeVideo`; BIOS 2.x `Kernal.asm` `ProbeVideo` |
+| VCS Board | 1.0 | **Compatible** | The BIOS finds the 65C22 in IO 6 (`$9400`), the SID in IO 7 (`$9800`) and the pico9918, a TMS9918A to BIOS 1.x, in IO 8 (`$9C00`): the board wires each to its window, so there are no I/O jumpers. `A1` reaches the pico9918's `MODE1`, so it also runs BIOS 2.x with a PICO9918 PRO running AC6502-PICOVDP, as the ACE does. There is no keyboard controller on the board: a keyboard needs the COB's Keyboard Encoder Helper on the port headers. The first VCS Board starts BASIC; its tests haven't been run yet. | Schematic; BIOS 1.x `Kernal.asm` `ProbeGPIO`, `ProbeSID`, `ProbeVideo`; BIOS 2.x `Kernal.asm` `ProbeVideo` |
 
 <!-- End of stock BIOS -->
 
