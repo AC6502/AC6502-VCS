@@ -16,7 +16,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 - **Parts:** U4 the ACE's Hitachi, as in the session before, then the VCS's own Hitachi again for the last runs; U2 a W65C22N6TPG-14, date code 2146; U6 the ARMSID; each in or out as the result says, moved 2026-12-27; U3 empty
 - **Supply:** the ACE's brick, in J8; not measured
 - **Jumpers and switches:** nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before
-- **Clock:** X1 the 2 MHz can, in a socket
+- **Clock:** X1 the 2 MHz can, in a socket; the 1 MHz can for the last run
 - **ROM:** BIOS 2.2.0, the same chip as in the session before
 - **Program:** `fill.asm` with `fillmap.mjs`, from the first session of the day; `many.asm`; `ramwrites`
 - **Result**, in order, two fills in each state unless it says more:
@@ -26,6 +26,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
   - ARMSID in, 65C22 out: 256 and 255, 1 block each (the owner thinks the board may not have started properly)
   - the same chips, with the VCS's own Hitachi back in U4 and a power cycle: 0 and 0; then `many.asm`, which counts 40
     fills on the board itself, 4 failed, 1 block each (40 fills in 29.4 s, which is 2 MHz)
+  - put back together, both chips in, the VCS's own Hitachi and the 1 MHz can: `many.asm`, 0 failed of 40 (58.8 s)
 - **Log:** [`logs/2026-12-27-vcsboard-chips-out/`](logs/2026-12-27-vcsboard-chips-out/)
 - **Conclusion:** at 2 MHz the fault follows the chips on the bus. With neither the ARMSID nor the 65C22 it is clean; with the ARMSID alone it is intermittent: 2 failing fills of 2 with the ACE's RAM, a start the owner doubts, and 4 of 42 with the first Hitachi after a power cycle; with the 65C22 alone every fill fails, 4 of 4, 3 blocks each; with both every fill failed too, 9 of 9, 4 to 6 blocks (the two sessions before). The 65C22 was taken out and put back with the ARMSID out: fail, clean, fail. So it isn't one bad chip. Tracked in issue #7.
 

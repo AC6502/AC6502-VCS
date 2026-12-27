@@ -18,7 +18,7 @@
   "parts": "U4 the ACE's Hitachi, as in the session before, then the VCS's own Hitachi again for the last runs; U2 a W65C22N6TPG-14, date code 2146; U6 the ARMSID; each in or out as the result says, moved 2026-12-27; U3 empty",
   "supply": "the ACE's brick, in J8; not measured",
   "jumpers": "nothing on PORT A or PORT B; the Serial Card's J3 and J4 as in the session before",
-  "clock": "X1 the 2 MHz can, in a socket",
+  "clock": "X1 the 2 MHz can, in a socket; the 1 MHz can for the last run",
   "rom": "BIOS 2.2.0, the same chip as in the session before",
   "conclusion": "at 2 MHz the fault follows the chips on the bus. With neither the ARMSID nor the 65C22 it is clean; with the ARMSID alone it is intermittent: 2 failing fills of 2 with the ACE's RAM, a start the owner doubts, and 4 of 42 with the first Hitachi after a power cycle; with the 65C22 alone every fill fails, 4 of 4, 3 blocks each; with both every fill failed too, 9 of 9, 4 to 6 blocks (the two sessions before). The 65C22 was taken out and put back with the ARMSID out: fail, clean, fail. So it isn't one bad chip. Tracked in issue #7."
 }
