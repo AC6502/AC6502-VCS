@@ -56,7 +56,7 @@ def programmed_and_power_on(G, power):
 ], ["116pt", "150pt", None])}
 {h2(None, "First power-on")}
 {boxes("A VGA monitor on the Output Board's video adapter, and a PS/2 or matrix keyboard on the Input Board.", "No cartridge in the slot, J9, for the first run.", power)}
-<p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.8 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds, or ENTER, BASIC starts.</p>
+<p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.9 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds, or ENTER, BASIC starts.</p>
 <h3>Which cards did the BIOS find?</h3>
 <p>Type <code>PRINT PEEK(781)</code> at BASIC. A VCS with all three boards prints <b>224</b>: the Input Board's VIA (32), the SID (64) and the video chip (128). A value missing from that total is a board the BIOS didn't find: check its <code>IO SELECT</code> jumper in the jumper table.</p>
 {boxes("The keyboard types at BASIC.", "Switch off, fit a cartridge, and switch on: the cartridge's program starts in place of the start screen.")}

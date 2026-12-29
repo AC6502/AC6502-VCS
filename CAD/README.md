@@ -36,7 +36,7 @@ The white strip along the label's bottom edge is for the **cartridge symbols**, 
 |---|---|
 | `1 MHZ`, `2 MHZ` | Requires 1 MHz, or requires 2 MHz. No clock symbol means it was made for 1 MHz, the standard speed; the two joined mean it was tested at both. |
 | `TMS`, `VDP` | A TMS9918A with BIOS 1.x, or an AC6502-PICOVDP with BIOS 2.x |
-| `BIOS 1.6` to `BIOS 2.2` | That BIOS release, or a later one with the same first number. Only for a program that needs it. |
+| `BIOS 1.6` to `BIOS 2.3` | That BIOS release, or a later one with the same first number. Only for a program that needs it. |
 | `RAM 256`, `RAM 512` | Banked RAM: the low window, or both windows, each with its own bank latch. It isn't the size of a Flash Cart. |
 | `RTC` | The real-time clock, or its NVRAM |
 | `CF` | Storage: a CompactFlash card, or an SD card that the BIOS sees as one |

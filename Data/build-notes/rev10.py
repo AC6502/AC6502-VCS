@@ -70,7 +70,7 @@ def vcs_board():
 <p style="margin-top:4pt"><b>The plate:</b> the screws, the nylon standoffs, the one under the middle of the board included, and the feet are in <code>CAD/Drawings/VCS Single-Board Plate Mounting Drawing</code>.</p>
 {h2(None, "The VCS Board: first power-on")}
 {boxes("A VGA monitor on the pico9918's video adapter.", "No cartridge in the slot, J9, for the first run.", "The supply in J8. Switch on with SW1: the power LED, D3, lights.")}
-<p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.8 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds BASIC starts.</p>
+<p>The screen shows the BIOS's start screen, <code>-- 6502 BIOS v1.9 --</code> and <code>ENTER=BASIC  ESC=MONITOR</code>, and the sound chip beeps. After about five seconds BASIC starts.</p>
 {boxes("The reset button, SW3, brings back the start screen.", "With a keyboard: <code>PRINT PEEK(781)</code> prints <b>224</b>, the 65C22 (32), the SID (64) and the video chip (128).", "Switch off, fit a cartridge, and switch on: the cartridge's program starts in place of the start screen.")}
 '''
     return [a, b]
