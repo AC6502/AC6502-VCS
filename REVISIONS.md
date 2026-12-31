@@ -32,7 +32,7 @@ Every revision of every board in this repository, and what is known about each. 
 | Output Board | 1.1 | Drawn | **Proven design**: `A1` wired to the pico9918's `MODE1`, so the VCS can run BIOS 2.x, as the tested ACE is wired; a second RCA jack beside J2, on the same signal, as on the ACE; ordinary sockets in place of ZIF, on the ACE's footprints; silkscreen text, the `VDD` header removed, JP1 ships open, and JP2 and JP3 removed and wired as Rev 1.0 ships them |  |  |  | — | 100×100 | 6 mm | yes | — |  |
 | ROM Cart | 1.0a | Made, matches order | **Tested**: built and tested. Takes an AT28C256 EEPROM | Y60 | 2025-10-06 | `AC6502-COB 0969243` | 3 | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT28C256, marks it as 1.0a |
 | ROM Cart | 1.0b | Made, matches order | **Tested**: built and tested. Takes an AT27C256 EPROM | Y87 | 2026-03-22 | `AC6502-COB ab85186` | 4 | 81.8×57.62 | — | — | — | the board's silk says Rev 1.0; its U1 label, AT27C256, marks it as 1.0b |
-| ROM Cart | 1.1 | Drawn | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — |  |
+| ROM Cart | 1.1 | Ordered | **Proven design**: either ROM chip through two solder jumpers, each setting a tested board's wiring; a ROM bank option, not fitted, whose pull-up reads the half Rev 1.0 reads; capacitor pitch; the bare card edge and the shell's holes at their nominal places |  |  |  | — | 81.8×57.62 | — | — | — | JLCPCB order Y108, 2026-12-31 (PCBs only); not yet arrived |
 | VCS Board | 1.0 | Made, matches order | **Tested** | Y107 | 2026-12-03 | `695396b` | 4 | 210×100 | 6 mm | yes | — |  |
 
 JLCPCB's orders were checked on 2026-11-04: each production zip marked *Made, matches order* was compared byte for byte with JLCPCB's copy, and its PCB regenerated to the same copper, mask, outline and holes. Each time this table is written, every PCB is checked again against its production zip, for copper and drill holes. Tindie stock is each revision's stock in its computer's Tindie listings, from `Data/tindie.json`; a dash is a revision not on sale.
@@ -93,7 +93,7 @@ What changed in each revision of each board, newest first. The table above has t
 
 ### ROM Cart
 
-**Rev 1.1** (drawn, not yet made; Rev 1.0a is sold first)
+**Rev 1.1** (ordered 2026-12-31, JLCPCB order Y108; not yet arrived. Rev 1.0a is sold first)
 
 - The card edge is bare: no solder mask on the tab, front or back, from where its fillets end, so the fingers seat better in the slot and make better contact. Rev 1.0a has mask between the fingers. The fingers carry no solder paste, so no stencil prints paste onto them. The outline is redrawn to the one cart shape every cart shares, placed by the fingers: it moved 0.04 mm from Rev 1.0a's, its corners are 5 mm (Rev 1.0a's are 5.036 mm) and its width is 81.8 mm (81.799 mm), and no track or pad moved. The ground pours are refilled to suit.
 - The four holes for the cart shell are at their nominal places, each pair centered on the cart: the M3 holes 5.0 mm from the top edge and the sides, the M2 holes 13.0 mm from the sides. Rev 1.0a's were 4.849 mm and 12.95 mm from the sides, a slip in the drawing, so the holes moved by up to 0.18 mm.
