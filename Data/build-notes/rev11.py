@@ -17,7 +17,7 @@ NONE_ = none("<b>Hand work: none.</b> Build each board from its Rev 1.1 parts li
 NOT_MADE = info("<b>No Rev 1.1 board has been made yet.</b> This guide comes from Rev 1.1's files and the tested Rev 1.0 boards they copy. Each board's label, on page 2, says how far it is proven.")
 PARTS = [
     ['Main Board U2, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it, and the silkscreen names it. Don\'t substitute an Alliance AS6C62256: it has misread on the family\'s machines.'],
-    ['Main Board U6, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz. The can drives <code>PHI2</code> directly.'],
+    ['Main Board U6, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz. The can drives <code>PHI2</code> directly. A faster oscillator may not work in every build. With the Hitachi RAM, a Main Board Rev 1.0 ran our tests clean at 2 MHz, in a KIM.'],
     ['Output Board U2', 'ARMSID', 'Rev 1.1 has no <code>VDD</code> header: the ARMSID needs nothing at pin 28.'],
     ['Output Board J2, J3', 'Two RCA jacks', 'Both carry the SID\'s one output, so a stereo amplifier\'s two inputs each get the sound. Either alone gives all of it, so one can be left off.'],
     ['Output Board U1', 'A pico9918', 'Its own firmware runs BIOS 1.x. Rev 1.1 wires <code>A1</code> to its <code>MODE1</code>, so a PICO9918 PRO running AC6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x. JP1 ships open, so its interrupt passes only through D1.'],

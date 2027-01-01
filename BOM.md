@@ -131,7 +131,7 @@ Rev 1.1's other changes need nothing on a built board: its silkscreen, the parts
 
 **VCS Board**
 
-**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. The first one is built and tested.
+**Building a Rev 1.0:** no hand work: build it from its parts list. Every part is through-hole. The chips go in sockets; the oscillator can, X1, is soldered in. The first one is built and tested. Run it at 1 MHz, the VCS's clock. A faster oscillator may not work in every build. With the Hitachi RAM, the first one ran our tests clean at 2 MHz (2026-12-27).
 
 - **U4:** fit the Hitachi HM62256LP-70 the parts list orders, from Jameco. Don't substitute an Alliance AS6C62256: it has misread on the family's machines.
 - **D1:** always fit it. It is the only path from the pico9918's `/INT`, which drives high as well as low, to `IRQB`, so without it the video chip never interrupts.

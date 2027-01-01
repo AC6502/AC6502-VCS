@@ -19,7 +19,7 @@ W = 'width:3.4in'
 
 PARTS = [
     ['Main Board U2, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it; the silkscreen says AS6C62256. The Alliance AS6C62256 has misread on the family\'s machines, now and then returning a byte with one bit wrong.'],
-    ['Main Board U6, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz.'],
+    ['Main Board U6, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz. A faster oscillator may not work in every build. With the Hitachi RAM, a Main Board Rev 1.0 ran our tests clean at 2 MHz, in a KIM.'],
     ['Main Board J10', 'A 2×20 box header', 'The parts list orders it; the silkscreen shows a plain header with the same holes. Pin 1 is the square pad, and the notch faces the even-numbered pins.'],
     ['Output Board U2', 'ARMSID', 'The silkscreen says 6581. Leave J1, <code>VDD</code>, empty: it is only for a real SID\'s 12 V supply.'],
     ['Output Board U1, U2', 'ZIF sockets, or ordinary ones', 'The parts list orders ZIF sockets; ordinary 40-pin and 28-pin sockets fit the same holes.'],
@@ -30,7 +30,7 @@ PARTS = [
 
 VB_PARTS = [
     ['U4, the RAM', 'Hitachi HM62256LP-70, from Jameco (82472)', 'The parts list orders it, and the silkscreen names it. Don\'t substitute an Alliance AS6C62256: it has misread on the family\'s machines.'],
-    ['U1, X1', 'W65C02S, and a 1 MHz can', 'The can drives <code>PHI2</code> directly. Solder it in, with no socket.'],
+    ['U1, X1', 'W65C02S, and a 1 MHz can', 'The VCS runs at 1 MHz. The can drives <code>PHI2</code> directly. Solder it in, with no socket. A faster oscillator may not work in every build. With the Hitachi RAM, the first VCS Board ran our tests clean at 2 MHz.'],
     ['U3', 'A pico9918', 'Its own firmware runs BIOS 1.x. <code>A1</code> reaches its <code>MODE1</code>, so a PICO9918 PRO running AC6502-PICOVDP, with a pin in its <code>MDE1</code> pad, runs BIOS 2.x.'],
     ['D1', 'BAT85', 'Always fit it: it is the only path from the pico9918\'s interrupt to <code>IRQB</code>.'],
     ['U2, D2, JP1', 'W65C22N, BAT85, JP1 left bridged', 'For a W65C22S, cut JP1.'],

@@ -17,7 +17,7 @@ Both play the same cartridges, the ROM Cart and the Flash Cart.
 
 The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Output Board and the Input Board's 65C22, without the Input Board's keyboard controller. Where the three boards and the ACE Board differ, it follows the ACE Board Rev 1.1. Provides:
 
-- **CPU**: W65C02S at 1 MHz, from a 1 MHz DIP-14 can oscillator (X1)
+- **CPU**: W65C02S at 1 MHz, from a 1 MHz DIP-14 can oscillator (X1). A faster oscillator may not work in every build. With the Hitachi RAM, the first VCS Board ran our tests clean at 2 MHz (2026-12-27)
 - **RAM and ROM**: a 32KB Hitachi HM62256LP-70 (U4) and a 32KB AT28C256 (U5), which holds the BIOS
 - **Cartridges**: a card edge slot (`CART`, J9) facing the front, and the 6502 bus on a 2×20 box header (`BUS`, J10)
 - **Video**: a pico9918 (U3) in IO 8 (`$9C00`), under a notch for the ACE Board's printed VGA Adapter. Its firmware has to be v1.0.3 or newer: see [Video card](../Firmware/README.md#video-card). `A1` reaches its `MODE1`, so a PICO9918 PRO running [AC6502-PICOVDP](https://github.com/AC6502/AC6502-PICOVDP) runs BIOS 2.x, set up as the AC6502-ACE firmware README's [Video card](https://github.com/AC6502/AC6502-ACE/blob/main/Firmware/README.md#video-card) section says
@@ -35,7 +35,7 @@ The whole VCS on one 210 × 100 mm through-hole board: the Main Board, the Outpu
 ## Main Board
 `Hardware/Main Board/`
 
-The core board containing the 65C02 CPU, 32KB SRAM, 32KB EEPROM, clock, and reset circuitry. Runs at 1 MHz and provides the bus connection for the Input and Output boards.
+The core board containing the 65C02 CPU, 32KB SRAM, 32KB EEPROM, clock, and reset circuitry. Runs at 1 MHz and provides the bus connection for the Input and Output boards. A faster oscillator may not work in every build. With the Hitachi RAM, a Rev 1.0 ran our tests clean at 2 MHz in the four-board KIM (2027-01-01). The three-board VCS was only ever tried at 2 MHz with an oscillator that proved faulty.
 
 ## Input Board
 `Hardware/Input Board/`
