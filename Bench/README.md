@@ -8,8 +8,8 @@ Flash Cart on the Flash Helper), what it ran on, what it found, and where its lo
   today's KIM.
 - **[FLASH-CART-READS.md](FLASH-CART-READS.md):** what the sessions of 2026-11-09 to 2026-11-21 found about the 1 MB
   Flash Cart's misreads in the ACE, and what the bring-up taught about building a cart.
-- **[2MHZ.md](2MHZ.md):** why the three-board VCS fails at 2 MHz with a board on the J10 ribbon, worked through on
-  paper on 2026-12-16, and the bench tests that will decide it.
+- **[2MHZ.md](2MHZ.md):** why the three-board VCS failed at 2 MHz with a board on the J10 ribbon, worked through on
+  paper on 2026-12-16. The likely cause is a bad oscillator can, as the four-board KIM showed on 2027-01-01.
 - **`logs/<date>-<label>/`:** each session's raw logs, as the tools wrote them.
 - **`tools/`:** the tools those sessions used, as source.
 

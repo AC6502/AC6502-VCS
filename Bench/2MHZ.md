@@ -6,15 +6,18 @@ records, BIOS 1.8 and the test programs, the netlists and the copper. It ends wi
 each with its rule written before it runs. It was tracked in
 [issue #4](https://github.com/AC6502/AC6502-VCS/issues/4), closed on 2027-01-01.
 
-**Read this first (2026-12-27):** every 2 MHz run below used an oscillator can since found bad, so the failures may be the
-can's. See *Would the VCS Board share it?*
+**Read this first (2027-01-01): it was the oscillator can.** Every 2 MHz run below used one can, since found bad. On
+2027-01-01 the four-board KIM, set up as it failed (K-help), ran `ramwrites` clean with a good can of the same type and
+stopped again with the bad one. With the good can back, KillTheBit and Dice kept their code (K-keypad). So the can explains
+the KIM's rows. The three-board VCS had the same Main Board, the same can and the same pattern, so the can is the likely
+cause there too, but that machine was never run with the good can. What is wrong with the can wasn't measured. The runs
+are in AC6502-KIM's [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md).
 
-**The tests below won't be run on this machine (2027-01-01).** The three-board VCS no longer exists: its parts went into
-the VCS Board. The question goes on with the four-board KIM, which has the same Main Board Rev 1.0 and failed the same
-way with a board at the far end of its ribbon. Its first test is the good can, in
-[AC6502-KIM issue #4](https://github.com/AC6502/AC6502-KIM/issues/4).
+**The tests below won't be run.** The three-board VCS no longer exists: its parts went into the VCS Board. The question
+went on with the four-board KIM, in [AC6502-KIM issue #4](https://github.com/AC6502/AC6502-KIM/issues/4), and the good can
+answered it. So the fix at the end isn't needed either.
 
-Everything here is a hypothesis until one of those tests says otherwise. The scripts behind the numbers are in
+The rest of this file is the paper work as it stood before that. Its mechanisms are hypotheses that were never tested. The scripts behind the numbers are in
 [tools/2mhz/](tools/2mhz/).
 
 ## The results to explain
