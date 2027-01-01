@@ -210,6 +210,7 @@ folders are laid out is in [README.md](README.md), and what the Flash Cart's ses
 
 Sessions logged in another machine's repository that used a board from this one, newest first.
 
+- **2027-01-01 · Main Board Rev 1.0:** used on the KIM for "The four-board KIM at 2 MHz with the Alliance and the good can". See AC6502-KIM [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2027-01-01--the-four-board-kim-at-2-mhz-with-the-alliance-and-the-good-can). <!-- pointer: AC6502-KIM logs/2027-01-01-fourboard-alliance-2mhz/ -->
 - **2027-01-01 · Main Board Rev 1.0:** used on the KIM for "The four-board KIM at 2 MHz with the good can". See AC6502-KIM [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2027-01-01--the-four-board-kim-at-2-mhz-with-the-good-can). <!-- pointer: AC6502-KIM logs/2027-01-01-fourboard-good-can/ -->
 - **2026-12-15 · Main Board Rev 1.0:** used on the KIM for "Today's KIM on BIOS 1.8, and at 2 MHz with the Hitachi". See AC6502-KIM [`Bench/LOG.md`](https://github.com/AC6502/AC6502-KIM/blob/main/Bench/LOG.md#2026-12-15--todays-kim-on-bios-18-and-at-2-mhz-with-the-hitachi). <!-- pointer: AC6502-KIM logs/2026-12-15-fourboard/ -->
 - **2026-12-08 · Output Board Rev 1.0:** used on the DEV for "DB Controller sitting 3, cut down: the bench test on the release build". See 6502-DEV [`Bench/LOG.md`](https://github.com/AC6502/AC6502-DEV/blob/main/Bench/LOG.md#2026-12-08--db-controller-sitting-3-cut-down-the-bench-test-on-the-release-build). <!-- pointer: 6502-DEV logs/2026-12-08-dbc-sitting3/ -->
