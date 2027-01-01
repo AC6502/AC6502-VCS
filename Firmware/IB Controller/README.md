@@ -120,8 +120,7 @@ A matrix sweep interrupted by a joystick read resumes from the row it stopped on
 when the encoder is enabled again. Earlier builds restarted the sweep on every
 re-enable, so a program that reads a joystick back to back never finished a
 sweep and the matrix keyboard sent nothing while it ran. The same change was
-tested on the ACE's AB Controller (2026-11-21); **it has not yet been tried on a
-VCS.**
+tested on the ACE's AB Controller (2026-11-21).
 
 A cartridge that wants its own matrix scan, its own key repeat, or polling
 faster than the encoder's rate can use the identical mechanism directly:
@@ -264,7 +263,9 @@ pulse stays low for tens of microseconds), a start bit that isn't 0, and a byte
 whose stop bit isn't 1, so one false edge can't throw it out of step for the
 bytes after it.
 
-**Not yet tried on a VCS.** The same code was tested on the ACE's AB Controller (2026-11-22).
+**Tested on the ACE,** whose AB Controller has the same keyboard and joystick code, on the same ATmega1284 pins
+(2026-11-22). This firmware has also run on a VCS, with a stick in Wizards Lab (2026-12-16). The typing tests haven't
+been repeated on a VCS.
 
 ### Joystick Reads
 When an enable signal goes HIGH the firmware releases that port so the joystick
