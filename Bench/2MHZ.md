@@ -3,10 +3,16 @@
 Every AC6502 is drawn, labeled and tested for a 1 MHz clock. On 2026-12-16 the three-board VCS was tried at 2 MHz as
 well, and it ran only with nothing on the Main Board's J10 ribbon. This file works through why, on paper: the
 records, BIOS 1.8 and the test programs, the netlists and the copper. It ends with the bench tests that will decide,
-each with its rule written before it runs. It is tracked in [issue #4](https://github.com/AC6502/AC6502-VCS/issues/4).
+each with its rule written before it runs. It was tracked in
+[issue #4](https://github.com/AC6502/AC6502-VCS/issues/4), closed on 2027-01-01.
 
 **Read this first (2026-12-27):** every 2 MHz run below used an oscillator can since found bad, so the failures may be the
 can's. See *Would the VCS Board share it?*
+
+**The tests below won't be run on this machine (2027-01-01).** The three-board VCS no longer exists: its parts went into
+the VCS Board. The question goes on with the four-board KIM, which has the same Main Board Rev 1.0 and failed the same
+way with a board at the far end of its ribbon. Its first test is the good can, in
+[AC6502-KIM issue #4](https://github.com/AC6502/AC6502-KIM/issues/4).
 
 Everything here is a hypothesis until one of those tests says otherwise. The scripts behind the numbers are in
 [tools/2mhz/](tools/2mhz/).
